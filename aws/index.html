@@ -80,13 +80,31 @@
     </label>
   </div>
   <h1>AWS News & Blog Posts</h1>
-  <p class="generated-at">Generated 2026-11-30 11:15 UTC</p>
+  <p class="generated-at">Generated 2026-12-01 11:20 UTC</p>
   
   <p class="index-hint">Showing the most recent 30 articles.</p>
   
 
   
   <h2 class="month">November 2026</h2>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-11-30</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/" target="_blank" rel="noopener">Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI</a></h3>
+    
+    <div class="summary"><p>Amazon SageMaker AI introduces the Fine-Tuning FLOPs Meter, an open-source toolkit for tracking compute used during Large Language Model (LLM) fine-tuning to help organizations navigate the EU AI Act requirements.</p>
+<ul>
+<li>The toolkit automatically calculates FLOPs using both architecture-based analytics and hardware-based GPU monitoring (NVML).</li>
+<li>It supports FLOPs estimation for full fine-tuning, LoRA, and Spectrum parameter-efficient methods, using enhanced formulas for accuracy.</li>
+<li>The toolkit determines the relevant FLOPs threshold (defaulting to 3.3×10²² FLOPs or using pretraining compute if provided) based on the EU AI Act guidelines.</li>
+<li>Tracking is activated via a single configuration flag (<code>compute_flops: true</code>) in SageMaker training jobs, and results are stored in JSON format, with options to persist to S3 or DynamoDB.</li>
+</ul></div>
+    
+  </div>
   
   <div class="card">
     <div class="meta">
@@ -588,23 +606,6 @@
 <li>Anthropic’s Claude models on Amazon Bedrock are used for character map extraction, concept generation, trend normalization, and query translation for the “Trend Align” feature.</li>
 <li>The architecture includes an ingest pipeline using AWS Step Functions and Lambda functions for processing video, performing shot detection with Amazon Rekognition, and indexing content into Amazon OpenSearch Serverless.</li>
 <li>Four single-action queries are provided: Shareable Scenes, Quotable Quotes, Memeable Moments, and Trend Align, each implemented with a distinct retrieval strategy and ranking model.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-11-18</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/how-salesforce-is-advancing-global-scale-model-serving-with-cross-region-inference-routing-in-amazon-sagemaker-ai/" target="_blank" rel="noopener">How Salesforce is advancing global-scale model serving with cross-Region inference routing in Amazon SageMaker AI</a></h3>
-    
-    <div class="summary"><ul>
-<li>Amazon SageMaker AI introduces cross-Region inference routing via a new <code>Inference Router</code> resource, allowing a single invocation path for models deployed across multiple Regions and accounts.</li>
-<li>A <code>Routing Target</code> associates a logical model name with a list of endpoint ARNs (including those in other Regions/accounts), and the router directs traffic based on endpoint health and capacity.</li>
-<li>The router prioritizes local endpoints, performs health checks based on request outcomes (5xx errors, timeouts), and shifts traffic to healthy destinations, with a gradual return of traffic after recovery to prevent oscillation.</li>
-<li>Integration with Salesforce’s Internal Gateway involves intercepting requests, performing data residency checks, and routing eligible requests to the inference router, with telemetry (InvokedRoutedResourceArn, RoutingReason) logged for monitoring and debugging.</li>
 </ul></div>
     
   </div>

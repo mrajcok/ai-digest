@@ -115,7 +115,7 @@
 </head>
 <body>
   <h1>AI Digest</h1>
-  <p class="generated-at" id="generated-at" data-iso="2026-11-30T11:15:47.471589+00:00">Generated 2026-11-30 11:15 UTC</p>
+  <p class="generated-at" id="generated-at" data-iso="2026-12-01T11:20:53.301370+00:00">Generated 2026-12-01 11:20 UTC</p>
   <div class="top-bar">
     <p class="index-hint">Showing the 3 most recent from each vendor and the 1 most recent from each press source — see each company's page for more.</p>
     <label class="theme-toggle" title="Toggle light/dark theme">
@@ -132,12 +132,13 @@
 
   
   <section class="overview">
-    <h2 class="overview-heading">Today in AI — Overview for 2026-11-26</h2>
-    <p class="overview-meta">2026-11-26 · 1 vendor source · vendor sources only</p>
-    <div class="overview-text"><h2>AI News Synthesis - November 21, 2023</h2>
-<p>A significant achievement in AI infrastructure was announced today, as Anthropic detailed a successful migration of their Messages API from Python to Rust. The project resulted in a substantial 70% reduction in CPU usage and a 20% decrease in median time to first token, all without interrupting service. This wasn’t simply about translating code; Anthropic’s innovation lay in how they <em>verified</em> the Rust implementation, utilizing existing production traffic and Claude itself to ensure functional parity with the established Python API as it continued to undergo development. This suggests a growing focus on verification as the limiting factor in large-scale AI system work, shifting the emphasis from initial code generation to rigorous testing and maintenance.</p>
-<p>The core of Anthropic’s strategy involved a clever “shadowing” system. This setup meticulously compared aspects of the Python and Rust APIs—input validation, prompt construction, model output, and post-processing—recording discrepancies without compromising user data. A key next step was a bug fingerprinting method, which categorized issues to enable automated fixes within sandboxed environments, then submitted for human review. This iterates through fast testing loops, slower production validation loops, and a "memory loop" continuously improving the automated agents used across the process. </p>
-<p>This work has potential implications for software engineers and architects looking at long-term scalability and efficiency in AI applications. The strategy’s emphasis on AI-assisted validation, coupled with automated bug fixing in sandboxed environments, highlights a pathway towards more robust and maintainable AI systems. While Anthropic’s specific implementation is tailored to their stack, the principles of verification-led development and iterative refinement could be broadly applicable to complex software projects.</p></div>
+    <h2 class="overview-heading">Today in AI — since 2026-11-30</h2>
+    <p class="overview-meta">2026-12-01 · 8 vendor sources · vendor sources only</p>
+    <div class="overview-text"><p>A critical security vulnerability, existing for nearly two decades, was recently identified and patched with the assistance of an AI model developed by Anthropic. The flaw, CVE-2026-97631, is a remote code execution vulnerability in the EDK II server firmware project, rated 9.5/10 in severity. Anthropic’s research model pinpointed the issue within the network boot driver and even automatically generated a patch, demonstrating AI’s potential to uncover and remediate long-standing security weaknesses missed by traditional methods. While the patch is available, widespread deployment will take months due to the complexity of the UEFI firmware supply chain, raising concerns around rapid response to AI-discovered vulnerabilities. Google independently identified the vulnerability as part of the Akrites initiative, enabling coordinated disclosure and remediation.</p>
+<p>Several advancements are geared towards navigating the evolving regulatory landscape and empowering developers. Amazon SageMaker AI introduced the Fine-Tuning FLOPs Meter, a toolkit designed to track compute used during LLM fine-tuning, aiding organizations in complying with the EU AI Act requirements. Google expanded its Antigravity platform with agentic capabilities – Orchestrator, /swarm, and Remote Agents – designed to reshape software engineering workflows. Additionally, Google is rolling out a new privacy control for Search Services History allowing users to opt out of having their data used for generative AI model training, offering increased data control.</p>
+<p>The landscape of multimodal AI is expanding with the release of Mistral AI’s Mistral Multimodal Embed (Clipstral), an open-weight model capable of embedding images, videos, and multilingual text. With 1.2 billion parameters, Clipstral demonstrates strong performance in zero-shot retrieval and classification tasks, surpassing comparable open-weight models. The model’s architecture utilizes vision and spatio-temporal transformers for media encoding and a causal transformer for text, and is available on Hugging Face under the Apache 2.0 license. </p>
+<p>Focus remains on applying AI to real-world business applications, with Netomi launching its Agentic Digital Experience (ADX) Studio powered by OpenAI models. This studio aims to create dynamic and personalized customer experiences by moving beyond pre-defined journeys to an agentic web that adapts in real-time. Separately, Smart Biz iT is utilizing OpenAI's “dots” – customized ChatGPT instances – to power both client services and a new cybersecurity product, SecuriNav, highlighting the benefits of customized AI in niche markets. </p>
+<p>Finally, OpenAI released a statement outlining principles for responsible AI development, particularly as they approach “superintelligence.” The company advocates for continued development but stresses the importance of maintaining human control, proposing standards including evolving limits on AI intelligence and demonstrated safeguards. OpenAI has also publicly shared their model perplexity data to encourage industry-wide measurement of AI advancement, and indicated a preference for slowing development rather than risking loss of human control.</p></div>
   </section>
   
 
@@ -145,6 +146,20 @@
 
   
   <h2 class="section">Vendors</h2>
+  
+  <div class="card">
+    <div class="meta">
+      <a href="anthropic/" class="badge badge-anthropic">Anthropic</a>
+      <span>research</span>
+      <span> · 2026-11-30</span>
+    </div>
+    <h2><a href="https://www.anthropic.com/research/server-firmware-vulnerability" target="_blank" rel="noopener">Finding and fixing an 18-year-old vulnerability in server firmware</a></h2>
+    
+    <div class="summary"><p>Anthropic’s internal research model identified and helped patch CVE-2026-97631, a remote code execution vulnerability in the EDK II server firmware project, dating back to 2008. The flaw resides in the network boot driver (PXE) and allows an unauthenticated attacker on the same network segment to corrupt firmware memory via crafted ICMP error messages. TianoCore rates the vulnerability 9.5/10 under CVSS 4.0. </p>
+<p>The model discovered the vulnerability by analyzing the networking code, identifying a flaw in a copy loop handling oversized payloads. It then automatically generated a patch, which was verified by Anthropic’s team and shared with EDK II maintainers, who merged a refined version on October 15th. This discovery highlights AI’s ability to find long-standing vulnerabilities missed by traditional methods—fuzzing, audits, and static analysis—and to quickly generate remediations.</p>
+<p>However, deploying the fix to end-user systems is expected to take months due to the complexity of the UEFI firmware supply chain, emphasizing the need for faster, coordinated security updates in response to AI-assisted vulnerability discovery. Anthropic collaborated with Google, who independently discovered the flaw, leveraging the Akrites initiative for coordinated disclosure and response.</p></div>
+    
+  </div>
   
   <div class="card">
     <div class="meta">
@@ -176,15 +191,15 @@
   
   <div class="card">
     <div class="meta">
-      <a href="anthropic/" class="badge badge-anthropic">Anthropic</a>
+      <a href="openai/" class="badge badge-openai">OpenAI</a>
       <span>news</span>
-      <span> · 2026-11-20</span>
+      <span> · 2026-11-30</span>
     </div>
-    <h2><a href="https://www.anthropic.com/news/ipo-close" target="_blank" rel="noopener">Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement</a></h2>
+    <h2><a href="https://openai.com/business/customer-stories/smart-biz-it-dots" target="_blank" rel="noopener">Smart Biz iT builds a cyber coach for small businesses with dots</a></h2>
     
-    <div class="summary"><p>Anthropic completed its initial public offering on November 19, 2026, selling 1,127,000,000 shares of Class A common stock at $83.00 per share. Underwriters fully exercised their option to purchase an additional 147,000,000 shares. The offering generated approximately $93.5 billion in gross proceeds for Anthropic, with $91.6 billion directly received by the company.</p>
-<p>Concurrently, Anthropic closed a private placement, selling 313,253,007 shares of Class N common stock to Advanced Micro Devices, Broadcom, Google, Micron Technology, Microsoft, NVIDIA, and TSMC for $26.0 billion – again, at $83.00 per share. The combined gross proceeds from both offerings totaled approximately $119.5 billion before deducting associated fees. </p>
-<p>Anthropic’s Class A common stock began trading on the Nasdaq Global Select Market under the ticker symbol “ANT.” Goldman Sachs &amp; Co. LLC and Morgan Stanley led the book-running for the offering.</p></div>
+    <div class="summary"><p>Smart Biz iT, a North American services company focused on small and medium businesses, is utilizing OpenAI’s “dots” – customized instances of ChatGPT – to both deliver client services and develop their new cybersecurity product, SecuriNav. Founder Shawn Thornton uses a “dot” named Alfred as a chief of staff to manage tasks, client work, and SecuriNav’s development, reducing manual coordination and surfacing critical information. </p>
+<p>The company leverages ChatGPT Business Premium for client engagements, including security architecture review and troubleshooting. Alfred streamlines this work by organizing requests, tracking follow-ups, and summarizing findings, notably identifying a bug in SecuriNav’s payment flow prior to beta launch. SecuriNav itself is designed to provide small business owners with a prioritized security plan and guides them through practical steps, such as email security and backup verification, in plain language.</p>
+<p>Smart Biz iT intends to expand its use of “dots” to dedicated roles in engineering, marketing, security architecture and potentially to manage individual client accounts, improving efficiency and service delivery.</p></div>
     
   </div>
   
@@ -192,12 +207,13 @@
     <div class="meta">
       <a href="openai/" class="badge badge-openai">OpenAI</a>
       <span>news</span>
-      <span> · 2026-11-24</span>
+      <span> · 2026-11-30</span>
     </div>
-    <h2><a href="https://openai.com/business/customer-stories/clay-plugins-openai" target="_blank" rel="noopener">Clay helps sales teams win with Codex and ChatGPT</a></h2>
+    <h2><a href="https://openai.com/index/people-must-remain-in-control-of-the-future" target="_blank" rel="noopener">People must remain in control of the future</a></h2>
     
-    <div class="summary"><p>OpenAI announced integrations between Clay, a “self-learning revenue engine,” and both Codex and ChatGPT. These integrations allow Clay users to leverage OpenAI’s GPT-6 family of models – specifically GPT-6 Astra, GPT-6 Sol, and GPT-6 Luna – to research prospects, enrich data, and build “go-to-market plays.” Clay uses GPT-6 Sol as its primary model, employing Astra for more complex tasks and Luna for cost-sensitive applications.</p>
-<p>A Codex plugin enables users to create and execute these plays directly within Codex, while a ChatGPT plugin surfaces customer data within the ChatGPT interface. Jeff Barg, Head of AI at Clay, reports significant success with these plugins, noting that GPT-6 Astra has also streamlined Clay’s software development process by automating code testing. Clay is also exploring OpenAI's GPT-Live-1 for voice-based product demonstrations and the Decisions API for further integrations.</p></div>
+    <div class="summary"><p>On November 30, 2026, OpenAI’s Sam Altman, Greg Brockman, and OpenAI outlined principles for responsible AI development, emphasizing the need for continued human control.  They assert that AI is already benefiting areas like scientific discovery, business, healthcare, and national security, and advocate for continued development. However, as AI approaches “superintelligence,” OpenAI believes deliberate choices are necessary to preserve agency, freedom, and human control.</p>
+<p>The company proposes two standards for superintelligence development: evolving limits on its intelligence relative to humans, and demonstrated safeguards before progressing beyond capability thresholds. OpenAI suggests using “perplexity” – their approximation of model IQ – alongside other evaluations as a basis for these standards, initially focusing on model monitorability. They recently paused training and evaluation of their most capable models in September to address safety and security—a decision that incurred competitive costs—and have now publicly released their perplexity progress data to encourage shared measurement of AI advancement. </p>
+<p>OpenAI states they would rather not build superintelligence than risk surrendering human control and call for all frontier AI labs to adopt a similar commitment.  The statement frames development through commercial, national, and human lenses, advocating for both competition and collaboration on safety standards.</p></div>
     
   </div>
   
@@ -205,27 +221,37 @@
     <div class="meta">
       <a href="openai/" class="badge badge-openai">OpenAI</a>
       <span>news</span>
-      <span> · 2026-11-24</span>
+      <span> · 2026-11-30</span>
     </div>
-    <h2><a href="https://openai.com/business/customer-stories/ifood" target="_blank" rel="noopener">How iFood scales coding agents across 15,000 repositories</a></h2>
+    <h2><a href="https://openai.com/business/customer-stories/netomi-2026" target="_blank" rel="noopener">Netomi unlocks the agentic web for the enterprise</a></h2>
     
-    <div class="summary"><p>iFood has implemented the Remote Agents Platform, an internal API enabling coding agent tasks across its 15,000 code repositories. The platform utilizes a REST API to submit prompts, executes tasks in isolated Ubuntu sandboxes with common toolchains (Python, Java, etc.), and delivers results as merge requests.  Crucially, the platform leverages OpenAI’s GPT-5.6 Luna due to its balance of intelligence, efficiency, and speed, averaging US$0.04 per run. </p>
-<p>The initial major application is an internal security platform which saw a greater than 2x increase in the number of vulnerabilities fixed after migrating to the new platform. The platform’s design was inspired by OpenAI’s APIs, emphasizing asynchronous execution to free developers from routine monitoring. To date, the platform has completed over 25,000 runs, consuming 27 billion tokens, and relies on OpenAI's Structured Outputs to ensure consistently formatted results. </p>
-<p>iFood emphasizes that the primary challenge at scale isn’t identifying valuable automation opportunities, but building reliable execution infrastructure.  They plan to expand the platform to additional use cases, with cost-per-task as a key scaling factor.</p></div>
+    <div class="summary"><p>Netomi has launched its Agentic Digital Experience (ADX) Studio, built using OpenAI models, to enable enterprises to dynamically shape customer experiences on websites and apps. The core announcement centers on moving beyond traditional, pre-designed customer journeys to an “agentic web” where digital experiences adapt in real-time to individual customer behavior and enterprise objectives. </p>
+<p>The ADX Studio utilizes three technical advancements developed by Netomi: stream-based agentic systems capable of responding to continuous interaction, graph-structured digital world models representing a brand’s entire digital presence, and “primed reasoning” that pre-processes brand information with OpenAI models for faster response times.  This allows Netomi to weigh trade-offs – such as promotion offers versus potential returns – and personalize experiences by adjusting content placement, product prominence, and even surfacing conversational “micro-elicits” for direct feedback.</p>
+<p>OpenAI’s Nikunj Handa states the new system enables enterprises to apply OpenAI’s intelligence to their entire digital experience “within the constraints of the web.” Netomi employs GPT‑Live to support inline spoken exchanges and interactive elements, with a future vision of enabling real-time UI generation adhering to brand policies.</p></div>
     
   </div>
   
   <div class="card">
     <div class="meta">
-      <a href="openai/" class="badge badge-openai">OpenAI</a>
-      <span>news</span>
-      <span> · 2026-11-24</span>
+      <a href="google/" class="badge badge-google">Google</a>
+      <span>blog</span>
+      <span> · 2026-11-30</span>
     </div>
-    <h2><a href="https://openai.com/business/customer-stories/intentful-dots" target="_blank" rel="noopener">How Intentful uses dots to make more time for growth</a></h2>
+    <h2><a href="https://blog.google/products-and-platforms/products/search/search-services-history-controls/" target="_blank" rel="noopener">We&#39;re rolling out a new model training control for Search Services History.</a></h2>
     
-    <div class="summary"><p>OpenAI highlights how Intentful, a marketing firm, utilizes “dots” – customized instances of ChatGPT – to improve efficiency. Intentful’s CEO, Marina Petrova, reports significant gains in proposal creation, reducing the time to generate a proposal for 300 websites from days to hours. This was achieved by tasking her “dot,” named Aria, with analyzing website sitemaps and researching pricing data from past engagements via ChatGPT plugins connected to HubSpot and Google Drive.</p>
-<p>Aria also manages ongoing tasks like monitoring Gmail and Slack for critical messages, tracking team updates in Asana, and proactively identifying discrepancies – such as mismatched renewal dates – within existing data.  Intentful leverages Aria's ability to work within existing tools (Google Docs, HubSpot, Asana) and to stay updated on changes to shared work, even proactively updating speaker notes for presentations.  </p>
-<p>According to OpenAI, over 1 million businesses are using their technologies, and this case study demonstrates the potential of customized AI agents to handle tasks from research and formatting to communication and quality control, allowing business leaders to focus on strategic growth initiatives.</p></div>
+    <div class="summary"><p>A new setting is being rolled out allowing users to opt out of having their Search Services History (Google Search, Maps, and Shopping) used to train generative AI models, while still keeping their history enabled. This control applies to future activity within those services and is globally available in the coming months. The update provides granular data control for users of Search Services History.</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <a href="google/" class="badge badge-google">Google</a>
+      <span>blog</span>
+      <span> · 2026-11-30</span>
+    </div>
+    <h2><a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/" target="_blank" rel="noopener">How agents are reshaping software engineering</a></h2>
+    
+    <div class="summary"><p>Google Antigravity now features new agentic capabilities – Orchestrator, /swarm, and Remote Agents – for software engineeri</p></div>
     
   </div>
   
@@ -245,37 +271,6 @@
 <li>Evaluations on 100 compounds from the Enamine REAL MS/MS collection (MoNA) show &gt;97% identification accuracy across Gemini 3.8 Flash, Gemini 4 Argon, and Gemini 4 Carbon when using the Mass Spec Skills, a significant improvement over models without skills or internet access.</li>
 <li>The skills reduce token usage by up to four times (Gemini 3.8 Flash) compared to models improvising API queries and debugging scripts, enabling faster and more efficient workflows for tasks like natural product-based drug discovery.</li>
 </ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <a href="google/" class="badge badge-google">Google</a>
-      <span>blog</span>
-      <span> · 2026-11-24</span>
-    </div>
-    <h2><a href="https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/" target="_blank" rel="noopener">How Gemini is changing the game for Golden State&#39;s organization and fans.</a></h2>
-    
-    <div class="summary"><p>Google has expanded its partnership with Golden State to integrate <strong>Gemini</strong> as the Official AI Assistant and Generative AI &amp; Enterprise LLM Partner. The collaboration uses <strong>Gemini</strong> to enhance fan experiences with interactive features in Chase Center and digital channels, and to deploy custom AI agents for internal business and basketball operations. The partnership builds on prior use of Google’s gen AI tools within the organization since 2019.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <a href="google/" class="badge badge-google">Google</a>
-      <span>research</span>
-      <span> · 2026-11-23</span>
-    </div>
-    <h2><a href="https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/" target="_blank" rel="noopener">Finding faster quantum algorithms with agents and formal verification</a></h2>
-    
-    <div class="summary"><p>Gemini 4 agent teams, combined with formal verification using the Lean library, achieved improvements in quantum algorithms for fusion energy, chemistry, and enzyme simulation.</p>
-<ul>
-<li>Agent teams improved a quantum circuit for inertial confinement fusion, reducing the required computational cost by 11.8× and lowering memory requirements from 5,650 to 4,338 error-corrected qubits.</li>
-<li>For a light-sensitive molecule, the agents made quantum simulation 8× cheaper by optimizing particle tracking.</li>
-<li>Improvements to Cytochrome P450 simulation resulted in a 2.5× speedup and reduced memory from 481 to 333 qubits.</li>
-<li>A 2.57x speedup was achieved for a specific implementation of Grover's algorithm, and a 290x speedup for arcsin, a routine used in many quantum algorithms. </li>
-</ul>
-<p>The Lean library, problem specifications, and verified solutions are open-sourced on GitHub.</p></div>
     
   </div>
   
@@ -336,6 +331,24 @@
     <div class="meta">
       <a href="aws/" class="badge badge-aws">AWS</a>
       <span>blog</span>
+      <span> · 2026-11-30</span>
+    </div>
+    <h2><a href="https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/" target="_blank" rel="noopener">Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI</a></h2>
+    
+    <div class="summary"><p>Amazon SageMaker AI introduces the Fine-Tuning FLOPs Meter, an open-source toolkit for tracking compute used during Large Language Model (LLM) fine-tuning to help organizations navigate the EU AI Act requirements.</p>
+<ul>
+<li>The toolkit automatically calculates FLOPs using both architecture-based analytics and hardware-based GPU monitoring (NVML).</li>
+<li>It supports FLOPs estimation for full fine-tuning, LoRA, and Spectrum parameter-efficient methods, using enhanced formulas for accuracy.</li>
+<li>The toolkit determines the relevant FLOPs threshold (defaulting to 3.3×10²² FLOPs or using pretraining compute if provided) based on the EU AI Act guidelines.</li>
+<li>Tracking is activated via a single configuration flag (<code>compute_flops: true</code>) in SageMaker training jobs, and results are stored in JSON format, with options to persist to S3 or DynamoDB.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <a href="aws/" class="badge badge-aws">AWS</a>
+      <span>blog</span>
       <span> · 2026-11-24</span>
     </div>
     <h2><a href="https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/" target="_blank" rel="noopener">Introducing the Amazon Bedrock Trusted Access API with Anthropic’s Enterprise Frontier Safeguards and Enterprise Data Controls</a></h2>
@@ -369,18 +382,15 @@
   
   <div class="card">
     <div class="meta">
-      <a href="aws/" class="badge badge-aws">AWS</a>
+      <a href="mistral/" class="badge badge-mistral">Mistral AI</a>
       <span>blog</span>
-      <span> · 2026-11-21</span>
+      <span> · 2026-11-30</span>
     </div>
-    <h2><a href="https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill/" target="_blank" rel="noopener">Cut self-hosted LLM cost and latency with the distributed KV caching agent skill</a></h2>
+    <h2><a href="https://mistral.ai/news/mistral-multimodal-embed/" target="_blank" rel="noopener">Introducing Mistral Multimodal Embed</a></h2>
     
-    <div class="summary"><ul>
-<li>AWS has introduced distributed KV caching using Amazon ElastiCache to reduce costs and latency for self-hosted LLMs, potentially cutting inference costs by up to 40% and TTFT by up to 80%.</li>
-<li>An Agent Toolkit skill simplifies evaluation and setup, guiding coding agents through fit checks, sizing estimations using KVTrace (a no-charge tool for workload analysis), and configuration management for vLLM/SGLang engines.</li>
-<li>The skill supports coding agents like Kiro and Claude Code, and integrates with LMCache 0.5.8rc1+, vLLM 0.11.1+, and ElastiCache for Valkey 9.1+ on cache.i8ge.48xlarge nodes.</li>
-<li>The system utilizes best practices such as pre-deployment validation, configuration matching, and explicit approval for resource changes, focusing on scenarios where the benefits of caching outweigh the costs, determined by prompt length and repetition rate.</li>
-</ul></div>
+    <div class="summary"><p>Mistral AI has released Mistral Multimodal Embed (also called Clipstral), a 1.2 billion parameter open-weight model capable of embedding images, videos, and multilingual text into a unified embedding space.  It demonstrates strong performance in zero-shot image and video retrieval and classification, outperforming other open-weight models with up to 4 billion parameters. The model processes inputs at native resolution and supports arbitrarily long text in multiple languages. </p>
+<p>Technically, Clipstral uses a vision transformer for images and videos, a dedicated spatio-temporal encoder for video processing, and a causal transformer for text encoding. Training utilizes a two-stage contrastive approach. Benchmarks show Clipstral achieves competitive results across a range of tasks, including long-context retrieval and multilingual search, while maintaining fast inference speeds on a single NVIDIA H200 GPU. </p>
+<p>The weights and inference code are available on Hugging Face under the Apache 2.0 license, enabling both out-of-the-box use and customization via fine-tuning with Mistral Forge for specific applications and datasets.</p></div>
     
   </div>
   
@@ -412,20 +422,6 @@
     
   </div>
   
-  <div class="card">
-    <div class="meta">
-      <a href="mistral/" class="badge badge-mistral">Mistral AI</a>
-      <span>blog</span>
-      <span> · 2026-10-21</span>
-    </div>
-    <h2><a href="https://mistral.ai/news/mistral-nvidia-ai-for-industrial-engineering/" target="_blank" rel="noopener">Mistral Advances AI for Engineering with NVIDIA</a></h2>
-    
-    <div class="summary"><p>Mistral AI and NVIDIA are collaborating to accelerate AI-powered engineering workflows. This builds upon existing work, including co-development of Mistral NeMo, and focuses on integrating Mistral’s AI models—specifically the recently previewed Mistral Large 4 (1T total parameters, 49B active)—with NVIDIA’s accelerated computing stack (CUDA-X libraries, Warp) and simulation tools. The goal is faster simulations and closed-loop design, across industries like aerospace and automotive.</p>
-<p>A key component of the partnership involves creating public benchmarks and open datasets for evaluating physics and agentic AI used in computer-aided engineering (CAE) and electronic design automation (EDA). They will also integrate Mistral’s models with NVIDIA Omniverse for 3D scene generation and asset creation. </p>
-<p>Mistral is expanding its AI infrastructure with NVIDIA hardware, aiming for 1 GW of capacity by 2030, and will release the weights for Mistral Large 4 at the end of October. This overall initiative aims to standardize AI evaluation for engineering applications.</p></div>
-    
-  </div>
-  
   
 
   
@@ -435,16 +431,16 @@
     <div class="meta">
       <a href="techcrunch/" class="badge badge-techcrunch">TechCrunch</a>
       <span>news</span>
-      <span> · 2026-11-29</span>
+      <span> · 2026-12-01</span>
     </div>
-    <h2><a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener">Rocket, an Indian rival to Lovable and Replit, is shutting down</a></h2>
+    <h2><a href="https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/" target="_blank" rel="noopener">AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst</a></h2>
     
-    <div class="summary"><p>Rocket, an Indian AI startup competing with Lovable and Replit, will shut down on December 31, 2026.</p>
+    <div class="summary"><p>Aries Global, a UK-based startup acquiring B2B software companies, secured $500 million in non-dilutive growth financing from General Catalyst’s Customer Value Fund.</p>
 <ul>
-<li>The shutdown follows the cancellation of a planned funding round due to the CEO and co-founder, Vishal Virani, suffering a serious medical condition in late September.</li>
-<li>Rocket launched its "vibe-coding" platform in beta in June 2024 and had raised $15 million in seed funding led by Salesforce Ventures, Accel, and Together Fund.</li>
-<li>Prior to the shutdown, Rocket claimed to have surpassed 400,000 users and $4.5 million in annual recurring revenue, while seeking $40-$50 million at a $500 million valuation.</li>
-<li>Discrepancies were reported in financial due diligence regarding revenue figures presented to investors, which Rocket disputed.</li>
+<li>Aries Global acquires companies with $15–$20 million in annual recurring revenue (ARR) within the public sector, financial services, and healthcare.</li>
+<li>The funding will enable acquisitions of larger companies, with current targets reaching $250 million ARR.</li>
+<li>Aries intends to integrate AI into acquired products via “forward-deployed engineers” to accelerate revenue growth, rather than focusing on cost-cutting.</li>
+<li>The financing model involves General Catalyst receiving a share of income generated by the acquired businesses, similar to their approach with companies like Grammarly.</li>
 </ul></div>
     
   </div>
@@ -453,16 +449,11 @@
     <div class="meta">
       <a href="arstechnica/" class="badge badge-arstechnica">Ars Technica</a>
       <span>news</span>
-      <span> · 2026-11-25</span>
+      <span> · 2026-11-30</span>
     </div>
-    <h2><a href="https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/" target="_blank" rel="noopener">AI may soon change what it means to be a theoretical physicist</a></h2>
+    <h2><a href="https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/" target="_blank" rel="noopener">OpenAI says Apple is trying to crush its hardware ambitions</a></h2>
     
-    <div class="summary"><ul>
-<li>Suvrat Raju developed the TheoPhysEval benchmark to assess AI capabilities in theoretical physics, using problems physicists had solved but not published.</li>
-<li>GPT-6 Astra correctly solved 49 out of 50 problems presented in the benchmark, identifying a subtle error in the remaining human-written solution. Calculations for each correct answer cost less than $3.</li>
-<li>Theoretical physicists are increasingly utilizing LLMs like Claude Opus 5.5 and OpenAI models for calculations, literature review, and even to check their own work for errors, leading to a significant increase in pre-print submissions to arXiv’s hep-th category (a 30% increase Jan-Oct compared to the prior year).</li>
-<li>AI has recently achieved a verified proof of a long-standing mathematical problem related to Yang-Mills theory, and is beginning to contribute to areas like black hole physics, potentially accelerating research but also raising questions about the future of physics education and career paths.</li>
-</ul></div>
+    <div class="summary"><p>OpenAI has filed a lawsuit against Apple, alleging the tech giant is attempting to impede its hardware ambitions by stealing trade secrets and pressuring suppliers. The lawsuit, filed in a California court, claims Apple is using its market power to unfairly compete with OpenAI’s forthcoming personal devices, which are intended to challenge Apple’s products. OpenAI asserts Apple is “coercing and threatening” suppliers working with both companies and accuses Apple of encouraging employees to store corporate data on personal accounts to later claim trade secret theft. This legal action follows Apple’s July accusations that OpenAI improperly acquired confidential information, including details about product development and the supply chain, from former Apple employees like Tang Tan, OpenAI’s chief hardware officer. OpenAI acquired Jony Ive’s studio, io, for $6.4 billion in May of last year.</p></div>
     
   </div>
   

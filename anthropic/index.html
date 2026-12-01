@@ -80,13 +80,27 @@
     </label>
   </div>
   <h1>Anthropic News & Blog Posts</h1>
-  <p class="generated-at">Generated 2026-11-30 11:15 UTC</p>
+  <p class="generated-at">Generated 2026-12-01 11:20 UTC</p>
   
   <p class="index-hint">Showing the most recent 30 articles.</p>
   
 
   
   <h2 class="month">November 2026</h2>
+  
+  <div class="card">
+    <div class="meta">
+      <span class="source">Anthropic</span> · 
+      <span>research</span>
+      <span> · 2026-11-30</span>
+    </div>
+    <h3><a href="https://www.anthropic.com/research/server-firmware-vulnerability" target="_blank" rel="noopener">Finding and fixing an 18-year-old vulnerability in server firmware</a></h3>
+    
+    <div class="summary"><p>Anthropic’s internal research model identified and helped patch CVE-2026-97631, a remote code execution vulnerability in the EDK II server firmware project, dating back to 2008. The flaw resides in the network boot driver (PXE) and allows an unauthenticated attacker on the same network segment to corrupt firmware memory via crafted ICMP error messages. TianoCore rates the vulnerability 9.5/10 under CVSS 4.0. </p>
+<p>The model discovered the vulnerability by analyzing the networking code, identifying a flaw in a copy loop handling oversized payloads. It then automatically generated a patch, which was verified by Anthropic’s team and shared with EDK II maintainers, who merged a refined version on October 15th. This discovery highlights AI’s ability to find long-standing vulnerabilities missed by traditional methods—fuzzing, audits, and static analysis—and to quickly generate remediations.</p>
+<p>However, deploying the fix to end-user systems is expected to take months due to the complexity of the UEFI firmware supply chain, emphasizing the need for faster, coordinated security updates in response to AI-assisted vulnerability discovery. Anthropic collaborated with Google, who independently discovered the flaw, leveraging the Akrites initiative for coordinated disclosure and response.</p></div>
+    
+  </div>
   
   <div class="card">
     <div class="meta">
@@ -479,20 +493,6 @@
     <div class="summary"><p>Anthropic researchers demonstrated that Large Language Models (LLMs), specifically Claude, can now produce formal proofs at a large scale, enabling new software development workflows with proven security guarantees. Using Claude, they proved security properties at the assembly code level (RISC-V) for over 100 open-source libraries, a first for production software. This involved automatically converting existing compilable test suites into formal specifications – essentially proving the tests will <em>always</em> pass – and Claude successfully patched discovered bugs before completing these proofs.</p>
 <p>The process revealed bugs previously undetected despite extensive testing, including issues requiring specific input sizes or call sequences.  Crucially, Claude generated approximately 180 million lines of Rocq proof code, validated by a proof checker, reducing the need for manual review to trusting core components like the RISC-V and Linux models, the theorems, and the checker itself.  </p>
 <p>Beyond memory safety, the team also applied this approach to verifying implementations against formal specifications (like zlib) and even proving behavioral equivalence of code written in different languages (Python in Rust), finding previously unknown bugs in critical applications. They found that newer LLMs like Opus 5.5 require fewer tokens for proofs, and code reuse dramatically improves efficiency, hinting at a future where formal verification becomes broadly practical.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <span class="source">Anthropic</span> · 
-      <span>news</span>
-      <span> · 2026-10-22</span>
-    </div>
-    <h3><a href="https://www.anthropic.com/news/product" target="_blank" rel="noopener">Product</a></h3>
-    
-    <div class="summary"><p>Anthropic has been actively expanding the capabilities and accessibility of its Claude models throughout late 2025 and 2026. Key announcements include the release of specialized versions like Claude for Healthcare (HIPAA-ready), Claude for Financial Services (with Excel plugins and market connectors), Claude for Creative Work, and Claude for Life Sciences, each offering tailored connectors and skills. They’ve also launched Claude Design, a tool for visual collaboration, and Claude Tag for team workflows.</p>
-<p>Several infrastructure updates have been made, with Claude Sonnet 4.5, Haiku 4.5, and Opus 4.1 becoming available in Microsoft Foundry, and Claude receiving approval for use in highly secure government environments (FedRAMP High/DoD IL4/5) via Amazon Bedrock.  Furthermore, Anthropic donated “Agent Skills”, their open standard for specialized AI agent knowledge, to the Agentic AI Foundation, following integration into over 70 platforms.  Compute capacity was increased through a partnership with SpaceX, and usage limits have been raised. </p>
-<p>New features include a usage tracking and reflection tool for Claude, and the introduction of Claude Science, an AI workbench for researchers. Various programs offer access to Claude: verified US K-12 teachers receive free premium access, nonprofits receive discounted rates, and federal agencies can now purchase Claude through the GSA schedule.</p></div>
     
   </div>
   
