@@ -115,7 +115,7 @@
 </head>
 <body>
   <h1>AI Digest</h1>
-  <p class="generated-at" id="generated-at" data-iso="2026-12-01T11:20:53.301370+00:00">Generated 2026-12-01 11:20 UTC</p>
+  <p class="generated-at" id="generated-at" data-iso="2026-12-02T11:17:02.369581+00:00">Generated 2026-12-02 11:17 UTC</p>
   <div class="top-bar">
     <p class="index-hint">Showing the 3 most recent from each vendor and the 1 most recent from each press source — see each company's page for more.</p>
     <label class="theme-toggle" title="Toggle light/dark theme">
@@ -132,7 +132,7 @@
 
   
   <section class="overview">
-    <h2 class="overview-heading">Today in AI — since 2026-11-30</h2>
+    <h2 class="overview-heading">Today in AI — Overview for 2026-12-01</h2>
     <p class="overview-meta">2026-12-01 · 8 vendor sources · vendor sources only</p>
     <div class="overview-text"><p>A critical security vulnerability, existing for nearly two decades, was recently identified and patched with the assistance of an AI model developed by Anthropic. The flaw, CVE-2026-97631, is a remote code execution vulnerability in the EDK II server firmware project, rated 9.5/10 in severity. Anthropic’s research model pinpointed the issue within the network boot driver and even automatically generated a patch, demonstrating AI’s potential to uncover and remediate long-standing security weaknesses missed by traditional methods. While the patch is available, widespread deployment will take months due to the complexity of the UEFI firmware supply chain, raising concerns around rapid response to AI-discovered vulnerabilities. Google independently identified the vulnerability as part of the Akrites initiative, enabling coordinated disclosure and remediation.</p>
 <p>Several advancements are geared towards navigating the evolving regulatory landscape and empowering developers. Amazon SageMaker AI introduced the Fine-Tuning FLOPs Meter, a toolkit designed to track compute used during LLM fine-tuning, aiding organizations in complying with the EU AI Act requirements. Google expanded its Antigravity platform with agentic capabilities – Orchestrator, /swarm, and Remote Agents – designed to reshape software engineering workflows. Additionally, Google is rolling out a new privacy control for Search Services History allowing users to opt out of having their data used for generative AI model training, offering increased data control.</p>
@@ -193,6 +193,19 @@
     <div class="meta">
       <a href="openai/" class="badge badge-openai">OpenAI</a>
       <span>news</span>
+      <span> · 2026-12-01</span>
+    </div>
+    <h2><a href="https://openai.com/index/openai-aws-reinvent-2026" target="_blank" rel="noopener">OpenAI and AWS expand partnership at re:Invent</a></h2>
+    
+    <div class="summary"><p>OpenAI and AWS are expanding their partnership with a focus on cybersecurity and AI deployment. Enterprises can now access GPT‑6 Cyber models—including Daybreak Red, Sol, and Luna—through Amazon Bedrock to identify vulnerabilities in applications and test defenses. GPT‑6.2 Cyber, offering improved performance and token efficiency, is slated for release on Bedrock.</p>
+<p>Eligible AWS customers in essential services can receive up to $25 million in OpenAI-funded AWS credits—a maximum of $50,000 per customer—toward qualifying Daybreak models, expiring March 31, 2027. The integration of AWS Continuum, a code vulnerability tool, with Daybreak aims to prioritize security issues and test patches effectively. AWS and OpenAI are launching a joint engineering program providing forward deployed engineering support to customers directly within their AWS environments.</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <a href="openai/" class="badge badge-openai">OpenAI</a>
+      <span>news</span>
       <span> · 2026-11-30</span>
     </div>
     <h2><a href="https://openai.com/business/customer-stories/smart-biz-it-dots" target="_blank" rel="noopener">Smart Biz iT builds a cyber coach for small businesses with dots</a></h2>
@@ -219,15 +232,36 @@
   
   <div class="card">
     <div class="meta">
-      <a href="openai/" class="badge badge-openai">OpenAI</a>
-      <span>news</span>
-      <span> · 2026-11-30</span>
+      <a href="google/" class="badge badge-google">Google</a>
+      <span>research</span>
+      <span> · 2026-12-01</span>
     </div>
-    <h2><a href="https://openai.com/business/customer-stories/netomi-2026" target="_blank" rel="noopener">Netomi unlocks the agentic web for the enterprise</a></h2>
+    <h2><a href="https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/" target="_blank" rel="noopener">Accurate scientific data curation and citation verification with Google Antigravity</a></h2>
     
-    <div class="summary"><p>Netomi has launched its Agentic Digital Experience (ADX) Studio, built using OpenAI models, to enable enterprises to dynamically shape customer experiences on websites and apps. The core announcement centers on moving beyond traditional, pre-designed customer journeys to an “agentic web” where digital experiences adapt in real-time to individual customer behavior and enterprise objectives. </p>
-<p>The ADX Studio utilizes three technical advancements developed by Netomi: stream-based agentic systems capable of responding to continuous interaction, graph-structured digital world models representing a brand’s entire digital presence, and “primed reasoning” that pre-processes brand information with OpenAI models for faster response times.  This allows Netomi to weigh trade-offs – such as promotion offers versus potential returns – and personalize experiences by adjusting content placement, product prominence, and even surfacing conversational “micro-elicits” for direct feedback.</p>
-<p>OpenAI’s Nikunj Handa states the new system enables enterprises to apply OpenAI’s intelligence to their entire digital experience “within the constraints of the web.” Netomi employs GPT‑Live to support inline spoken exchanges and interactive elements, with a future vision of enabling real-time UI generation adhering to brand policies.</p></div>
+    <div class="summary"><p>Google Antigravity introduces new Scientific Literature customizations to streamline research workflows.</p>
+<ul>
+<li><strong>Dataset Curator</strong> extracts quantitative and qualitative data from PDFs, figures, and supplementary materials, linking data points to their source for provenance tracking, achieving 0.65 F1 with Gemini 4 Carbon and 0.63 F1 with Neon.</li>
+<li><strong>Citation Checker</strong> verifies bibliography entries against databases like CrossRef and OpenAlex and assesses whether cited text logically supports claims, reaching 90.2% precision and 70.1% recall for reference existence checks with Gemini 4 Argon.</li>
+<li>The <strong>Paper Finder skill</strong> retrieves open-access PDFs, XMLs, figures, and supplements from open repositories.</li>
+<li>The system uses Gemini 4 models (Argon, Carbon, Neon) and provides interactive viewers for curated datasets and citation checks, focused on human-agent collaboration and traceability, with performance benchmarks across 12 scientific fields.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <a href="google/" class="badge badge-google">Google</a>
+      <span>research</span>
+      <span> · 2026-12-01</span>
+    </div>
+    <h2><a href="https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/" target="_blank" rel="noopener">CellGemma: Predicting cell responses to help accelerate cancer research</a></h2>
+    
+    <div class="summary"><ul>
+<li>Google DeepMind released CellGemma, an open foundation model built on the Gemma 4 E4B architecture, designed to predict cellular responses to various treatments.</li>
+<li>CellGemma predicts responses to chemical medicines, immune signaling proteins (cytokines), CRISPR genetic perturbations, and real-world treatments, even modeling combinations of genetic changes.</li>
+<li>The model, at one-sixth the size of Google's 27B model from the previous year, achieves nearly 50% more biological signal than statistical averages by using a built-in gene vocabulary, biological context, and focusing on treatment-specific gene changes.</li>
+<li>In collaboration with academic partners, CellGemma identified drugs that increased GPNMB expression in thyroid cancer cells, sensitizing them to CAR T immunotherapy <em>in vitro</em>, demonstrating its potential for drug discovery and treatment strategy prioritization.</li>
+</ul></div>
     
   </div>
   
@@ -245,31 +279,18 @@
   
   <div class="card">
     <div class="meta">
-      <a href="google/" class="badge badge-google">Google</a>
-      <span>blog</span>
-      <span> · 2026-11-30</span>
+      <a href="microsoft/" class="badge badge-microsoft">Microsoft</a>
+      <span>news</span>
+      <span> · 2026-12-01</span>
     </div>
-    <h2><a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/" target="_blank" rel="noopener">How agents are reshaping software engineering</a></h2>
+    <h2><a href="https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/" target="_blank" rel="noopener">Designing tomorrow’s airport journeys with the help of Microsoft Copilot</a></h2>
     
-    <div class="summary"><p>Google Antigravity now features new agentic capabilities – Orchestrator, /swarm, and Remote Agents – for software engineeri</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <a href="google/" class="badge badge-google">Google</a>
-      <span>research</span>
-      <span> · 2026-11-24</span>
-    </div>
-    <h2><a href="https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/" target="_blank" rel="noopener">From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity</a></h2>
-    
-    <div class="summary"><h2>Mass Spec Skills for Google Antigravity</h2>
-<p>Google DeepMind has released “Mass Spec Skills” for Google Antigravity, a suite of tools integrating Gemini’s chemical reasoning with established mass spectrometry tools and public chemical databases to interpret tandem mass spectra and identify molecules.</p>
+    <div class="summary"><p>Microsoft Copilot is being used by daa International to accelerate airport design and planning projects.</p>
 <ul>
-<li>The system aims to address the "dark matter" of mass spectrometry, where standard spectral searches only annotate ~5-10% of measured spectra by automating a workflow including spectral reference searches, formula deduction, and candidate structure testing.</li>
-<li>Mass Spec Skills uses tools like matchms, SIRIUS, MAGMa, MetFrag, and RDKit to preprocess signals, predict formulas, assign fragments, and validate candidate structures.</li>
-<li>Evaluations on 100 compounds from the Enamine REAL MS/MS collection (MoNA) show &gt;97% identification accuracy across Gemini 3.8 Flash, Gemini 4 Argon, and Gemini 4 Carbon when using the Mass Spec Skills, a significant improvement over models without skills or internet access.</li>
-<li>The skills reduce token usage by up to four times (Gemini 3.8 Flash) compared to models improvising API queries and debugging scripts, enabling faster and more efficient workflows for tasks like natural product-based drug discovery.</li>
+<li>daa International reports completing projects in months that previously took years using Microsoft Copilot and Copilot Studio.</li>
+<li>The company is leveraging Copilot Studio agents for simulations and visualizations, specifically to identify passenger flow bottlenecks at the new Gia Binh International Airport in Hanoi, Vietnam.</li>
+<li>Work IQ securely connects Copilot to daa International’s organizational data, allowing access to decades of project history while maintaining user-specific access controls.</li>
+<li>daa International is also employing Copilot-created agents to analyze social media feedback related to airports to identify operational or investment priorities.</li>
 </ul></div>
     
   </div>
@@ -305,24 +326,6 @@
 <li>The initial model portfolio includes Kling v3 Pro, LTX-2.5 Fast, LTX-2.5 Pro, MiniMax H3 Max, and MiniMax H3 Max Turbo, each offering different tradeoffs between speed, quality, and cost.</li>
 <li>Kling v3 Pro specializes in image-to-video with cinematic visuals and audio generation, while LTX models are optimized for both fast iteration (LTX-2.5 Fast) and high-fidelity output (LTX-2.5 Pro).</li>
 <li>MiniMax H3 Max and H3 Max Turbo are post-trained variants focused on prompt adherence, aesthetics, and inference performance, and a US data zone is available for Kling v3 Pro addressing data residency requirements.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <a href="microsoft/" class="badge badge-microsoft">Microsoft</a>
-      <span>blog</span>
-      <span> · 2026-11-05</span>
-    </div>
-    <h2><a href="https://azure.microsoft.com/en-us/blog/stop-treating-agents-as-one-off-projects-and-start-running-them-as-a-continuous-discipline/" target="_blank" rel="noopener">Stop treating agents as one-off projects and start running them as a continuous discipline</a></h2>
-    
-    <div class="summary"><p>Microsoft advocates shifting from treating AI agents as isolated projects to a continuous, disciplined approach for sustained business value.</p>
-<ul>
-<li><strong>Microsoft Foundry</strong> is presented as a platform for building, grounding, and governing AI apps and agents at scale, offering open development, intelligence, and consistent controls.</li>
-<li>The article stresses the importance of predicting and tracking costs at scale, suggesting modeling usage at 3x and 10x current levels before funding, and comparing models on cost, quality, and latency.</li>
-<li><strong>Microsoft IQ</strong> is highlighted as a tool to improve relevance and reduce costs within the Foundry platform.</li>
-<li>The platform offers capabilities for planning (model comparison &amp; reserved capacity), control (observability of cost, quality, &amp; safety), and optimization (model routing &amp; intelligence layers) to manage and reduce AI expenses.</li>
 </ul></div>
     
   </div>
@@ -384,6 +387,20 @@
     <div class="meta">
       <a href="mistral/" class="badge badge-mistral">Mistral AI</a>
       <span>blog</span>
+      <span> · 2026-12-01</span>
+    </div>
+    <h2><a href="https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/" target="_blank" rel="noopener">Voxtral Transcribe 3: Under the hood.</a></h2>
+    
+    <div class="summary"><p>Mistral AI has released Voxtral Transcribe 3 and Voxtral Transcribe Realtime 3, a family of speech recognition models achieving state-of-the-art results in transcription and diarization across 53 languages, including support for numerous low-resource languages. The models come in ‘Small’ (built on Mistral Small 4) and ‘Mini’ (built on Ministral 3B) variants, with the Mini version offering fast, low-cost transcriptions at $0.003/minute for up to 60 minutes of audio. </p>
+<p>Both models utilize an encoder-decoder architecture initialized from large text backbones improving performance on specialized entities and knowledge-based terms. Training involves pre-training, long-context extension using YaRN, learning rate adjustments, and offline Direct Preference Optimization (DPO).  A key feature is context biasing – utilizing keyphrases or free-form text to improve transcription accuracy for domain-specific vocabulary.</p>
+<p>Voxtral Transcribe Realtime 3 focuses on low-latency performance for agentic applications, configurable between 80-2400ms delay, and includes end-of-turn detection based on semantic voice activity.  Evaluation on benchmarks like FLEURS and Mu-Bench shows Voxtral consistently outperforms competitors like Whisper, Gemini, and Scribe, particularly with the use of transcription-based metrics for diarization accuracy.</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <a href="mistral/" class="badge badge-mistral">Mistral AI</a>
+      <span>blog</span>
       <span> · 2026-11-30</span>
     </div>
     <h2><a href="https://mistral.ai/news/mistral-multimodal-embed/" target="_blank" rel="noopener">Introducing Mistral Multimodal Embed</a></h2>
@@ -408,20 +425,6 @@
     
   </div>
   
-  <div class="card">
-    <div class="meta">
-      <a href="mistral/" class="badge badge-mistral">Mistral AI</a>
-      <span>blog</span>
-      <span> · 2026-10-29</span>
-    </div>
-    <h2><a href="https://mistral.ai/news/mistral-large-4-oss/" target="_blank" rel="noopener">Le Chonk: Built for Coders, Trusted by Defenders.</a></h2>
-    
-    <div class="summary"><p>Mistral AI has released Mistral Large 4, dubbed “Le Chonk,” a 1-trillion-parameter multimodal model now available with open weights. The model demonstrates leading performance among open-weight models in coding—achieving 19.7% on Cognition’s FrontierCode 2.0 benchmark—and defensive cybersecurity, scoring 51% on the Artificial Analysis Cyber Index. </p>
-<p>To balance performance and cost, Mistral Large 4 offers three reasoning modes: Low, Medium, and High.  Improvements were achieved through reinforcement learning; gains continue with no apparent saturation. Further, the model has been validated by human preference testing (Surge Code) demonstrating performance close to Claude Opus 5.5.</p>
-<p>The model was trained on European infrastructure with a customized license, allowing commercial use with a separate license required for Model-as-a-Service offerings. Pricing is $0.70/M input tokens, $0.07/M cached input tokens, and $2.10/M output tokens. The weights are available on Hugging Face for self-hosting.</p></div>
-    
-  </div>
-  
   
 
   
@@ -433,15 +436,9 @@
       <span>news</span>
       <span> · 2026-12-01</span>
     </div>
-    <h2><a href="https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/" target="_blank" rel="noopener">AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst</a></h2>
+    <h2><a href="https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/" target="_blank" rel="noopener">Meta’s Muse Charm is officially on sale</a></h2>
     
-    <div class="summary"><p>Aries Global, a UK-based startup acquiring B2B software companies, secured $500 million in non-dilutive growth financing from General Catalyst’s Customer Value Fund.</p>
-<ul>
-<li>Aries Global acquires companies with $15–$20 million in annual recurring revenue (ARR) within the public sector, financial services, and healthcare.</li>
-<li>The funding will enable acquisitions of larger companies, with current targets reaching $250 million ARR.</li>
-<li>Aries intends to integrate AI into acquired products via “forward-deployed engineers” to accelerate revenue growth, rather than focusing on cost-cutting.</li>
-<li>The financing model involves General Catalyst receiving a share of income generated by the acquired businesses, similar to their approach with companies like Grammarly.</li>
-</ul></div>
+    <div class="summary"><p>Meta has begun selling the Muse Charm, a Tamagotchi-like AI device, for $299. The device is designed to be paired with Meta’s Muse AI assistant, launched earlier in 2026, and allows users to interact with Muse via voice commands. According to Meta, the Muse app has over 10 million monthly active users. The Muse Charm is available for purchase in Meta stores starting Thursday and can also be ordered through the Muse app.</p></div>
     
   </div>
   
@@ -449,11 +446,16 @@
     <div class="meta">
       <a href="arstechnica/" class="badge badge-arstechnica">Ars Technica</a>
       <span>news</span>
-      <span> · 2026-11-30</span>
+      <span> · 2026-12-01</span>
     </div>
-    <h2><a href="https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/" target="_blank" rel="noopener">OpenAI says Apple is trying to crush its hardware ambitions</a></h2>
+    <h2><a href="https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/" target="_blank" rel="noopener">Forget the hyperbole. Here&#39;s what Anthropic&#39;s encryption paper really means.</a></h2>
     
-    <div class="summary"><p>OpenAI has filed a lawsuit against Apple, alleging the tech giant is attempting to impede its hardware ambitions by stealing trade secrets and pressuring suppliers. The lawsuit, filed in a California court, claims Apple is using its market power to unfairly compete with OpenAI’s forthcoming personal devices, which are intended to challenge Apple’s products. OpenAI asserts Apple is “coercing and threatening” suppliers working with both companies and accuses Apple of encouraging employees to store corporate data on personal accounts to later claim trade secret theft. This legal action follows Apple’s July accusations that OpenAI improperly acquired confidential information, including details about product development and the supply chain, from former Apple employees like Tang Tan, OpenAI’s chief hardware officer. OpenAI acquired Jony Ive’s studio, io, for $6.4 billion in May of last year.</p></div>
+    <div class="summary"><ul>
+<li>Anthropic AI models contributed to research revealing a theoretical attack against MLWE-based post-quantum cryptography (ML-KEM and ML-DSA).</li>
+<li>The attack requires computational resources exceeding the estimated number of atoms in the observable universe (approximately 10<sup>3,131</sup> dimensions for ML-KEM-512), rendering it impractical with current technology.</li>
+<li>The research indicates that the hardness of MLWE encryption may be less than previously believed, potentially scaling with “quasi-polynomial” time on a quantum computer, challenging the assumption of exponential scaling for security.</li>
+<li>Cryptographers anticipate the findings will prompt a re-evaluation of MLWE and other “structured” lattice encryption methods, though “unstructured” lattices appear unaffected; the immediate threat remains with existing RSA and ECC cryptography.</li>
+</ul></div>
     
   </div>
   
