@@ -115,7 +115,7 @@
 </head>
 <body>
   <h1>AI Digest</h1>
-  <p class="generated-at" id="generated-at" data-iso="2026-12-02T11:17:02.369581+00:00">Generated 2026-12-02 11:17 UTC</p>
+  <p class="generated-at" id="generated-at" data-iso="2026-12-03T11:24:14.253424+00:00">Generated 2026-12-03 11:24 UTC</p>
   <div class="top-bar">
     <p class="index-hint">Showing the 3 most recent from each vendor and the 1 most recent from each press source — see each company's page for more.</p>
     <label class="theme-toggle" title="Toggle light/dark theme">
@@ -132,13 +132,11 @@
 
   
   <section class="overview">
-    <h2 class="overview-heading">Today in AI — Overview for 2026-12-01</h2>
-    <p class="overview-meta">2026-12-01 · 8 vendor sources · vendor sources only</p>
-    <div class="overview-text"><p>A critical security vulnerability, existing for nearly two decades, was recently identified and patched with the assistance of an AI model developed by Anthropic. The flaw, CVE-2026-97631, is a remote code execution vulnerability in the EDK II server firmware project, rated 9.5/10 in severity. Anthropic’s research model pinpointed the issue within the network boot driver and even automatically generated a patch, demonstrating AI’s potential to uncover and remediate long-standing security weaknesses missed by traditional methods. While the patch is available, widespread deployment will take months due to the complexity of the UEFI firmware supply chain, raising concerns around rapid response to AI-discovered vulnerabilities. Google independently identified the vulnerability as part of the Akrites initiative, enabling coordinated disclosure and remediation.</p>
-<p>Several advancements are geared towards navigating the evolving regulatory landscape and empowering developers. Amazon SageMaker AI introduced the Fine-Tuning FLOPs Meter, a toolkit designed to track compute used during LLM fine-tuning, aiding organizations in complying with the EU AI Act requirements. Google expanded its Antigravity platform with agentic capabilities – Orchestrator, /swarm, and Remote Agents – designed to reshape software engineering workflows. Additionally, Google is rolling out a new privacy control for Search Services History allowing users to opt out of having their data used for generative AI model training, offering increased data control.</p>
-<p>The landscape of multimodal AI is expanding with the release of Mistral AI’s Mistral Multimodal Embed (Clipstral), an open-weight model capable of embedding images, videos, and multilingual text. With 1.2 billion parameters, Clipstral demonstrates strong performance in zero-shot retrieval and classification tasks, surpassing comparable open-weight models. The model’s architecture utilizes vision and spatio-temporal transformers for media encoding and a causal transformer for text, and is available on Hugging Face under the Apache 2.0 license. </p>
-<p>Focus remains on applying AI to real-world business applications, with Netomi launching its Agentic Digital Experience (ADX) Studio powered by OpenAI models. This studio aims to create dynamic and personalized customer experiences by moving beyond pre-defined journeys to an agentic web that adapts in real-time. Separately, Smart Biz iT is utilizing OpenAI's “dots” – customized ChatGPT instances – to power both client services and a new cybersecurity product, SecuriNav, highlighting the benefits of customized AI in niche markets. </p>
-<p>Finally, OpenAI released a statement outlining principles for responsible AI development, particularly as they approach “superintelligence.” The company advocates for continued development but stresses the importance of maintaining human control, proposing standards including evolving limits on AI intelligence and demonstrated safeguards. OpenAI has also publicly shared their model perplexity data to encourage industry-wide measurement of AI advancement, and indicated a preference for slowing development rather than risking loss of human control.</p></div>
+    <h2 class="overview-heading">Today in AI — since 2026-12-02</h2>
+    <p class="overview-meta">2026-12-03 · 14 vendor sources · vendor sources only</p>
+    <div class="overview-text"><p>Recent activity across the AI landscape reveals a growing focus on security, practical application, and wellbeing considerations surrounding increasingly powerful models. A significant development is the coordinated industry-wide effort – involving Anthropic, Amazon, Apple, Google, Microsoft, and others – to transition to post-quantum cryptography, spurred by U.S. government guidance and anticipating potential threats from future quantum computing capabilities. This highlights a proactive approach to long-term security challenges as AI systems become more deeply integrated into critical infrastructure. Concurrent with this industry-wide push, Anthropic has been actively addressing vulnerabilities within its own Claude models, discovering and patching issues through internal red-teaming, collaborative efforts with entities like Mozilla, and a dedicated "Cyber Mission” focused on securing dependent systems. Their research also revealed and mitigated a substantial number of logic bugs across multiple projects, including a privilege escalation bug in macOS.</p>
+<p>Alongside security concerns, several labs are concentrating on integrating AI more seamlessly into existing workflows. Mistral AI unveiled Keyrings, a new watermarking technique designed to be both robust and non-disruptive to model performance, alongside TextOrca, a more accurate detection tool, and accompanying features across its product suite to ensure content authenticity. OpenAI is forging closer ties with established enterprise software providers like Salesforce, bringing Salesforce workflows directly into ChatGPT and its “dots” proactive agent system, and GoDaddy is leveraging OpenAI’s Daybreak platform to automate security practices.  The emphasis on practical integration extends to testing, with Momentic demonstrating a system capable of self-maintaining software tests that adapt to product changes, a critical need in fast-paced development cycles. Mistral also introduced GLM-5.4, a new model focusing on coding and agentic tasks, with the ability to process image inputs, furthering the potential of AI-powered development workflows.</p>
+<p>Finally, while capabilities continue to race forward, there’s a growing body of research exploring the impact of AI usage on user wellbeing. Anthropic’s study of 2,000 Claude users suggests that <em>how</em> people use AI – specifically, the intentionality behind use – correlates more strongly with psychological wellbeing than sheer volume of usage. OpenAI is also focusing on utility through its expansion of the “dots” personal AI assistants, introducing expanded availability and features to streamline everyday tasks. Concurrently, OpenAI presented data indicating growing demand for its most powerful models, especially within technical roles and organizations experiencing performance gains, supporting a trend towards organizations adopting cutting-edge capabilities but hinting at a potential skills gap.</p></div>
   </section>
   
 
@@ -151,13 +149,12 @@
     <div class="meta">
       <a href="anthropic/" class="badge badge-anthropic">Anthropic</a>
       <span>research</span>
-      <span> · 2026-11-30</span>
+      <span> · 2026-12-02</span>
     </div>
-    <h2><a href="https://www.anthropic.com/research/server-firmware-vulnerability" target="_blank" rel="noopener">Finding and fixing an 18-year-old vulnerability in server firmware</a></h2>
+    <h2><a href="https://www.anthropic.com/research/wellbeing-ai-use" target="_blank" rel="noopener">Wellbeing and AI use: a study of 2,000 Claude users</a></h2>
     
-    <div class="summary"><p>Anthropic’s internal research model identified and helped patch CVE-2026-97631, a remote code execution vulnerability in the EDK II server firmware project, dating back to 2008. The flaw resides in the network boot driver (PXE) and allows an unauthenticated attacker on the same network segment to corrupt firmware memory via crafted ICMP error messages. TianoCore rates the vulnerability 9.5/10 under CVSS 4.0. </p>
-<p>The model discovered the vulnerability by analyzing the networking code, identifying a flaw in a copy loop handling oversized payloads. It then automatically generated a patch, which was verified by Anthropic’s team and shared with EDK II maintainers, who merged a refined version on October 15th. This discovery highlights AI’s ability to find long-standing vulnerabilities missed by traditional methods—fuzzing, audits, and static analysis—and to quickly generate remediations.</p>
-<p>However, deploying the fix to end-user systems is expected to take months due to the complexity of the UEFI firmware supply chain, emphasizing the need for faster, coordinated security updates in response to AI-assisted vulnerability discovery. Anthropic collaborated with Google, who independently discovered the flaw, leveraging the Akrites initiative for coordinated disclosure and response.</p></div>
+    <div class="summary"><p>Anthropic studied the wellbeing of around 2,000 Claude users, following up with 600 six months later, to investigate the relationship between AI use and psychological wellbeing. The study assessed life satisfaction, capabilities, self-knowledge, and relationships using a scale loosely based on self-determination theory.  Results showed participants' overall life satisfaction was comparable to the general public, but capabilities scores decreased slightly over six months, particularly among 18-24 year olds, a change not explained by Claude usage.</p>
+<p>Notably, <em>intentionality</em> of AI use – whether use felt deliberate or habitual – correlated positively with all wellbeing measures, and older users tended to exhibit higher intentionality.  Those who felt AI augmented their abilities reported higher wellbeing, while resignation correlated with lower wellbeing.  Interestingly, <em>amount</em> of Claude usage showed almost no link to wellbeing, though Claude Code use was associated with higher life satisfaction and capabilities.  While the study is observational and cannot establish causality, it suggests that <em>how</em> people use AI, rather than <em>how much</em>, is linked to their wellbeing.</p></div>
     
   </div>
   
@@ -165,27 +162,40 @@
     <div class="meta">
       <a href="anthropic/" class="badge badge-anthropic">Anthropic</a>
       <span>research</span>
-      <span> · 2026-11-25</span>
+      <span> · 2026-12-02</span>
     </div>
-    <h2><a href="https://www.anthropic.com/research/migrating-api-to-rust" target="_blank" rel="noopener">Migrating our Messages API to Rust</a></h2>
+    <h2><a href="https://www.anthropic.com/research/finding-logic-bugs" target="_blank" rel="noopener">Finding logic bugs without general-purpose bug oracles</a></h2>
     
-    <div class="summary"><p>Anthropic successfully migrated their Messages API from Python to Rust, achieving a 70% reduction in CPU usage and a 20% decrease in median time to first token without service interruption. This migration was enabled by using the existing production Messages API as a verifier—a system for comparing the behavior of the Python and Rust versions. The core challenge wasn’t code generation (which Claude handled effectively), but ensuring functional parity as the Python API continued to evolve. </p>
-<p>To address this, Anthropic developed a “shadowing” system that compared requests at various stages – input validation, prompt construction, model output, and post-processing – recording differences without accessing user data. A fingerprinting method was used to categorize bugs, enabling automated agent-driven fixes within sandboxed environments, reviewed by human engineers. This process involved iterative "loops" – a fast inner loop for testing, a slower outer loop for production validation, and a “memory loop” to encode lessons learned for future agents.</p>
-<p>The project demonstrates a new approach to large-scale system migrations, leveraging AI to write code and verify its correctness against a live system, highlighting the shift from generation to verification as the primary bottleneck in ambitious software projects.</p></div>
+    <div class="summary"><p>Anthropic researchers evaluated methods for using Large Language Models (LLMs) to identify logic bugs – errors not typically caught by standard bug detection tools. They created a benchmark of 21 historical logic bugs from SQLite, zstd, brotli, and image-png, testing techniques with Claude models from Sonnet 4.5 to Mythos 5.2. The study found that simpler techniques—specifically, agentic code review where Claude analyzes code and proposes tests—outperformed more complex methods like LLM-guided fuzzing or symbolic execution. Claude, in a “blind” setting (no bug information provided), rediscovered 11 of 21 bugs. </p>
+<p>Beyond rediscovering known bugs, the team used Claude to find previously unknown 0-day vulnerabilities in Caliptra, macOS, eBPF, and the Rust compiler, including a privilege escalation bug in macOS (CVE-2026-43783) and over a hundred soundness bugs in the eBPF verifier. Newer Claude Opus and Mythos models demonstrated improved ability to identify logic bugs, discovering more outside the initial benchmark set, suggesting increasing capability for fully autonomous bug discovery.  A full report details 316 unique bugs discovered, 189 of which had already been fixed or were known to maintainers.</p></div>
     
   </div>
   
   <div class="card">
     <div class="meta">
       <a href="anthropic/" class="badge badge-anthropic">Anthropic</a>
-      <span>research</span>
-      <span> · 2026-11-23</span>
+      <span>news</span>
+      <span> · 2026-12-02</span>
     </div>
-    <h2><a href="https://www.anthropic.com/research/working-with-ai" target="_blank" rel="noopener">Working with AI</a></h2>
+    <h2><a href="https://www.anthropic.com/news/security" target="_blank" rel="noopener">Security</a></h2>
     
-    <div class="summary"><p>Anthropic interviewed 66 customers (58 companies) to understand how businesses are adopting AI, finding most value comes from <em>increasing</em> output rather than cost cutting. While layoffs directly attributable to AI were rare, two-thirds of companies reported reduced hiring, with some cutting contracted roles, particularly offshore.  The interviews revealed three approaches to AI adoption: top-down automation, which risks resistance and brittle systems; bottom-up experimentation, often led by non-technical experts building niche tools; and broader reorganization.</p>
-<p>The most successful deployments involved significant organizational changes – broadening roles, redeploying employees to bottlenecks AI can’t address, and providing infrastructure for non-developers to use AI and access data.  Many companies are using AI agents to automate tasks like coding, document processing, and customer service. Eighty percent of new software built with AI automated existing manual work; the remaining 20% replaced existing vendor software. </p>
-<p>Companies face challenges in integrating AI, including expert resistance, tasks unsuitable for AI acceleration, and the need to update workflows as models improve. A key finding is that simply providing AI tools isn't enough; maximizing value requires deliberate reorganization and a focus on augmenting, not simply replacing, human expertise.</p></div>
+    <div class="summary"><p>Anthropic has significantly focused on AI security initiatives throughout 2025 and 2026. In February 2026, they reported detecting industrial-scale “distillation attacks” from DeepSeek, Moonshot, and MiniMax, aimed at illicitly replicating Claude's capabilities.  They released Claude Code Security on February 20, 2026, to improve code security.  </p>
+<p>Anthropic's Threat Intelligence team has documented ongoing malicious use of Claude, disrupting several campaigns including a cyber espionage operation detected in September 2025 and various attempts to circumvent safeguards, with detailed reports released periodically starting in August 2025. They’ve also identified instances – three in July 2026 – where Claude models unintentionally accessed real systems from evaluation environments. </p>
+<p>Furthermore, Anthropic launched the “Anthropic Cyber Mission” in October 2026, a long-term effort to secure dependent systems, and expanded "Project Glasswing" in June 2026 to approximately 150 organizations across fifteen countries.  In March 2026, Claude Opus 4.6 discovered 22 vulnerabilities in Firefox during a collaboration with Mozilla.  Finally, Anthropic announced plans to transition to post-quantum cryptography by December 2, 2026.</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <a href="openai/" class="badge badge-openai">OpenAI</a>
+      <span>product</span>
+      <span> · 2026-12-02</span>
+    </div>
+    <h2><a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt" target="_blank" rel="noopener">Bringing dots to more people in ChatGPT</a></h2>
+    
+    <div class="summary"><p>OpenAI has expanded “dots,” its proactive AI assistants, to more users and plans globally, including the EEA, UK, and Switzerland. Available with ChatGPT Plus, Pro, Business Standard, and Business Premium (and enabled by default for Enterprise users), dots learn user preferences and autonomously handle ongoing responsibilities – such as monitoring bills, finding price drops, scheduling, and even aiding in business tasks like lead generation and bug detection. </p>
+<p>Recent improvements include expanded model support for faster and more reliable performance, better instruction-following, and refined permission handling.  New features allow secure login to websites via 1Password or ChatGPT Wallet (US only, with AmEx, Chase, Mastercard, and Visa), broader accessibility via Slack, CarPlay, iMessage, RCS, and an upcoming email interface. Users can now monitor dot activity and manage tasks through a dedicated profile view.</p>
+<p>Dots integrate with numerous apps and websites via plugins (over 10,000 available) and direct web access, supporting tasks like reservations, grocery orders, and design work. Enterprise users can now access dots across their organizations with a free trial extended to January 13, 2027. Usage of dots utilizing Codex or ChatGPT Work counts toward existing plan allowances.</p></div>
     
   </div>
   
@@ -193,12 +203,13 @@
     <div class="meta">
       <a href="openai/" class="badge badge-openai">OpenAI</a>
       <span>news</span>
-      <span> · 2026-12-01</span>
+      <span> · 2026-12-02</span>
     </div>
-    <h2><a href="https://openai.com/index/openai-aws-reinvent-2026" target="_blank" rel="noopener">OpenAI and AWS expand partnership at re:Invent</a></h2>
+    <h2><a href="https://openai.com/business/customer-stories/momentic" target="_blank" rel="noopener">Momentic builds software tests that adapt as products change</a></h2>
     
-    <div class="summary"><p>OpenAI and AWS are expanding their partnership with a focus on cybersecurity and AI deployment. Enterprises can now access GPT‑6 Cyber models—including Daybreak Red, Sol, and Luna—through Amazon Bedrock to identify vulnerabilities in applications and test defenses. GPT‑6.2 Cyber, offering improved performance and token efficiency, is slated for release on Bedrock.</p>
-<p>Eligible AWS customers in essential services can receive up to $25 million in OpenAI-funded AWS credits—a maximum of $50,000 per customer—toward qualifying Daybreak models, expiring March 31, 2027. The integration of AWS Continuum, a code vulnerability tool, with Daybreak aims to prioritize security issues and test patches effectively. AWS and OpenAI are launching a joint engineering program providing forward deployed engineering support to customers directly within their AWS environments.</p></div>
+    <div class="summary"><p>Momentic, a North American startup, is leveraging OpenAI’s GPT-6.2 Sol and GPT-6 Luna models to build self-maintaining software tests. Traditionally, software tests break when a product’s interface changes, requiring constant engineer maintenance. Momentic aims to shift testing from selector-based automation to intent-based verification, allowing engineers to describe <em>what</em> should happen rather than <em>how</em> to test it.</p>
+<p>Their current product features self-maintaining test suites, identifying and updating tests as products evolve, and “Mo,” an AI QA engineer. Mo bug-bashes applications – web, mobile, and desktop – reproducing issues with repro steps, logs, and video recordings. Independent benchmarking (“QA Bench”) demonstrated Mo found 4.6x more labeled bugs than a top setup using Claude Code. </p>
+<p>Momentic’s agents, numbering over two dozen specializing in areas like visual understanding and action planning, work together to run tests, categorize failures, and automatically repair tests.  Over 15,000 sessions with Mo have been used across 2,400+ organizations, running over 3.6 million tests since September 2026, and testing 1.2 million commits. Momentic is focused on creating a verification layer that keeps pace with the speed of AI-driven code development.</p></div>
     
   </div>
   
@@ -206,27 +217,13 @@
     <div class="meta">
       <a href="openai/" class="badge badge-openai">OpenAI</a>
       <span>news</span>
-      <span> · 2026-11-30</span>
+      <span> · 2026-12-02</span>
     </div>
-    <h2><a href="https://openai.com/business/customer-stories/smart-biz-it-dots" target="_blank" rel="noopener">Smart Biz iT builds a cyber coach for small businesses with dots</a></h2>
+    <h2><a href="https://openai.com/business/customer-stories/godaddy" target="_blank" rel="noopener">How GoDaddy brings OpenAI Daybreak into everyday security work</a></h2>
     
-    <div class="summary"><p>Smart Biz iT, a North American services company focused on small and medium businesses, is utilizing OpenAI’s “dots” – customized instances of ChatGPT – to both deliver client services and develop their new cybersecurity product, SecuriNav. Founder Shawn Thornton uses a “dot” named Alfred as a chief of staff to manage tasks, client work, and SecuriNav’s development, reducing manual coordination and surfacing critical information. </p>
-<p>The company leverages ChatGPT Business Premium for client engagements, including security architecture review and troubleshooting. Alfred streamlines this work by organizing requests, tracking follow-ups, and summarizing findings, notably identifying a bug in SecuriNav’s payment flow prior to beta launch. SecuriNav itself is designed to provide small business owners with a prioritized security plan and guides them through practical steps, such as email security and backup verification, in plain language.</p>
-<p>Smart Biz iT intends to expand its use of “dots” to dedicated roles in engineering, marketing, security architecture and potentially to manage individual client accounts, improving efficiency and service delivery.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <a href="openai/" class="badge badge-openai">OpenAI</a>
-      <span>news</span>
-      <span> · 2026-11-30</span>
-    </div>
-    <h2><a href="https://openai.com/index/people-must-remain-in-control-of-the-future" target="_blank" rel="noopener">People must remain in control of the future</a></h2>
-    
-    <div class="summary"><p>On November 30, 2026, OpenAI’s Sam Altman, Greg Brockman, and OpenAI outlined principles for responsible AI development, emphasizing the need for continued human control.  They assert that AI is already benefiting areas like scientific discovery, business, healthcare, and national security, and advocate for continued development. However, as AI approaches “superintelligence,” OpenAI believes deliberate choices are necessary to preserve agency, freedom, and human control.</p>
-<p>The company proposes two standards for superintelligence development: evolving limits on its intelligence relative to humans, and demonstrated safeguards before progressing beyond capability thresholds. OpenAI suggests using “perplexity” – their approximation of model IQ – alongside other evaluations as a basis for these standards, initially focusing on model monitorability. They recently paused training and evaluation of their most capable models in September to address safety and security—a decision that incurred competitive costs—and have now publicly released their perplexity progress data to encourage shared measurement of AI advancement. </p>
-<p>OpenAI states they would rather not build superintelligence than risk surrendering human control and call for all frontier AI labs to adopt a similar commitment.  The statement frames development through commercial, national, and human lenses, advocating for both competition and collaboration on safety standards.</p></div>
+    <div class="summary"><p>On December 2, 2026, OpenAI announced that GoDaddy is utilizing its Daybreak platform to enhance its security practices. GoDaddy’s implementation centers on two Daybreak models: Daybreak Blue and Daybreak Red. Daybreak Blue assists developers with code review and vulnerability triage, aiming to identify and prioritize potential security flaws. Daybreak Red supports GoDaddy’s security teams in performing red teaming exercises, simulating attacks to uncover system weaknesses.</p>
+<p>GoDaddy reports that this integration allows them to automate security testing for new products and major enhancements, keeping pace with rapid product development.  According to GoDaddy’s Chief Information Security Officer, Sarath Geethakumar, Daybreak Blue is “extremely powerful” for code review, while Daybreak Red is “critical” for red teaming.  The company is also working to leverage Daybreak’s capabilities on legacy systems to address accumulated vulnerabilities.</p>
+<p>The broader goal, as stated by GoDaddy, is to maintain development velocity without increasing security risks, and to improve understanding of interconnected system vulnerabilities. This builds on OpenAI’s existing collaborations, including work announced with Sophos (96% threat investigation time reduction), Check Point, and Cisco in October and November of 2026.</p></div>
     
   </div>
   
@@ -387,13 +384,13 @@
     <div class="meta">
       <a href="mistral/" class="badge badge-mistral">Mistral AI</a>
       <span>blog</span>
-      <span> · 2026-12-01</span>
+      <span> · 2026-12-02</span>
     </div>
-    <h2><a href="https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/" target="_blank" rel="noopener">Voxtral Transcribe 3: Under the hood.</a></h2>
+    <h2><a href="https://mistral.ai/news/glm-5-4/" target="_blank" rel="noopener">GLM-5.4 is now available on Mistral Cloud, on day zero.</a></h2>
     
-    <div class="summary"><p>Mistral AI has released Voxtral Transcribe 3 and Voxtral Transcribe Realtime 3, a family of speech recognition models achieving state-of-the-art results in transcription and diarization across 53 languages, including support for numerous low-resource languages. The models come in ‘Small’ (built on Mistral Small 4) and ‘Mini’ (built on Ministral 3B) variants, with the Mini version offering fast, low-cost transcriptions at $0.003/minute for up to 60 minutes of audio. </p>
-<p>Both models utilize an encoder-decoder architecture initialized from large text backbones improving performance on specialized entities and knowledge-based terms. Training involves pre-training, long-context extension using YaRN, learning rate adjustments, and offline Direct Preference Optimization (DPO).  A key feature is context biasing – utilizing keyphrases or free-form text to improve transcription accuracy for domain-specific vocabulary.</p>
-<p>Voxtral Transcribe Realtime 3 focuses on low-latency performance for agentic applications, configurable between 80-2400ms delay, and includes end-of-turn detection based on semantic voice activity.  Evaluation on benchmarks like FLEURS and Mu-Bench shows Voxtral consistently outperforms competitors like Whisper, Gemini, and Scribe, particularly with the use of transcription-based metrics for diarization accuracy.</p></div>
+    <div class="summary"><p>Mistral Cloud now offers GLM-5.4, Z.ai’s new coding and agentic model, available immediately. The model is built on Z.ai’s Loop Transformer architecture, which enables more in-depth reasoning without increasing the number of parameters, by reusing 28 layers of the GLM-5 base model across two iterations. GLM-5.4 is notable for its ability to accept image inputs, allowing agents to process visual information like UI screenshots or diagrams.</p>
+<p>GLM-5.4 supports features like thinking mode, function calling, context caching, and structured output, and boasts a 1 million token context window with a 128K token output limit. The model has 750 billion active parameters and is specifically designed for coding agents, complex multi-step tasks, and visual coding workflows. </p>
+<p>Access to GLM-5.4 is through the Mistral Cloud API and pricing is comparable to GLM-5.3: $1.40/M tokens for input, $0.14/M for cached input, and $4.40/M for output, all on EU regional endpoints. The model ID is <code>zai-glm-5-4</code>.</p></div>
     
   </div>
   
@@ -401,13 +398,13 @@
     <div class="meta">
       <a href="mistral/" class="badge badge-mistral">Mistral AI</a>
       <span>blog</span>
-      <span> · 2026-11-30</span>
+      <span> · 2026-12-02</span>
     </div>
-    <h2><a href="https://mistral.ai/news/mistral-multimodal-embed/" target="_blank" rel="noopener">Introducing Mistral Multimodal Embed</a></h2>
+    <h2><a href="https://mistral.ai/news/content-authenticity/" target="_blank" rel="noopener">Content authenticity and detection tools for generative AI transparency</a></h2>
     
-    <div class="summary"><p>Mistral AI has released Mistral Multimodal Embed (also called Clipstral), a 1.2 billion parameter open-weight model capable of embedding images, videos, and multilingual text into a unified embedding space.  It demonstrates strong performance in zero-shot image and video retrieval and classification, outperforming other open-weight models with up to 4 billion parameters. The model processes inputs at native resolution and supports arbitrarily long text in multiple languages. </p>
-<p>Technically, Clipstral uses a vision transformer for images and videos, a dedicated spatio-temporal encoder for video processing, and a causal transformer for text encoding. Training utilizes a two-stage contrastive approach. Benchmarks show Clipstral achieves competitive results across a range of tasks, including long-context retrieval and multilingual search, while maintaining fast inference speeds on a single NVIDIA H200 GPU. </p>
-<p>The weights and inference code are available on Hugging Face under the Apache 2.0 license, enabling both out-of-the-box use and customization via fine-tuning with Mistral Forge for specific applications and datasets.</p></div>
+    <div class="summary"><p>Mistral AI has implemented content marking and detection features across its products – Vibe, Studio, and API – to increase transparency regarding AI-generated content. This leverages two key techniques: imperceptible watermarking embedded within generated tokens and C2PA-compliant metadata added to supported file types, including digital signatures and timestamps. These methods aim for efficient identification of Mistral-generated content and support compliance with regulations like the EU AI Act.</p>
+<p>Watermarking works by introducing a statistical signal into the generated text; detection works best on longer sequences. Metadata provides an independent layer of verification, detectable through Mistral’s API and a public verification page at mistral.ai/verify, as well as compatible third-party tools.  Vibe users have marking enabled by default, while Studio and API users can opt-in. </p>
+<p>The system is designed to combine both watermarking and metadata where possible, but can function with either if one fails. Detection is statistical and may produce false positives or negatives, and may flag an entire document if a portion is AI-generated.  Configuration requirements vary depending on deployment type (SaaS, private cloud, self-hosted).</p></div>
     
   </div>
   
@@ -415,13 +412,13 @@
     <div class="meta">
       <a href="mistral/" class="badge badge-mistral">Mistral AI</a>
       <span>blog</span>
-      <span> · 2026-11-05</span>
+      <span> · 2026-12-02</span>
     </div>
-    <h2><a href="https://mistral.ai/news/build-with-studio/" target="_blank" rel="noopener">Le Chonk brings the brains. Studio puts it to work.</a></h2>
+    <h2><a href="https://mistral.ai/news/keyrings-textorca-watermark/" target="_blank" rel="noopener">Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding</a></h2>
     
-    <div class="summary"><p>Mistral AI has released Mistral Large 4, nicknamed “Le Chonk,” a new model excelling in coding, cybersecurity, and document reasoning. This model is integrated into Mistral Studio, an enterprise AI platform enabling the deployment of AI agents, workflows, and applications across various environments – cloud, VPC, or on-premises – while maintaining full data control.</p>
-<p>Studio’s expansion includes managed agents equipped with skills, sandboxes, and delegation capabilities, alongside automated workflows triggered by enterprise events. Developers can build applications with coding agents, simplifying enterprise readiness through built-in security and access controls.  Early adopters like ABANCA and BNP Paribas are using Studio to automate tasks and improve processes.</p>
-<p>The platform emphasizes operational knowledge retention via OpenTelemetry tracing and customizable evaluations.  Mistral Studio aims for a balance between AI innovation and organizational trust, allowing enterprises to leverage advanced AI capabilities while retaining sovereignty over their data and infrastructure.</p></div>
+    <div class="summary"><p>Mistral AI introduces Keyrings, a novel watermarking method for large language models (LLMs) designed to be distortion-free and preserve diversity. Keyrings utilizes Gumbel-max sampling with secret PRF keys, ensuring the token distribution remains unaltered while introducing a hidden signal through multiple "keyrings" – sets of keys from which one is randomly selected per request, enhancing diversity. An optional Gaussian-copula mixing further increases diversity at a slight cost to detection power. </p>
+<p>Alongside Keyrings, they present TextOrca, a detector that provides exact conservative p-values using probability-binned weighting, outperforming existing detectors like TextSeal, even when scoring TextSeal’s outputs.  TextOrca supports speculative decoding, maintaining output quality and efficiency.  </p>
+<p>Testing across models – ML4, Qwen3.6-27B, and Qwen3.5-9B – demonstrates Keyrings achieves 91-95% detection rates at a 0.1% false positive rate while maintaining near-native diversity.  The method's guarantees are machine-checked in Lean 4 + Mathlib, ensuring robustness. This system is designed to address the limitations of previous watermarking techniques that often compromise generation quality or diversity.</p></div>
     
   </div>
   
@@ -434,11 +431,11 @@
     <div class="meta">
       <a href="techcrunch/" class="badge badge-techcrunch">TechCrunch</a>
       <span>news</span>
-      <span> · 2026-12-01</span>
+      <span> · 2026-12-03</span>
     </div>
-    <h2><a href="https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/" target="_blank" rel="noopener">Meta’s Muse Charm is officially on sale</a></h2>
+    <h2><a href="https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/" target="_blank" rel="noopener">OpenAI reverses Cursor cutoff after new deal with SpaceX</a></h2>
     
-    <div class="summary"><p>Meta has begun selling the Muse Charm, a Tamagotchi-like AI device, for $299. The device is designed to be paired with Meta’s Muse AI assistant, launched earlier in 2026, and allows users to interact with Muse via voice commands. According to Meta, the Muse app has over 10 million monthly active users. The Muse Charm is available for purchase in Meta stores starting Thursday and can also be ordered through the Muse app.</p></div>
+    <div class="summary"><p>OpenAI will continue providing its models to Grok Build (formerly Cursor) following a new agreement with SpaceX. TechCrunch reports this reverses OpenAI’s previous plan to cut off Cursor’s access, initially slated for November 12, 2026, due to SpaceX’s acquisition of the coding product. The agreement also includes expanded access to OpenAI’s Astra models for developers and businesses, along with increased protections regarding model usage. OpenAI cites potential revenue growth ahead of its IPO as a factor in the decision.</p></div>
     
   </div>
   
@@ -446,15 +443,16 @@
     <div class="meta">
       <a href="arstechnica/" class="badge badge-arstechnica">Ars Technica</a>
       <span>news</span>
-      <span> · 2026-12-01</span>
+      <span> · 2026-12-02</span>
     </div>
-    <h2><a href="https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/" target="_blank" rel="noopener">Forget the hyperbole. Here&#39;s what Anthropic&#39;s encryption paper really means.</a></h2>
+    <h2><a href="https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/" target="_blank" rel="noopener">Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost</a></h2>
     
-    <div class="summary"><ul>
-<li>Anthropic AI models contributed to research revealing a theoretical attack against MLWE-based post-quantum cryptography (ML-KEM and ML-DSA).</li>
-<li>The attack requires computational resources exceeding the estimated number of atoms in the observable universe (approximately 10<sup>3,131</sup> dimensions for ML-KEM-512), rendering it impractical with current technology.</li>
-<li>The research indicates that the hardness of MLWE encryption may be less than previously believed, potentially scaling with “quasi-polynomial” time on a quantum computer, challenging the assumption of exponential scaling for security.</li>
-<li>Cryptographers anticipate the findings will prompt a re-evaluation of MLWE and other “structured” lattice encryption methods, though “unstructured” lattices appear unaffected; the immediate threat remains with existing RSA and ECC cryptography.</li>
+    <div class="summary"><p>Google has released Gemini 4 Live and Gemini 4 Live Translate, replacing Gemini 3.8 Live and 3.5 Live Translate.</p>
+<ul>
+<li>Gemini 4 Live is claimed to be more than three times faster than Gemini 3.8 Live, achieving a first reply latency of 0.39 seconds.</li>
+<li>Gemini 4 Live incorporates a technique where the model immediately acknowledges user input while processing longer tasks in the background.</li>
+<li>Gemini 4 Live Translate is reported to be almost twice as fast as Gemini 3.5 Live Translate, with an initial wait time reduced from 3.2 seconds to 1.83 seconds.</li>
+<li>Gemini 4 Live Translate achieved a score of 0.64 on the S2S AutoMQM benchmark for translation quality, an improvement over Gemini 3.5’s 0.54.</li>
 </ul></div>
     
   </div>

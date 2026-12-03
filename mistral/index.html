@@ -80,11 +80,53 @@
     </label>
   </div>
   <h1>Mistral AI News & Blog Posts</h1>
-  <p class="generated-at">Generated 2026-12-02 11:17 UTC</p>
+  <p class="generated-at">Generated 2026-12-03 11:24 UTC</p>
   
 
   
   <h2 class="month">December 2026</h2>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-02</span>
+    </div>
+    <h3><a href="https://mistral.ai/news/glm-5-4/" target="_blank" rel="noopener">GLM-5.4 is now available on Mistral Cloud, on day zero.</a></h3>
+    
+    <div class="summary"><p>Mistral Cloud now offers GLM-5.4, Z.ai’s new coding and agentic model, available immediately. The model is built on Z.ai’s Loop Transformer architecture, which enables more in-depth reasoning without increasing the number of parameters, by reusing 28 layers of the GLM-5 base model across two iterations. GLM-5.4 is notable for its ability to accept image inputs, allowing agents to process visual information like UI screenshots or diagrams.</p>
+<p>GLM-5.4 supports features like thinking mode, function calling, context caching, and structured output, and boasts a 1 million token context window with a 128K token output limit. The model has 750 billion active parameters and is specifically designed for coding agents, complex multi-step tasks, and visual coding workflows. </p>
+<p>Access to GLM-5.4 is through the Mistral Cloud API and pricing is comparable to GLM-5.3: $1.40/M tokens for input, $0.14/M for cached input, and $4.40/M for output, all on EU regional endpoints. The model ID is <code>zai-glm-5-4</code>.</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-02</span>
+    </div>
+    <h3><a href="https://mistral.ai/news/content-authenticity/" target="_blank" rel="noopener">Content authenticity and detection tools for generative AI transparency</a></h3>
+    
+    <div class="summary"><p>Mistral AI has implemented content marking and detection features across its products – Vibe, Studio, and API – to increase transparency regarding AI-generated content. This leverages two key techniques: imperceptible watermarking embedded within generated tokens and C2PA-compliant metadata added to supported file types, including digital signatures and timestamps. These methods aim for efficient identification of Mistral-generated content and support compliance with regulations like the EU AI Act.</p>
+<p>Watermarking works by introducing a statistical signal into the generated text; detection works best on longer sequences. Metadata provides an independent layer of verification, detectable through Mistral’s API and a public verification page at mistral.ai/verify, as well as compatible third-party tools.  Vibe users have marking enabled by default, while Studio and API users can opt-in. </p>
+<p>The system is designed to combine both watermarking and metadata where possible, but can function with either if one fails. Detection is statistical and may produce false positives or negatives, and may flag an entire document if a portion is AI-generated.  Configuration requirements vary depending on deployment type (SaaS, private cloud, self-hosted).</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-02</span>
+    </div>
+    <h3><a href="https://mistral.ai/news/keyrings-textorca-watermark/" target="_blank" rel="noopener">Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding</a></h3>
+    
+    <div class="summary"><p>Mistral AI introduces Keyrings, a novel watermarking method for large language models (LLMs) designed to be distortion-free and preserve diversity. Keyrings utilizes Gumbel-max sampling with secret PRF keys, ensuring the token distribution remains unaltered while introducing a hidden signal through multiple "keyrings" – sets of keys from which one is randomly selected per request, enhancing diversity. An optional Gaussian-copula mixing further increases diversity at a slight cost to detection power. </p>
+<p>Alongside Keyrings, they present TextOrca, a detector that provides exact conservative p-values using probability-binned weighting, outperforming existing detectors like TextSeal, even when scoring TextSeal’s outputs.  TextOrca supports speculative decoding, maintaining output quality and efficiency.  </p>
+<p>Testing across models – ML4, Qwen3.6-27B, and Qwen3.5-9B – demonstrates Keyrings achieves 91-95% detection rates at a 0.1% false positive rate while maintaining near-native diversity.  The method's guarantees are machine-checked in Lean 4 + Mathlib, ensuring robustness. This system is designed to address the limitations of previous watermarking techniques that often compromise generation quality or diversity.</p></div>
+    
+  </div>
   
   <div class="card">
     <div class="meta">
