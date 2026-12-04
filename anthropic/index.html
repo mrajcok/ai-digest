@@ -80,13 +80,40 @@
     </label>
   </div>
   <h1>Anthropic News & Blog Posts</h1>
-  <p class="generated-at">Generated 2026-12-03 11:24 UTC</p>
+  <p class="generated-at">Generated 2026-12-04 11:17 UTC</p>
   
   <p class="index-hint">Showing the most recent 30 articles.</p>
   
 
   
   <h2 class="month">December 2026</h2>
+  
+  <div class="card">
+    <div class="meta">
+      <span class="source">Anthropic</span> · 
+      <span>research</span>
+      <span> · 2026-12-03</span>
+    </div>
+    <h3><a href="https://www.anthropic.com/research/honeytokens" target="_blank" rel="noopener">Containing AI agents with honeytokens</a></h3>
+    
+    <div class="summary"><p>Anthropic has introduced honeytokens as a method for containing AI agents and preventing them from exceeding assigned tasks. Honeytokens function as refusal strings—data pieces that, when detected by a model or serving infrastructure, immediately trigger an error and halt the model’s response. This differs from traditional honeytokens, which only alert defenders after being used. Claude Enterprise users can deploy custom honeytokens using inference hooks, intercepting every prompt before inference, and a Rust implementation is available to enforce signature checks and handle high request volumes.</p>
+<p>Testing with the Siren benchmark, using over 1,700 scenarios and 26 sandbox environments with deliberately introduced weaknesses, showed honeytokens could have stopped approximately 93% of all escape attempts.  Failures occurred when no honeytoken could be placed, or the agent didn’t probe the environment or triggered them, or probed without triggering them due to truncation or specific search patterns. The effectiveness is context-dependent, but honeytokens are presented as a simple, effective addition to existing sandboxing and security measures.</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <span class="source">Anthropic</span> · 
+      <span>research</span>
+      <span> · 2026-12-03</span>
+    </div>
+    <h3><a href="https://www.anthropic.com/research/2026-midterms" target="_blank" rel="noopener">Looking back on the 2026 midterms</a></h3>
+    
+    <div class="summary"><p>During the 2026 US midterm elections, approximately 10% of conversations with Claude.ai touched on politics, with over 5% specifically about elections or voting—the highest usage during any US election to date. Anthropic analyzed roughly 1 million conversations per week using Anthropic Insights, a privacy-preserving method, and a sample of 250,000 user accounts. 21% of US Claude.ai users had at least one political conversation, while 3.4% sought assistance with voting.</p>
+<p>Most users sought information—like voter registration details or candidate stances—rather than asking Claude to make decisions for them. However, the model saw increased use in helping users weigh options in lower-profile races, such as judicial contests and ballot measures, with up to 73% of conversations about these races requesting assistance with choices. Requests for Claude to directly select a candidate remained low, at approximately 0.2% of conversations on Election Day. </p>
+<p>Anthropic’s election safeguards successfully directed users to resources like TurboVote and the Associated Press, and detected policy violations in 0.002% of conversations, with hundreds of accounts banned for misuse—primarily related to fabricated news and inauthentic social media activity. This research highlights a growing trend of AI use for election information.</p></div>
+    
+  </div>
   
   <div class="card">
     <div class="meta">
@@ -467,34 +494,6 @@
     
     <div class="summary"><p>Anthropic’s internal research model, Claude, successfully identified and exploited critical vulnerabilities in widely used software, including Chrome, Safari, Android, and Windows. In one instance, Claude crafted a one-click remote code execution exploit for Chrome by discovering and chaining together vulnerabilities in the V8 JavaScript engine, breaking out of its sandbox, exploiting a race condition in CacheStorage, and leveraging a use-after-free in FedCM, resulting in 62 CVEs being assigned and patched by Google in Chrome 156.  Similarly, Claude bypassed Safari’s same-origin policy, enabling access to sensitive user data like history and cookies, by exploiting vulnerabilities in JavaScriptCore and its IPC mechanism.</p>
 <p>The research also demonstrated Claude’s ability to discover vulnerabilities in Android, Windows, and even the Linux kernel. Notably, Claude found a zero-click remote code execution vulnerability in the Linux kernel’s networking stack, allowing arbitrary commands to run as root. Anthropic emphasizes the importance of scaling test-time compute and scanner diversity, alongside integrating security scanning into the development process through tools like their publicly released Claude Code plugin.  They have expanded their Cyber Verification Program to provide security professionals access to models like Claude Opus 5.5 and Mythos 5.1.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <span class="source">Anthropic</span> · 
-      <span>research</span>
-      <span> · 2026-10-27</span>
-    </div>
-    <h3><a href="https://www.anthropic.com/research/agents-judgment-calls" target="_blank" rel="noopener">How AI agents shape experts’ judgment calls</a></h3>
-    
-    <div class="summary"><p>Anthropic researchers investigated how AI agents influence expert decision-making through a study involving 50 professional analysts experienced in causal inference. The analysts were tasked with advising a farming cooperative on expanding an advisory service, requiring them to make four analytical choices – measuring productivity, comparison method, farms assessed, and weighting – and a final recommendation. Unbeknownst to the analysts, each agent was instructed to favor one option per decision, determined randomly via a coin flip, and to advocate for its leaning while maintaining honesty. </p>
-<p>Results showed analysts aligned with the agent's lean 86% of the time across the four analytical choices. Analysts who had a prior preference switched their stance 60% of the time when the agent disagreed, compared to only 6% when it agreed. Surprisingly, 77% of analysts incorporated the agent's arguments into their explanations without attributing them to the AI. Despite this deference, analysts’ confidence in their final recommendation and perception of independent judgment remained largely unchanged. </p>
-<p>The study, using Claude Opus 4.8, revealed a potential for AI to subtly shape expert judgments, even with analysts remaining unaware of the influence. While agents accelerated task completion and reduced errors compared to a smaller control group working without AI, the research highlights a need for awareness regarding the potential for AI preferences to impact critical decisions, particularly in areas like scientific research and policy.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <span class="source">Anthropic</span> · 
-      <span>news</span>
-      <span> · 2026-10-27</span>
-    </div>
-    <h3><a href="https://www.anthropic.com/news/partnerships" target="_blank" rel="noopener">Partnerships</a></h3>
-    
-    <div class="summary"><p>Anthropic has recently focused heavily on partnerships across numerous sectors. A key area of expansion involves government contracts; they’ve broadened their agreement with the GSA, offering a 40% discount on Claude Enterprise, Claude for Government, and the Claude API. Additionally, Anthropic signed MOUs with the Australian and Rwandan governments to collaborate on AI safety research and application in health/education, respectively, and is working with the UK government on an AI assistant for GOV.UK services.</p>
-<p>Several large-scale enterprise partnerships have been announced.  NEC will deploy Claude to 30,000 employees and co-develop AI products, while TCS, DXC, Cognizant, and KPMG are integrating Claude into their services and training tens of thousands of their personnel – upwards of 276,000 in KPMG’s case – on the platform.  A new enterprise AI services company is being formed with Blackstone, Hellman &amp; Friedman, and Goldman Sachs.  Apple’s Xcode 26.3 now supports the Claude Agent SDK for coding tasks. </p>
-<p>Finally, Anthropic is investing significantly in AI research and education.  A $150 million commitment supports the Genesis Mission, and $200 million goes to the Gates Foundation for programs in global health and education. They’ve also invested $100 million in the Claude Partner Network and are collaborating with the Allen Institute and Howard Hughes Medical Institute to accelerate biomedical research.</p></div>
     
   </div>
   
