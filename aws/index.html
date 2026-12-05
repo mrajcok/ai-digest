@@ -80,11 +80,31 @@
     </label>
   </div>
   <h1>AWS News & Blog Posts</h1>
-  <p class="generated-at">Generated 2026-12-04 11:17 UTC</p>
+  <p class="generated-at">Generated 2026-12-05 11:17 UTC</p>
   
   <p class="index-hint">Showing the most recent 30 articles.</p>
   
 
+  
+  <h2 class="month">December 2026</h2>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-04</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/" target="_blank" rel="noopener">Monitor AWS Quick and Kiro usage and adoption across your organization</a></h3>
+    
+    <div class="summary"><ul>
+<li>AWS Quick now publishes usage events as vended logs, enabling detailed monitoring of platform adoption and cost allocation.</li>
+<li>A setup script automates the creation of S3 buckets, CloudWatch Logs deliveries, AWS Glue tables, and SPICE datasets (chat activity, agent hours, feedback, index usage) for usage reporting.</li>
+<li>Additional scripts can integrate Kiro usage reports and organizational data (from AWS IAM Identity Center) into the Quick datasets and dashboards.</li>
+<li>Data is refreshed daily at 02:00 UTC, and can be queried directly via Quick’s natural language interface or through Amazon Athena for custom reporting and reconciliation.</li>
+</ul></div>
+    
+  </div>
+  
   
   <h2 class="month">November 2026</h2>
   
@@ -588,24 +608,6 @@
 <li>A self-managed mode is used for the resource gateway, requiring the network team to own the gateway and its subnets, while application teams manage only their own resources via AWS RAM shares.</li>
 <li>The solution involves sharing one resource configuration per backend through AWS RAM, and the firewall requires specific stateful allow rules for traffic between resource gateways and tool VPCs, and from ALBs to identity providers.</li>
 <li>Token validation is performed on the internal ALB or private API to ensure only authorized requests from the Gateway reach the backend, utilizing JWT validation with client ID pinning and scope checks.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-11-18</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/how-social-department-built-culture-aware-video-discovery/" target="_blank" rel="noopener">How Social Department built culture-aware video discovery</a></h3>
-    
-    <div class="summary"><p>Social Department built QuickSearch, a system for video discovery in entertainment marketing using Amazon Bedrock and other AWS services.</p>
-<ul>
-<li>The system utilizes TwelveLabs’ Marengo 3.0 and Pegasus 1.2 models on Amazon Bedrock for scene-level video reasoning and scene description.</li>
-<li>Anthropic’s Claude models on Amazon Bedrock are used for character map extraction, concept generation, trend normalization, and query translation for the “Trend Align” feature.</li>
-<li>The architecture includes an ingest pipeline using AWS Step Functions and Lambda functions for processing video, performing shot detection with Amazon Rekognition, and indexing content into Amazon OpenSearch Serverless.</li>
-<li>Four single-action queries are provided: Shareable Scenes, Quotable Quotes, Memeable Moments, and Trend Align, each implemented with a distinct retrieval strategy and ranking model.</li>
 </ul></div>
     
   </div>

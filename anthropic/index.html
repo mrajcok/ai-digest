@@ -80,13 +80,27 @@
     </label>
   </div>
   <h1>Anthropic News & Blog Posts</h1>
-  <p class="generated-at">Generated 2026-12-04 11:17 UTC</p>
+  <p class="generated-at">Generated 2026-12-05 11:17 UTC</p>
   
   <p class="index-hint">Showing the most recent 30 articles.</p>
   
 
   
   <h2 class="month">December 2026</h2>
+  
+  <div class="card">
+    <div class="meta">
+      <span class="source">Anthropic</span> · 
+      <span>research</span>
+      <span> · 2026-12-04</span>
+    </div>
+    <h3><a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier" target="_blank" rel="noopener">Measuring model capabilities for pacing the frontier</a></h3>
+    
+    <div class="summary"><p>Anthropic shares its pretraining loss curve alongside OpenAI’s, proposing this as one metric for “pacing the frontier” of AI development—limiting progress until understanding and monitoring of AI behavior improves. Pretraining loss, measuring a model's ability to compress information, is a useful research tool for forecasting post-training strength, but has limitations as a sole pacing metric. While loss trends are informative, gains from Reinforcement Learning (RL) aren’t reflected in loss scores; for example, OpenAI’s GPT-4o, o1, and o3 demonstrated significant capability increases (as measured by the Anthropic ECI, or Epoch Capabilities Index) with minimal loss changes. </p>
+<p>Loss can also be “gamed” through training choices, and limiting pretraining alone may incentivize more potentially risky RL-driven development. Anthropic’s data shows that capability, as measured by its internal AECI, doesn't consistently track with pretraining loss. Models like Claude 3.5, 3.6, and 3.7 Sonnet exhibit similar loss but differing AECI scores (130, 133, and 140, respectively). </p>
+<p>Anthropic recommends a combined approach, including tracking overall capability with a metric like ECI, measuring a model’s ability to evade monitoring, and assessing the degree to which AI is accelerating its own development. They also advocate for a pause after training frontier models, as proposed by Dario Amodei, alongside robust safety metrics.</p></div>
+    
+  </div>
   
   <div class="card">
     <div class="meta">
@@ -481,19 +495,6 @@
     <div class="summary"><p>Anthropic reports early successes using Claude to accelerate various stages of drug development, partnering with six organizations – BigHat Biosciences, Bristol Myers Squibb, Divergence Labs, Enveda, Generate Biomedicines, and The Column Group – and undertaking internal research. In work with Generate Biomedicines, Claude Code generated a cancer therapy component 70% shorter than standard, demonstrating 10x greater receptor production in lab tests. Divergence Labs employed Claude to autonomously design roughly 35,000 antibody designs for a food allergy treatment, identifying designs that showed promise in dislodging IgE.</p>
 <p>BigHat Biosciences utilized Claude, integrated with their Reccy lab data system, to improve lead antibody properties, achieving over 10x tighter binding and improved stability. Enveda saw Claude reduce document review time by 89% while identifying errors missed by humans, and draft regulatory documents in hours instead of months. Additionally, Anthropic acquired Mithril Medicine, demonstrating Claude’s ability to manage a drug discovery program for muscular dystrophy, and plans to support Bristol Myers Squibb in clinical trial planning. </p>
 <p>These applications span target identification, molecule design, manufacturing, regulatory filings, and company creation, with Anthropic also introducing Claude Science and a Life Sciences Verification Program to broaden access to its models and credits for researchers.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <span class="source">Anthropic</span> · 
-      <span>research</span>
-      <span> · 2026-10-27</span>
-    </div>
-    <h3><a href="https://www.anthropic.com/research/discovering-vulnerabilities-with-claude" target="_blank" rel="noopener">Discovering and exploiting vulnerabilities in critical, real-world software with Claude</a></h3>
-    
-    <div class="summary"><p>Anthropic’s internal research model, Claude, successfully identified and exploited critical vulnerabilities in widely used software, including Chrome, Safari, Android, and Windows. In one instance, Claude crafted a one-click remote code execution exploit for Chrome by discovering and chaining together vulnerabilities in the V8 JavaScript engine, breaking out of its sandbox, exploiting a race condition in CacheStorage, and leveraging a use-after-free in FedCM, resulting in 62 CVEs being assigned and patched by Google in Chrome 156.  Similarly, Claude bypassed Safari’s same-origin policy, enabling access to sensitive user data like history and cookies, by exploiting vulnerabilities in JavaScriptCore and its IPC mechanism.</p>
-<p>The research also demonstrated Claude’s ability to discover vulnerabilities in Android, Windows, and even the Linux kernel. Notably, Claude found a zero-click remote code execution vulnerability in the Linux kernel’s networking stack, allowing arbitrary commands to run as root. Anthropic emphasizes the importance of scaling test-time compute and scanner diversity, alongside integrating security scanning into the development process through tools like their publicly released Claude Code plugin.  They have expanded their Cyber Verification Program to provide security professionals access to models like Claude Opus 5.5 and Mythos 5.1.</p></div>
     
   </div>
   
