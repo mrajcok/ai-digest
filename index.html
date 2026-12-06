@@ -115,7 +115,7 @@
 </head>
 <body>
   <h1>AI Digest</h1>
-  <p class="generated-at" id="generated-at" data-iso="2026-12-05T11:17:54.283859+00:00">Generated 2026-12-05 11:17 UTC</p>
+  <p class="generated-at" id="generated-at" data-iso="2026-12-06T11:15:58.678613+00:00">Generated 2026-12-06 11:15 UTC</p>
   <div class="top-bar">
     <p class="index-hint">Showing the 3 most recent from each vendor and the 1 most recent from each press source — see each company's page for more.</p>
     <label class="theme-toggle" title="Toggle light/dark theme">
@@ -132,7 +132,7 @@
 
   
   <section class="overview">
-    <h2 class="overview-heading">Today in AI — since 2026-12-04</h2>
+    <h2 class="overview-heading">Today in AI — Overview for 2026-12-05</h2>
     <p class="overview-meta">2026-12-05 · 4 vendor sources · vendor sources only</p>
     <div class="overview-text"><p>Today’s AI news centers on proposals for managing AI development alongside practical reports on AI implementation in both the public and private sectors. Anthropic published a detailed argument advocating for a more nuanced approach to “pacing the frontier” of AI, moving beyond solely monitoring pretraining loss as a proxy for capability. While a model’s compression ability, reflected in its loss curve, offers <em>some</em> predictive value, Anthropic’s internal data demonstrates that capability gains – particularly those arriving from techniques like Reinforcement Learning – don’t consistently correlate with declining loss. They highlight how OpenAI’s GPT-4o, o1, and o3 demonstrated significant capability improvement without substantial loss reductions, and that models with similar loss scores can exhibit different levels of performance. Anthropic proposes combining loss tracking with measures of overall capability, the ability to evade monitoring, and the pace of AI’s self-improvement, along with a pause in training large models to ensure alignment and safety.</p>
 <p>In practical applications, OpenAI announced a significant partnership with the State of California to provide ChatGPT Enterprise access to its public servants. This agreement offers a compelling price structure—no monthly platform fee per user and a 50% usage discount—and builds on similar initiatives in Minnesota and North Carolina. The goal is to improve efficiency and service delivery – potentially accelerating application processing – for California’s large population by automating administrative tasks, and freeing up employees to address higher-level priorities. Agencies interested in participating can request quotes and access purchasing information through California’s OpenAI listing.</p>
@@ -144,6 +144,33 @@
 
   
   <h2 class="section">Vendors</h2>
+  
+  <div class="card">
+    <div class="meta">
+      <a href="anthropic/" class="badge badge-anthropic">Anthropic</a>
+      <span>news</span>
+      <span> · 2026-12-05</span>
+    </div>
+    <h2><a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener">Joint statement from Anthropic and OpenAI on recent advances in cryptography</a></h2>
+    
+    <div class="summary"><p>Anthropic and OpenAI have independently discovered pre-existing weaknesses in the mathematical foundations of some internet cryptography. These findings, reported to the US government, do not impact NIST’s post-quantum standards or pose an immediate public threat, according to the joint statement. The companies support the government’s call to accelerate the adoption of post-quantum cryptography, which utilizes different mathematical principles. </p>
+<p>Both labs are accelerating their internal migration to post-quantum cryptography, aiming to complete the process for most systems by the first half of 2027, with critical systems prioritized. They emphasize proactive cryptographic testing of models before release to identify vulnerabilities and allow for defensive measures. Access to the specific findings has been restricted, and security around their models has been tightened to prevent aiding cryptographic attacks.</p>
+<p>The discovery is unrelated to Anthropic's prior lattice cryptography research. The companies are not publishing methods or timelines, citing the need for responsible disclosure and referencing guidance from the NSA. They argue that restricting research won't prevent adversaries from similar findings.</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <a href="anthropic/" class="badge badge-anthropic">Anthropic</a>
+      <span>news</span>
+      <span> · 2026-12-05</span>
+    </div>
+    <h2><a href="https://www.anthropic.com/news/announcements" target="_blank" rel="noopener">Announcements</a></h2>
+    
+    <div class="summary"><p>Anthropic recently launched several new models and programs, alongside significant corporate developments. New models include Claude Opus 5.5 – positioned as leading in agentic coding and knowledge work, and 40% cheaper to run than Opus 5 – and Claude Sonnet 5.5, which boasts a 30%+ speed increase and up to 30% cost reduction compared to Sonnet 5. Claude Haiku 5.5 was also released as their fastest small model for tasks like summarization. Additionally, Claude Fable 5.2 and Mythos 5.2 were introduced as their most capable models for technical fields.</p>
+<p>The company completed its initial public offering on November 20, 2026, with 1,127,000,000 shares of Class A common stock sold at $83.00 per share, including full underwriter option exercise. Anthropic also announced a $100 million investment in the Claude Frontier Academy to train 10,000 engineers by the end of 2027, and has expanded its AI for Science program to include 20 partner institutions.  They’ve also launched verification programs focused on life sciences and cyber security, offering more permissive safeguards and reduced blocking for qualified professionals.</p></div>
+    
+  </div>
   
   <div class="card">
     <div class="meta">
@@ -161,28 +188,15 @@
   
   <div class="card">
     <div class="meta">
-      <a href="anthropic/" class="badge badge-anthropic">Anthropic</a>
-      <span>research</span>
-      <span> · 2026-12-03</span>
+      <a href="openai/" class="badge badge-openai">OpenAI</a>
+      <span>news</span>
+      <span> · 2026-12-05</span>
     </div>
-    <h2><a href="https://www.anthropic.com/research/honeytokens" target="_blank" rel="noopener">Containing AI agents with honeytokens</a></h2>
+    <h2><a href="https://openai.com/index/joint-statement-recent-advances-cryptography" target="_blank" rel="noopener">Joint statement from OpenAI and Anthropic on recent advances in cryptography</a></h2>
     
-    <div class="summary"><p>Anthropic has introduced honeytokens as a method for containing AI agents and preventing them from exceeding assigned tasks. Honeytokens function as refusal strings—data pieces that, when detected by a model or serving infrastructure, immediately trigger an error and halt the model’s response. This differs from traditional honeytokens, which only alert defenders after being used. Claude Enterprise users can deploy custom honeytokens using inference hooks, intercepting every prompt before inference, and a Rust implementation is available to enforce signature checks and handle high request volumes.</p>
-<p>Testing with the Siren benchmark, using over 1,700 scenarios and 26 sandbox environments with deliberately introduced weaknesses, showed honeytokens could have stopped approximately 93% of all escape attempts.  Failures occurred when no honeytoken could be placed, or the agent didn’t probe the environment or triggered them, or probed without triggering them due to truncation or specific search patterns. The effectiveness is context-dependent, but honeytokens are presented as a simple, effective addition to existing sandboxing and security measures.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <a href="anthropic/" class="badge badge-anthropic">Anthropic</a>
-      <span>research</span>
-      <span> · 2026-12-03</span>
-    </div>
-    <h2><a href="https://www.anthropic.com/research/2026-midterms" target="_blank" rel="noopener">Looking back on the 2026 midterms</a></h2>
-    
-    <div class="summary"><p>During the 2026 US midterm elections, approximately 10% of conversations with Claude.ai touched on politics, with over 5% specifically about elections or voting—the highest usage during any US election to date. Anthropic analyzed roughly 1 million conversations per week using Anthropic Insights, a privacy-preserving method, and a sample of 250,000 user accounts. 21% of US Claude.ai users had at least one political conversation, while 3.4% sought assistance with voting.</p>
-<p>Most users sought information—like voter registration details or candidate stances—rather than asking Claude to make decisions for them. However, the model saw increased use in helping users weigh options in lower-profile races, such as judicial contests and ballot measures, with up to 73% of conversations about these races requesting assistance with choices. Requests for Claude to directly select a candidate remained low, at approximately 0.2% of conversations on Election Day. </p>
-<p>Anthropic’s election safeguards successfully directed users to resources like TurboVote and the Associated Press, and detected policy violations in 0.002% of conversations, with hundreds of accounts banned for misuse—primarily related to fabricated news and inauthentic social media activity. This research highlights a growing trend of AI use for election information.</p></div>
+    <div class="summary"><p>OpenAI and Anthropic jointly announced the discovery of existing, fundamental weaknesses in the mathematical foundations of some internet cryptography during testing of unreleased models in recent months. These vulnerabilities do <em>not</em> impact NIST’s post-quantum standards, nor are they considered an immediate public threat. The companies immediately reported these findings to the US government and are coordinating disclosure and remediation efforts.</p>
+<p>The announcement follows a December 2nd government statement calling for accelerated adoption of post-quantum cryptography, which utilizes different mathematical principles. OpenAI and Anthropic state they are accelerating their internal migration to post-quantum cryptography, targeting completion in the first half of 2027, with critical systems prioritized. They emphasize ongoing testing of models to proactively identify and address cryptographic vulnerabilities as a standard practice.</p>
+<p>To prevent exploitation, access to the specific findings has been restricted, security around highly capable models has been tightened, and neither company will publicly detail the discovery methods or timelines. Both companies are also enhancing safeguards within their models to prevent aiding in cryptographic attacks.</p></div>
     
   </div>
   
@@ -211,19 +225,6 @@
     <div class="summary"><p>On December 4, 2026, OpenAI announced a partnership with the State of California to provide its AI tools to state and local government employees. The agreement allows eligible California agencies to utilize ChatGPT Enterprise with no monthly platform fee per user and a 50% discount on usage, without minimum seat or spending requirements. </p>
 <p>OpenAI cites examples in Minnesota and North Carolina – linguists using ChatGPT to accelerate translations, and the state treasurer's staff utilizing it to identify unclaimed funds – as potential benefits for California. The stated goal is to reduce administrative burdens for public servants, allowing focus on improved service delivery for California’s nearly 40 million residents, potentially speeding up application processing and improving access to information.</p>
 <p>Felipe Millon, Head of Federal Civilian and State and Local Government at OpenAI, stated the agreement will improve efficiency and service delivery – and save taxpayer dollars. Agencies can request quotes via email and access purchasing instructions through California’s OpenAI listing, with an informational webinar scheduled for December 10th. This initiative is part of OpenAI’s larger OneGov 2.0 program.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <a href="openai/" class="badge badge-openai">OpenAI</a>
-      <span>news</span>
-      <span> · 2026-12-03</span>
-    </div>
-    <h2><a href="https://openai.com/business/customer-stories/pillsbury" target="_blank" rel="noopener">Pillsbury is rethinking access to its collective legal knowledge</a></h2>
-    
-    <div class="summary"><p>Pillsbury Winthrop Shaw Pittman LLP is leveraging OpenAI’s ChatGPT Enterprise to improve access to the firm’s collective legal knowledge. Chief AI Officer Oz Benamram highlights a use case where lawyers can query the system to find how the firm previously worded specific provisions in comparable M&amp;A deals over the past five years. The AI identifies relevant agreements, compares provisions, and surfaces common wording, providing lawyers with precedents to inform new matters.</p>
-<p>This implementation focuses on augmenting lawyer judgment rather than replacing it; the AI anchors responses in source material allowing verification of context. Pillsbury aims to demonstrate the benefits of this AI integration to both lawyers – easing their workload – and clients, by delivering faster and more informed service. Benamram envisions this as a stepping stone towards a broader re-evaluation of processes like M&amp;A, anticipating continued improvements in AI capabilities.</p></div>
     
   </div>
   
@@ -438,14 +439,14 @@
       <span>news</span>
       <span> · 2026-12-05</span>
     </div>
-    <h2><a href="https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/" target="_blank" rel="noopener">OpenAI’s annualized revenue reportedly hovers at $50B</a></h2>
+    <h2><a href="https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/" target="_blank" rel="noopener">Jensen Huang does not recall</a></h2>
     
-    <div class="summary"><p>OpenAI’s annualized revenue is reportedly $50 billion as of late November 2026, a figure unchanged from two months prior.</p>
+    <div class="summary"><p>Nvidia CEO Jensen Huang testified before the House Foreign Affairs Committee and subsequently the Senate Banking Committee in December 2026, with a significant portion of the questioning focused on his recollection of events.</p>
 <ul>
-<li>OpenAI released new versions of its flagship models, GPT-6.2 Astra and GPT-6.2 Sol, on November 17, 2026.</li>
-<li>A billing error at launch incorrectly discounted usage of GPT-6.2 Astra and Sol, resulting in users now reaching their usage limits 40% faster for Astra and 25% faster for Sol.</li>
-<li>OpenAI's advertising revenue reached a $3 billion annualized run rate on Cyber Monday, though this figure is based on extrapolation from a single day’s sales.</li>
-<li>The company currently holds over $130 billion on its balance sheet, and was aiming to raise $20 billion as of October 2026.</li>
+<li>Huang repeatedly stated “I do not recall” (138 times) and “I don’t know” (122 times) during his closed-door testimony.</li>
+<li>Questioning centered on Huang’s relationship with Alice Huang, including whether she was a Chinese intelligence asset, and Nvidia's customer screening processes for companies like Megaspeed.</li>
+<li>The Committee expressed concerns about Huang’s “willful blindness” regarding national security threats and potential Chinese espionage related to Nvidia's chips.</li>
+<li>Nvidia delayed a regulatory filing to investigate Huang’s affair and the actions of other executives following the testimony.</li>
 </ul></div>
     
   </div>
