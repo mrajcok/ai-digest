@@ -80,13 +80,367 @@
     </label>
   </div>
   <h1>AWS News & Blog Posts</h1>
-  <p class="generated-at">Generated 2026-12-07 11:15 UTC</p>
+  <p class="generated-at">Generated 2026-12-08 11:18 UTC</p>
   
   <p class="index-hint">Showing the most recent 30 articles.</p>
   
 
   
   <h2 class="month">December 2026</h2>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-07</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/" target="_blank" rel="noopener">Cross-agent semantic memory with Amazon Bedrock AgentCore</a></h3>
+    
+    <div class="summary"><ul>
+<li>Amazon Bedrock AgentCore provides a fully managed memory capability, AgentCore memory, for cross-agent knowledge sharing using hierarchical namespaces and configurable memory strategies.</li>
+<li>AgentCore memory supports three key mechanisms: hierarchical namespaces for logical grouping of memories, memory strategies to automatically extract structured knowledge from conversations, and semantic retrieval for meaning-based search.</li>
+<li>The example implementation utilizes <code>boto3</code> (version &gt;= 1.43.0) to create a shared memory resource, ingest events from Sales, Support, and Recommendation agents, and retrieve customer context based on a consistent <code>actorId</code>.</li>
+<li>Security is handled via AWS IAM roles with least-privilege access, scoping permissions to specific namespaces and utilizing condition keys like <code>actorId</code> and <code>namespace</code> for fine-grained control.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-07</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/" target="_blank" rel="noopener">How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore</a></h3>
+    
+    <div class="summary"><ul>
+<li>Carbon Arc uses <strong>Amazon Bedrock AgentCore</strong> to automate the creation of data pipelines that previously required extensive manual coding, reducing build time from a median of 59 days to approximately 2.5 hours.</li>
+<li>The core of their implementation is <strong>MACARON</strong>, an agent platform built on <strong>AgentCore runtime</strong> utilizing <strong>Anthropic Claude models</strong> accessed through <strong>Amazon Bedrock</strong>.</li>
+<li><strong>AgentCore Gateway</strong> and <strong>AgentCore Identity</strong> manage secure access to tools like GitHub and Linear, while <strong>AgentCore Observability</strong> integrates with <strong>Amazon CloudWatch</strong> for monitoring and cost tracking.</li>
+<li>The automated process generates code with under 2% human modification for two recent data assets, with a median model cost of $23 per pipeline, and reduces overall delivery time to as little as four days, however the review process remains a rate limiting step.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-07</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/" target="_blank" rel="noopener">How Telia scales team-owned AI agents on Amazon Bedrock AgentCore</a></h3>
+    
+    <div class="summary"><p>Telia scaled AI agents across its organization using Amazon Bedrock AgentCore to reduce support costs and improve metadata quality.</p>
+<ul>
+<li>The solution uses a federated design with team-owned agents, each with its own trust boundary and access to internal APIs via AWS networking and AgentCore Gateway.</li>
+<li>Agents are built using Amazon Bedrock and the Strands Agents SDK, leveraging models like Anthropic Claude, and can be customized with tools built using AWS Lambda and AgentCore Code Interpreter.</li>
+<li>The architecture enforces identity verification, human approval for all production data changes (using the Model Context Protocol’s Multi Round-Trip Requests), and includes built-in evaluations via AgentCore Evaluations.</li>
+<li>A key component is the orchestrator, built on AWS Agent Registry, which routes requests to the appropriate domain agent and manages security and governance across the federation.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-07</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock/" target="_blank" rel="noopener">Scale your existing agent CLI with AWS Batch and Amazon Bedrock</a></h3>
+    
+    <div class="summary"><p>Scale your existing agent CLI by running it in containers on AWS Batch with Amazon Bedrock for scalable, isolated, and cost-attributed processing.</p>
+<ul>
+<li>The solution packages an existing agent CLI into a container image and runs one instance per work item using AWS Batch and AWS Fargate, eliminating the need to rewrite the agent’s core logic.</li>
+<li>Each work item is processed in isolation, with fault tolerance achieved through containerization and the ability to resubmit failed jobs without reprocessing successful ones.</li>
+<li>Per-item cost attribution is enabled by capturing token usage and costs directly from the model invocation output, providing a detailed breakdown of expenses.</li>
+<li>The architecture leverages AWS IAM task roles for secure access to Amazon Bedrock, eliminating the need for API keys and enabling operation within a private subnet without internet access.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-07</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/" target="_blank" rel="noopener">Build a governed generative AI inference solution on Amazon Bedrock</a></h3>
+    
+    <div class="summary"><p>AWS released a solution for building a governed generative AI inference solution on Amazon Bedrock.</p>
+<ul>
+<li>The solution uses OpenID Connect (OIDC) sign-in with AWS Security Token Service (AWS STS) and IAM to control access to models and Regions.</li>
+<li>It provides a shared control point for managing usage, model access (currently Anthropic models by default, with optional OpenAI and open-weight model support like gpt-oss), and cost across various clients like Claude Code, Claude Desktop, and applications using AWS SDKs.</li>
+<li>The core components are an IAM OIDC identity provider and a Go binary named <code>credential-process</code> that handles credential exchange and optional quota checks.</li>
+<li>Optional modules provide server-side metering, guardrails (via Amazon Bedrock Guardrails), per-user quotas, and client telemetry, though these are disabled by default; the solution is deployed via CloudFormation and requires Python 3.10-3.13, Poetry, Git, and Go 1.24+ on an administrator machine.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-07</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/" target="_blank" rel="noopener">Foundation first: an agentic approach to foundation model development</a></h3>
+    
+    <div class="summary"><ul>
+<li>The post advocates for an “agentic approach” to foundation model (FM) development, prioritizing system-level design – data, tools, guardrails – <em>before</em> model training.</li>
+<li>Rather than immediately training models on proprietary data, teams should first build agentic systems with existing models (like those available on Amazon Bedrock) to identify specific capability gaps.</li>
+<li>Customization should follow a staged approach: prompt engineering, then retrieval/tools, then Supervised Fine-Tuning (SFT), and finally Continued Pre-Training (CPT) only when necessary, with CPT requiring very large, high-quality datasets (over 10 billion tokens suggested for Amazon Nova Forge).</li>
+<li>Success is measured by defining both technical metrics (e.g., accuracy) and business metrics (e.g., resolution time) and establishing a baseline system with an off-the-shelf model before any custom training occurs.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-07</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/" target="_blank" rel="noopener">Agentic OS: How AWS Quick runs and coordinates agents</a></h3>
+    
+    <div class="summary"><h2>Agentic OS: AWS Quick’s Agent Runtime</h2>
+<p>AWS Quick introduces the Agentic OS, an open-source operating system for running and coordinating AI agents. This system enables agents to operate persistently, survive interruptions, and collaborate on tasks.</p>
+<ul>
+<li>The Agentic OS utilizes a coordinator to manage AIThreads—representing running agents and their state—and allocates these threads to available workers for execution.</li>
+<li>Sessions, comprised of event logs, ensure agent work is preserved across interruptions (e.g., app closure) and allow seamless resumption on different devices.</li>
+<li>The architecture supports multiple surfaces (desktop, web, mobile) through configurations rather than code duplication, allowing a single runtime to serve all applications.</li>
+<li>A case study demonstrates the use of Agentic OS to rebuild AWS Quick's deep research agent, achieving a leading score (82.2 on the DRACO benchmark) and adding features like conversational planning and auditable research tracks.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-07</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/" target="_blank" rel="noopener">Optimize biomedical database agents on AgentCore with reinforcement learning</a></h3>
+    
+    <div class="summary"><p>AWS demonstrated improved accuracy in biomedical database querying using reinforcement learning (RL) to train specialized agents.</p>
+<ul>
+<li>Two agents, powered by Qwen3.6-27B, were trained using the AgentCore RL Toolkit (ART) to query Open Targets (via GraphQL) and GWAS Catalog (via SQL).</li>
+<li>RL training improved accuracy from 47.8% to 73.2% across 138 evaluation questions, with gains from resolving context/turn limits and improving answer selection.</li>
+<li>Integration with Codex and GPT Astra via the Model Context Protocol (MCP) achieved 73.9% accuracy (vs. 71.7% with raw tools) and reduced combined token usage by 75%.</li>
+<li>The trained agents and implementation details (code, database integrations, training recipe, and MCP deployment guide) are available as a Strands biomedical database agent example.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-07</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/" target="_blank" rel="noopener">Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore</a></h3>
+    
+    <div class="summary"><p>Nasuni AI Activate provides governed AI access to file data stored in platforms like Nasuni, leveraging Amazon Bedrock AgentCore and the Model Context Protocol (MCP).</p>
+<ul>
+<li>AI Activate uses Amazon Bedrock AgentCore to host an MCP server, enabling access to file data without data duplication or custom infrastructure deployment.</li>
+<li>The solution enforces existing file-level permissions <em>before</em> returning search results to AI applications, ensuring users only see authorized content.</li>
+<li>Nasuni AI Activate utilizes the open Model Context Protocol (MCP) for vendor-agnostic connectivity with AI apps like Claude and ChatGPT.</li>
+<li>Key AWS services used include Amazon Bedrock, Amazon S3, Amazon S3 Object Lambda, Amazon CloudFront, and Amazon DynamoDB, alongside Amazon API Gateway and AWS Lambda for authentication.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-07</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/" target="_blank" rel="noopener">How to use prompt caching for LLMs on Amazon SageMaker AI</a></h3>
+    
+    <div class="summary"><h2>Prompt Caching for LLMs on Amazon SageMaker AI</h2>
+<p>This post details how to utilize prompt caching with Large Language Models (LLMs) on Amazon SageMaker AI, leveraging the AWS SGLang Deep Learning Container (DLC) and RadixAttention. Implementing prompt caching significantly reduces time-to-first-token (TTFT) and improves GPU capacity by reusing the computed key/value (KV) state for shared prompt prefixes.</p>
+<ul>
+<li>The AWS SGLang DLC (v1.4.1, packaging SGLang 0.5.19) enables prefix caching by default using RadixAttention, which reuses KV state based on token sequences.</li>
+<li>Benchmarking with DeepSeek-R1-Distill-Qwen-1.5B and DeepSeek-R1-Distill-Qwen-7B on a single ml.g5.xlarge instance showed TTFT reductions of up to 96.4% with a shared 8,192-token prefix.</li>
+<li>Throughput increased up to 4.0x (6.26 requests/s vs. 1.56 requests/s for the 7B model) with caching enabled, decreasing the cost per million requests from $251.17 to $62.48.</li>
+<li>The results demonstrated that the hit rate is based on the prefix and not the whole prompt, and warm TTFT remains nearly flat regardless of prefix length, signifying that the savings primarily come from reusing the shared context instead of decoding.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-07</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/" target="_blank" rel="noopener">Governed AI at scale: How CNX built Dwight on Amazon Bedrock</a></h3>
+    
+    <div class="summary"><p>CNX Resources built “Dwight,” an AI assistant on Amazon Bedrock, to provide governed access to the company’s extensive data corpus (over 76 TB of documents and a multi-terabyte Snowflake data lake).</p>
+<ul>
+<li>Dwight utilizes Amazon Bedrock’s zero-operator access security model, ensuring CNX maintains control over its data and limits external access to two scoped exceptions (third-party parsing API and web search).</li>
+<li>The solution employs a multi-agent layer built with the Strands Agents SDK and Amazon Bedrock AgentCore runtime, routing questions to specialized agents for SharePoint documents (via Amazon Bedrock Knowledge Bases) and Snowflake data (with read-only access).</li>
+<li>CNX leverages Amazon Titan Text Embeddings V2 with pgvector in Amazon Aurora PostgreSQL for document embeddings and metadata-aware retrieval, improving search quality.</li>
+<li>Authorization is handled at query time using Microsoft Entra ID groups mapped to application roles that control data source access, avoiding data duplication and ensuring dynamic permission enforcement.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-07</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/" target="_blank" rel="noopener">Best practices for reducing image summarization costs with prompt engineering strategies</a></h3>
+    
+    <div class="summary"><ul>
+<li>This post details strategies for reducing the cost of image summarization pipelines while maintaining or improving quality, achieved through prompt engineering and architectural adjustments.</li>
+<li>A key technique is decomposing the summarization process into two calls: one to “observe” the image for complete information, and another to “refine and condense” that information into a concise, verified summary, yielding a +2.4 to +4.6 percentage point gain in accuracy.</li>
+<li>“Anti-fabrication guardrails” were implemented in prompts to prevent confidently stating details not supported by the image or provided CV signals (logos, text, numbers), improving trustworthiness without impacting recall.</li>
+<li>Tier-specific prompt optimization revealed that prompt tuning, rather than simply using a cheaper inference tier, was the limiting factor in maintaining quality, achieving production parity at one-third the cost with some configurations.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-07</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/" target="_blank" rel="noopener">Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore</a></h3>
+    
+    <div class="summary"><ul>
+<li>Policy in Amazon Bedrock AgentCore allows enforcement of content safety guardrails at the gateway level, evaluating requests and tool outputs before they reach the agent without modifying agent code.</li>
+<li>The system utilizes Amazon Bedrock Guardrails to evaluate inputs and outputs against configured thresholds for content safety (violence, hate speech) and security (injection, leakage, PII detection).</li>
+<li>Guardrail policies can either allow requests/responses below a threshold, block those exceeding it, or suppress model outputs based on evaluations using <code>context.input.*</code> or <code>context.output.*</code> data paths.</li>
+<li>The sample deployment includes an agent runtime, gateway with targets &amp; schemas, a policy engine with seven policies, and log deliveries accessible through AWS CDK, supporting both HTTP and Model Context Protocol (MCP) targets.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-07</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/" target="_blank" rel="noopener">Migrate your Microsoft Copilot agents to AWS Quick</a></h3>
+    
+    <div class="summary"><p>AWS Quick now supports importing Microsoft Copilot agents to reduce rework when transitioning platforms.</p>
+<ul>
+<li>The Agent To Quick Skill workflow adapts Copilot agents by transferring instructions, while requiring separate setup of knowledge sources and connectors.</li>
+<li>The workflow supports importing from a configuration file, Markdown definition, or via a guided field-by-field capture process.</li>
+<li>Users choose whether the result is a reusable skill (for repeatable tasks) or an agent (with its own configuration and grounding), and the workflow guides this decision.</li>
+<li>The process involves remapping knowledge sources and tools to AWS Quick equivalents (connectors, knowledge bases, etc.) and evaluating the migrated agent/skill against original test prompts for accuracy and completeness.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-07</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/" target="_blank" rel="noopener">Bring dashboards, datasets, and agents into one AWS Quick conversation</a></h3>
+    
+    <div class="summary"><p>AWS Quick now integrates dashboards, datasets, and AI agents into a single conversational interface.</p>
+<ul>
+<li>The integration utilizes the open Model Context Protocol (MCP) for discovering and calling tools, with the Amazon Bedrock AgentCore Gateway providing secure routing and identity management.</li>
+<li>AWS Quick handles the conversational UI and orchestration, while “skills” files manage intent routing, response rules, and domain context, directing questions to the appropriate source.</li>
+<li>The architecture supports five user personas—business leaders, field sellers, sales operations, technical field teams, and partner/specialist teams—delivering tailored responses based on their needs.</li>
+<li>The solution leverages managed services like AWS Quick and Amazon Bedrock AgentCore, alongside purpose-built tools running on AgentCore Runtime and existing dashboard/dataset tooling within Quick, minimizing custom development effort.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-07</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/" target="_blank" rel="noopener">Phoenix AWS Quick User Group gets hands-on with agentic AI</a></h3>
+    
+    <div class="summary"><ul>
+<li>AWS Quick now supports a unified cloud runtime allowing agents, Spaces, and workflows to function across web, mobile, and desktop environments.</li>
+<li>Quick Desktop is generally available, enabling local file access and browser automation capabilities alongside the cloud features.</li>
+<li>New releases include a refreshed mobile interface and the ability to share Quick Apps built in the console to Quick Desktop.</li>
+<li>A hands-on workshop focused on building with Quick Desktop, connecting local files, creating agents and schedules, utilizing Spaces for conversational analytics, and employing Flows for automation and research.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-07</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/" target="_blank" rel="noopener">How Commonwealth Bank of Australia built agentic data lineage</a></h3>
+    
+    <div class="summary"><p>Commonwealth Bank of Australia (CBA) built CommDataIQ, a conversational data intelligence application powered by generative AI to address challenges with data lineage in a complex, hybrid data environment.</p>
+<ul>
+<li>The solution uses Amazon Bedrock AgentCore and Amazon Neptune Analytics to create an agentic data lineage application, combining a property graph with generative AI for natural-language data discovery and impact assessment.</li>
+<li>The architecture includes five stages: data source ingestion &amp; expert knowledge, AWS Step Functions &amp; Lambda for curation, Amazon Neptune Analytics &amp; S3 for graph storage, Amazon Bedrock AgentCore with tools for AI reasoning, and AWS Amplify for a user interface.</li>
+<li>The agent utilizes five skills – lineage traceability, pipeline optimization, impact analysis, data hygiene, and data freshness – accessed through narrowly scoped tools running openCypher queries against the Neptune Analytics graph to limit hallucinations and ensure grounded responses.</li>
+<li>CBA measured significant results including reduced lineage investigation times (weeks to minutes), &gt;50% reduction in impact analysis time, 40% faster ML model development, and identification of duplicate data assets and pipeline optimization opportunities.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-07</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/" target="_blank" rel="noopener">Unify multi-service authentication for AI agents with AgentCore Gateway</a></h3>
+    
+    <div class="summary"><p>AgentCore Gateway unifies authentication for AI agents accessing multiple backend services, eliminating the need to manage individual credentials for each service.</p>
+<ul>
+<li>It supports three authentication models: user OAuth (authorization code), machine-to-machine OAuth (client credentials), and AWS IAM role-based signing.</li>
+<li>The gateway uses a Model Context Protocol (MCP) endpoint (version 2025-11-25) as a single point of contact, handling credential storage, rotation, and signing requests on the agent’s behalf.</li>
+<li>AgentCore Identity, a credential store within AgentCore, manages OAuth credentials and token refresh operations, minimizing agent involvement in authentication.</li>
+<li>Cedar policies can be used to govern AI agent tool access, allowing administrators to define fine-grained access rules, while a log-only mode, or request interceptors can trace decisions.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-07</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/" target="_blank" rel="noopener">High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache</a></h3>
+    
+    <div class="summary"><ul>
+<li>This post details a multi-tiered caching architecture using Amazon Bedrock AgentCore and Amazon ElastiCache to accelerate document and image search for conversational agents.</li>
+<li>The architecture utilizes four caching tiers: full text, summary with image inventory, page image encodings (PNGs), and vision model results, keyed by document content hash.</li>
+<li>Performance testing showed sub-millisecond cache reads, reducing response times from 3–12 seconds to under 1 millisecond and significantly reducing redundant processing and costs.</li>
+<li>The solution selectively retrieves images based on relevance identified in the cached summary, reducing image payload size by up to 88% and vision model costs accordingly.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-07</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/" target="_blank" rel="noopener">Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio</a></h3>
+    
+    <div class="summary"><ul>
+<li>Amazon SageMaker Studio now supports submitting PyTorch and Ray training jobs and deploying models to SageMaker HyperPod clusters using EKS orchestration via single-page forms with live YAML previews.</li>
+<li>The HyperPod Observability add-on integrates Kubernetes conditions, events, and CloudWatch logs directly into workload detail pages within SageMaker Studio, alongside metrics from Amazon Managed Service for Prometheus.</li>
+<li>Data scientists can define reusable compute configurations (instance type, GPU count, etc.) as validated presets within Studio for use across their HyperPod cluster, and manage workload priority using a unified task queue view via the HyperPod Task Governance add-on.</li>
+<li>To use these features, HyperPod clusters using EKS orchestration must have the HyperPod Training Operator, HyperPod Inference Operator, KubeRay Operator, HyperPod Ray Endpoint Operator (Helm chart), HyperPod Task Governance add-on, and HyperPod Observability add-on installed.</li>
+</ul></div>
+    
+  </div>
   
   <div class="card">
     <div class="meta">
@@ -260,354 +614,6 @@
 <li>The gateway uses four weighted signals – KV cache headroom, queue depth, region proximity, and error rate (with configurable weights) – to determine the best cluster for each request, and automatically fails over if a cluster becomes unavailable.</li>
 <li>Setting up the gateway involves publishing clusters (enabling <code>globalRouting</code> in the <code>InferenceGatewayConfig</code>), creating the gateway specifying the clusters to route across, and authentication/authorization using SigV4 and IAM.</li>
 <li>The gateway operates routing fleets, manages private connectivity via AWS PrivateLink, and handles certificate validation, health checks, and rate limiting, reducing operational overhead for cross-cluster and cross-Region inference.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-11-20</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/introducing-managed-cluster-extensions-for-observability-and-user-management-in-amazon-sagemaker-hyperpod-slurm/" target="_blank" rel="noopener">Introducing managed cluster extensions for observability and user management in Amazon SageMaker HyperPod Slurm</a></h3>
-    
-    <div class="summary"><ul>
-<li>Amazon SageMaker HyperPod now offers “cluster extensions” – managed software packages for running nodes, initially for observability and user management.</li>
-<li>Observability extension (sagemaker-observability) collects node, GPU, EFA, Slurm job, and cluster metrics and sends them to CloudWatch or Amazon Managed Service for Prometheus.</li>
-<li>User management extension (sagemaker-user-management) creates/manages users &amp; groups, controls SSH/sudo access, and integrates with directory services like AWS Directory Service for Microsoft Active Directory.</li>
-<li>Extensions are declared via API or console, validated upfront, consistently applied across nodes, and report status/health; they are intended to complement rather than replace custom AMIs and lifecycle scripts.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-11-20</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/use-kimi-code-cli-with-models-on-amazon-bedrock/" target="_blank" rel="noopener">Use Kimi Code CLI with models on Amazon Bedrock</a></h3>
-    
-    <div class="summary"><p>Kimi Code CLI v2.7.0 introduces a native provider for Amazon Bedrock, allowing authentication via existing AWS credentials.</p>
-<ul>
-<li>The new provider utilizes the standard AWS credential chain, including named profiles and SSO, eliminating the need for separate Bedrock API keys.</li>
-<li>The system uses <code>@aws/bedrock-token-generator</code> to create short-lived bearer tokens for authentication against Amazon Bedrock.</li>
-<li>Configuration is done via <code>config.toml</code>, specifying the <code>bedrock</code> provider type, AWS Region, and model ID (e.g., <code>global.moonshotai.kimi-k3.1</code>).</li>
-<li>Kimi K3.1 Pro Highspeed is used as an example, supporting features like streaming, configurable reasoning, and client-side tool calling, and requires appropriate IAM permissions for <code>bedrock:CallWithBearerToken</code>, <code>bedrock:GetInferenceProfile</code>, and <code>bedrock:InvokeModel</code>.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-11-20</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-inference-2026-launches-in-review-part-2/" target="_blank" rel="noopener">Amazon SageMaker Inference: 2026 launches in review, part 2</a></h3>
-    
-    <div class="summary"><ul>
-<li><strong>SageMaker Inference Recommendations</strong> now integrates with AI Studio (July 2026) and the Python SDK v3 (v3.17.0 and later), allowing teams to benchmark and optimize configurations directly within their existing workflows, including notebooks and CI/CD pipelines.</li>
-<li><strong>LoRA Adapter Support</strong> has been added to Inference Recommendations (September 2026), enabling teams to benchmark combinations of adapters and concurrency to optimize endpoints serving multiple use cases with a single foundation model.</li>
-<li><strong>SLA-Based Concurrency Search</strong> (September 2026) automates the process of finding the optimal concurrency level for endpoints based on defined latency, error rate, and throughput targets, utilizing a new <code>search_recipe</code> and AIPerf benchmarking.</li>
-<li><strong>Managed NVIDIA Dynamo on HyperPod Inference</strong> (November 2026) provides a managed serving engine for large models on HyperPod, offering multi-node serving, disaggregated prefill/decode, and KV-aware routing, compatible with vLLM, SGLang, and TensorRT-LLM.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-11-19</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/using-nvidia-runai-gpu-fractioning-on-amazon-eks/" target="_blank" rel="noopener">Using NVIDIA Run:ai GPU Fractioning on Amazon EKS</a></h3>
-    
-    <div class="summary"><p>NVIDIA Run:ai GPU Fractioning on Amazon EKS enables sharing a single GPU between multiple Kubernetes Pods with enforced memory limits.</p>
-<ul>
-<li>It builds upon NVIDIA's Multi-Process Service (MPS) with Kubernetes scheduling integration and per-Pod memory contracts.</li>
-<li>The validated example uses an Amazon EC2 g5.xlarge instance with an NVIDIA A10G GPU and establishes 8 GiB memory contracts, allocating 6 GiB per Pod.</li>
-<li>It utilizes the open-source NVIDIA Run:ai (KAI Scheduler and GPU Fractioning Operator v0.1.7, released October 13, 2026) and custom Amazon Linux 2023 images with NVIDIA driver 615.71.10.</li>
-<li>GPU fractioning is suited for workloads like interactive notebooks, short evaluation jobs, and small inference services needing enforced per-Pod GPU-memory limits on GPUs lacking MIG capabilities.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-11-19</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/polyai-dialog-rsn-1-is-now-on-amazon-sagemaker-jumpstart/" target="_blank" rel="noopener">PolyAI Dialog-RSN-1 is now on Amazon SageMaker JumpStart</a></h3>
-    
-    <div class="summary"><ul>
-<li>The PolyAI Dialog-RSN-1 model, designed for real-time complex dialog and reasoning about live calls, is now available on AWS Marketplace and Amazon SageMaker JumpStart.</li>
-<li>Dialog-RSN-1 processes audio directly (16-bit PCM mono at 16 or 24 kHz, or G.711/Opus transcoding required) and uses the OpenAI Realtime protocol, offering connections up to 30 minutes, currently English-only.</li>
-<li>SageMaker JumpStart offers one-click deployment with optimized profiles (Latency, Throughput, Cost, Balanced) and provides performance metrics like P50 latency and Time to First Token for instance sizing.</li>
-<li>The model operates within the user's AWS account, leveraging existing VPCs, IAM roles, and CloudWatch monitoring, ensuring data residency and auditability for live customer conversations.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-11-19</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/protect-agent-tool-calls-with-skyflow-and-amazon-bedrock-agentcore-gateway/" target="_blank" rel="noopener">Protect agent tool calls with Skyflow and Amazon Bedrock AgentCore Gateway</a></h3>
-    
-    <div class="summary"><ul>
-<li>Amazon Bedrock AgentCore Gateway now integrates with Skyflow Detect as a request and response interceptor to de-identify sensitive data before it reaches tools and models, and restore it before it’s read by the agent.</li>
-<li>Skyflow provides three protection modes – Shield the Tool, Shield the Model, and Shield the Document – utilizing reversible vault tokens or one-way tokens for data masking and document de-identification.</li>
-<li>The Skyflow interceptor is implemented as an AWS Lambda function attached to the AgentCore Gateway interception points, configurable via AWS Systems Manager Parameter Store, and designed to “fail closed” for security.</li>
-<li>The solution integrates with existing AgentCore features like Policy (using Cedar &amp; Dogwood) and Guardrails for layered protection, without requiring changes to agents or tools; the interceptor code is open source on GitHub.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-11-19</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/keep-inference-running-through-regional-capacity-shortfalls-with-cross-region-inference-routing-in-amazon-sagemaker-ai/" target="_blank" rel="noopener">Keep inference running through regional capacity shortfalls with cross-Region inference routing in Amazon SageMaker AI</a></h3>
-    
-    <div class="summary"><ul>
-<li>Amazon SageMaker AI introduces cross-Region inference routing via a new <code>Inference Router</code> resource, enabling a single invocation path for models served across multiple AWS Regions and accounts.</li>
-<li>The router prioritizes local destinations (same Region) and shifts traffic to other registered destinations only when local ones are unhealthy, using a health score based on server errors, throttles, and timeouts (excluding client errors or latency).</li>
-<li>Cross-Region traffic caps can be set on endpoints via <code>CreateEndpointConfig</code> with <code>CrossRegionTrafficConfig</code> (specifying <code>MaxInvocationsPerSecondPerInstance</code> and <code>MaxCrossRegionPercentPerEndpoint</code>) to limit overflow from other Regions.</li>
-<li>The system supports both real-time and asynchronous inference, retrying failed real-time requests once on another destination if the model wasn’t executed, and provides routing reason details in response metadata.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-11-19</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/from-learning-to-leaderboard-how-cisco-upskilled-1200-engineers-in-agentic-ai-with-aws-ai-league/" target="_blank" rel="noopener">From learning to leaderboard: How Cisco upskilled 1,200 engineers in agentic AI with AWS AI League</a></h3>
-    
-    <div class="summary"><p>AWS AI League enables organizations to upskill engineers in AI through gamified competition, focusing on hands-on building and learning.</p>
-<ul>
-<li>The program utilizes Amazon Bedrock AgentCore for building agents, allowing users to customize models and integrate tools like AgentCore memory and AWS Lambda Event Functions, while applying safety controls with Amazon Bedrock Guardrails.</li>
-<li>AWS AI League includes two challenges: an Agentic AI challenge where agents navigate a maze solving tasks (handling inappropriate content, code execution, web retrieval, data extraction) and a Model Customization challenge using Amazon SageMaker Studio to fine-tune models.</li>
-<li>Scoring in the Agentic AI challenge prioritizes token efficiency; the winning agent in the 2026 Cisco tournament minimized token usage by consolidating logic into a single agent instead of using multiple sub-agents.</li>
-<li>Cisco has successfully implemented AWS AI League within its “Transformation Fest,” engaging 1,200 engineers in the 2026 tournament and fostering a culture of AI skill development and cross-functional collaboration.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-11-19</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/optimize-ai-economics-on-amazon-bedrock-with-accentures-sequenced-approach/" target="_blank" rel="noopener">Optimize AI economics on Amazon Bedrock with Accenture’s sequenced approach</a></h3>
-    
-    <div class="summary"><ul>
-<li>Amazon Bedrock now supports cost allocation tags, enabling tracking of AI spend by team, workload, and agent through AWS Cost and Usage Reports (CUR 2.0) and Amazon Bedrock model invocation logging.</li>
-<li>Accenture’s Cost per Business Transaction (CpBT) framework aggregates costs (including failed attempts) associated with completing a business outcome, providing a business-focused metric for AI spend.</li>
-<li>Six optimization levers are detailed, categorized into three phases: Phase 1 (configuration only) utilizes prompt caching (up to 90% cost reduction) and batch inference (50% lower cost); Phase 2 (architectural changes) leverages intelligent prompt routing (up to 30% cost reduction) and RAG optimization; and Phase 3 (infrastructure/training investment) employs semantic caching (up to 74.5% hit rate &amp; 72.5% cost savings in benchmarks) and model distillation (up to 75% cost reduction, &lt;2% accuracy loss).</li>
-<li>Client engagements applying these levers resulted in token spend reductions ranging from 40-85%, with one telecom operator achieving a 68% reduction ($12M to $3.8M) via triage routing, semantic caching, and context compression, and a large enterprise achieving 85% savings with model tiering, prompt caching, and batch processing.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-11-19</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/amazon-polly-launches-voice-cloning-a-unique-voice-for-your-brand/" target="_blank" rel="noopener">Amazon Polly launches voice cloning: A unique voice for your brand</a></h3>
-    
-    <div class="summary"><ul>
-<li>Amazon Polly now offers voice cloning as a generally available, gated release, allowing users to create custom voices from as little as a few minutes of recorded speech.</li>
-<li>The voice cloning process involves recording a speaker, initiating voice creation via API or console, a quality check period, and then utilizing the cloned voice with the generative engine for text-to-speech synthesis.</li>
-<li>Cloned voices are currently supported in seven languages—English, Spanish, German, French, Italian, Portuguese, and Hindi—and are encrypted and access-controlled within the user’s AWS account.</li>
-<li>The service includes built-in consent and control mechanisms, including watermarking, IAM access control, and the option to encrypt voices with AWS KMS, alongside requirements to confirm speaker consent and adhere to AWS Responsible AI policies.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-11-19</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-agentcore-harness-adds-strands-harness-defaults-built-in-tools-and-lifecycle-hooks/" target="_blank" rel="noopener">Amazon Bedrock AgentCore harness adds Strands harness defaults, built-in tools, and lifecycle hooks</a></h3>
-    
-    <div class="summary"><ul>
-<li>Amazon Bedrock AgentCore harness is upgraded to use Strands harness, an open-source agent harness, providing a production-ready foundation with managed defaults for building AI agents.</li>
-<li>New lifecycle hooks (using AWS Lambda, Amazon SNS, or Amazon EventBridge) allow for deterministic checks and notifications at various points in the agent loop (before invocation, before/after tool calls, after invocation) to govern agent behavior.</li>
-<li>Managed defaults now include a recommended model, a task-oriented system prompt, automatic prompt caching (for Anthropic models), and proactive context management features like summarization and context offloading to reduce token costs.</li>
-<li>Built-in tools are included for planning, web retrieval, filesystem access, and task delegation, along with continued support for customer-provided Model Context Protocol (MCP) servers and other integrations.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-11-19</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/inside-amazon-connect-talent-the-science-of-structured-ai-interviews/" target="_blank" rel="noopener">Inside Amazon Connect Talent: The science of structured AI interviews</a></h3>
-    
-    <div class="summary"><ul>
-<li>Amazon Connect Talent leverages structured behavioral interviews, informed by I-O psychology, to provide a consistent hiring experience and improve prediction of job performance.</li>
-<li>The system builds interviews around job-related competencies, using behaviorally anchored scorecards with defined strength and concern signals, and adapts questioning based on candidate responses to gather sufficient evidence.</li>
-<li>Connect Talent separates the interview conversation from scoring, with AI gathering evidence and a separate process assigning scores (1-5) based on a fixed formula, flagging areas lacking sufficient evidence instead of penalizing candidates.</li>
-<li>Independent evaluation showed Connect Talent aligned with expert candidate scoring 89.3% of the time, and follow-up questions increased scores by up to 1.14 points on a five-point scale compared to initial responses alone.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-11-19</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-detects-latency-drift-idle-gpus-and-missed-optimizations-on-your-inference-endpoints/" target="_blank" rel="noopener">Amazon SageMaker AI now detects latency drift, idle GPUs, and missed optimizations on your inference endpoints</a></h3>
-    
-    <div class="summary"><p>Amazon SageMaker AI now automatically monitors generative AI inference endpoints for performance and cost optimization opportunities.</p>
-<ul>
-<li>Monitoring is enabled by default for vLLM serving containers on GPU instances, focusing on latency, GPU utilization, and serving configuration, without accessing request/response data.</li>
-<li>The system identifies three key findings: latency drift (week-over-week increases), unused GPU capacity, and configuration gaps (e.g., outdated serving containers or missing optimizations like speculative decoding).</li>
-<li>Findings are delivered via AWS Health notifications, linking to a SageMaker Studio agentic experience where recommendations can be benchmarked against the current configuration for response time, throughput, and cost.</li>
-<li>Recommendations are acted upon explicitly; no changes are deployed to production endpoints without user approval, and monitoring can be disabled via the <code>OPT_OUT_TRACKING</code> environment variable during model creation.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-11-19</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/run-your-whole-selling-business-in-aws-quick/" target="_blank" rel="noopener">Run your whole selling business in AWS Quick</a></h3>
-    
-    <div class="summary"><ul>
-<li>AWS Quick, integrated with the new Selling Partner plugin, provides a conversational AI interface for Amazon sellers to access and analyze their sales, inventory, and marketplace data.</li>
-<li>The Selling Partner plugin offers direct, live access to Seller Central data via a one-time sign-in, with granular permission controls (None, View, or Edit) for data categories.</li>
-<li>AWS Quick connects not only to Amazon data through the plugin and Amazon Ads MCP, but also to external business tools like storefronts, email, accounting systems, and team messaging for a holistic view.</li>
-<li>A limited-time offer provides 12 months of AWS Quick Plus, free, with access for 10 additional users, claimable by December 31, 2026, and the platform guarantees seller data security within the existing AWS infrastructure.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-11-19</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/how-the-bmw-group-governs-hundreds-of-agents-across-thousands-of-developers/" target="_blank" rel="noopener">How the BMW Group governs hundreds of agents across thousands of developers</a></h3>
-    
-    <div class="summary"><p>The BMW Group details its approach to governing hundreds of agents used by over 12,500 developers, focusing on scalable and compliant AI operations.</p>
-<ul>
-<li>The core of their solution is an “agent harness” – a runtime layer around a Large Language Model (LLM) providing execution loops, tool dispatch, memory management, and observability.</li>
-<li>Governance is enforced proactively and structurally through a framework-agnostic Model Context Protocol (MCP) gateway and agent registry, with graduated trust levels (Human-in-the-loop, Human-on-the-loop, Autonomous within guardrails) assigned per-step, rather than per-agent.</li>
-<li>They advocate for composing agents using a three-tier system: MCP tools (atomic integration contracts), Skills (domain-specific compositions of tools), and Flows (end-to-end orchestrations of skills), validating each tier independently in CI/CD pipelines.</li>
-<li>The architecture emphasizes specializing agents to improve independence, scalability, and cost-efficiency, supported by a centralized registry for discovery, governance, and deduplication, and codified infrastructure using tools like Terraform and AWS CloudFormation.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-11-19</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/enable-ai-agents-to-pay-for-aws-marketplace-x402-products-with-amazon-bedrock-agentcore-payments/" target="_blank" rel="noopener">Enable AI agents to pay for AWS Marketplace x402 products with Amazon Bedrock AgentCore payments</a></h3>
-    
-    <div class="summary"><ul>
-<li>Amazon Bedrock AgentCore payments now support AWS Marketplace purchases using x402-enabled software, APIs, and data, settling payments in USD on the developer’s existing AWS bill.</li>
-<li>The system uses the x402 protocol, where sellers provide a signed quote for services, and AgentCore payments validates this quote before issuing a payment token.</li>
-<li>Developers configure AWS Marketplace purchasing through a Payment Manager with a service-linked role, setting spending limits and approved sellers via AgentCore policy.</li>
-<li>Transactions are auditable via AWS CloudTrail and AWS Cost Explorer, and a GitHub sample is available to evaluate the setup, including steps for configuration and running a demo agent.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-11-19</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/full-fine-tuning-fft-on-sagemaker-ai-serverless-model-customization/" target="_blank" rel="noopener">Full Fine-Tuning (FFT) on SageMaker AI Serverless Model Customization</a></h3>
-    
-    <div class="summary"><p>Amazon SageMaker AI Serverless Model Customization now supports Full Fine-Tuning (FFT), enabling superior model quality by updating all model parameters simultaneously, overcoming limitations of methods like LoRA.</p>
-<ul>
-<li>FFT addresses the limitations of Low-Rank Adaptation (LoRA) by enabling full model parameter updates, improving performance on complex tasks with large datasets.</li>
-<li>Experiments on a Qwen3-4B base model using the Magicoder-Evol-Instruct-110K dataset showed FFT achieved 90.0% LLM-as-Judge semantic correctness, outperforming LoRA as dataset scale increased.</li>
-<li>Key hyperparameters for FFT include a learning rate of 2e-5 for large datasets, a maximum of 3 epochs to avoid catastrophic forgetting, and a global batch size optimized for noise reduction and sufficient optimization steps.</li>
-<li>The service offers serverless infrastructure, eliminating the need for GPU provisioning or distributed training configuration; switching between FFT and LoRA requires only changing <code>TrainingType.FULL</code> to <code>TrainingType.LORA</code> in the SageMaker Python SDK.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-11-18</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/from-reporting-to-reasoning-getting-enterprise-data-ready-for-ai-agents/" target="_blank" rel="noopener">From reporting to reasoning: Getting enterprise data ready for AI agents</a></h3>
-    
-    <div class="summary"><p>AWS Quick is evolving into a unified AI assistant for work, moving beyond traditional business intelligence.</p>
-<ul>
-<li><strong>AWS Quick Agents &amp; Skills</strong> enable turning natural language questions into reusable, multi-step actions for data-driven decision making.</li>
-<li><strong>Third-party connectors</strong> are built-in to AWS Quick, integrating with services like Salesforce, Slack, Google Drive, and Microsoft 365.</li>
-<li>The platform provides a <strong>unified workspace</strong> combining research, visual generation, and business artifact creation (presentations, documents, spreadsheets).</li>
-<li>The platform supports an <strong>AI analytics loop</strong> – Ask, Analyze, Automate, Act – and features centralized discovery with AI chat assistants organized by business area.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-11-18</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/how-stretto-built-an-ai-voice-agent-with-amazon-nova-2-sonic/" target="_blank" rel="noopener">How Stretto built an AI voice agent with Amazon Nova 2 Sonic</a></h3>
-    
-    <div class="summary"><ul>
-<li>Stretto built “Tara”, an AI voice agent powered by Amazon Nova 2 Sonic in Amazon Bedrock, to conduct bankruptcy intake interviews via phone, replacing a web form and reducing costs.</li>
-<li>Amazon Nova 2 Sonic's speech-to-speech functionality, processing both input and output in a single model, aimed to reduce latency and improve conversational flow compared to previous solutions.</li>
-<li>The architecture leverages Amazon Bedrock for access to both Amazon Nova 2 Sonic and Anthropic’s Claude 3 Haiku, alongside services like Amazon ECS, Aurora Serverless v2, and SQS, with a reported 95% reduction in per-minute voice cost.</li>
-<li>The team implemented a session continuation pattern to manage conversations exceeding the maximum duration of a single Amazon Nova 2 Sonic streaming session, and utilized a phased build approach with rigorous voice quality validation and adversarial testing.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-11-18</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/connect-amazon-bedrock-agentcore-gateway-to-private-apis-in-a-hub-and-spoke-network-with-centralized-inspection/" target="_blank" rel="noopener">Connect Amazon Bedrock AgentCore Gateway to private APIs in a hub-and-spoke network with centralized inspection</a></h3>
-    
-    <div class="summary"><p>Amazon Bedrock AgentCore Gateway can now connect to private APIs via a hub-and-spoke network with centralized inspection.</p>
-<ul>
-<li>The pattern utilizes Amazon VPC Lattice resource gateways, placed in a network account-owned VPC and routed through a transit gateway, to ensure all traffic passes a central firewall for inspection.</li>
-<li>A self-managed mode is used for the resource gateway, requiring the network team to own the gateway and its subnets, while application teams manage only their own resources via AWS RAM shares.</li>
-<li>The solution involves sharing one resource configuration per backend through AWS RAM, and the firewall requires specific stateful allow rules for traffic between resource gateways and tool VPCs, and from ALBs to identity providers.</li>
-<li>Token validation is performed on the internal ALB or private API to ensure only authorized requests from the Gateway reach the backend, utilizing JWT validation with client ID pinning and scope checks.</li>
 </ul></div>
     
   </div>

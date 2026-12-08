@@ -80,13 +80,41 @@
     </label>
   </div>
   <h1>Anthropic News & Blog Posts</h1>
-  <p class="generated-at">Generated 2026-12-07 11:15 UTC</p>
+  <p class="generated-at">Generated 2026-12-08 11:18 UTC</p>
   
   <p class="index-hint">Showing the most recent 30 articles.</p>
   
 
   
   <h2 class="month">December 2026</h2>
+  
+  <div class="card">
+    <div class="meta">
+      <span class="source">Anthropic</span> · 
+      <span>research</span>
+      <span> · 2026-12-07</span>
+    </div>
+    <h3><a href="https://www.anthropic.com/research/working-papers/2026-03" target="_blank" rel="noopener">Coding Agents in the Social Sciences</a></h3>
+    
+    <div class="summary"><p>A study by Anthropic researchers Lyttelton, Massenkoff, and Wilmers finds that adoption of coding agents correlates with increased research output, but causal effects are nuanced. Survey data collected between February and August 2026 showed that regular use of coding agents rose from 20% to 40% among social scientists. Researchers already using these agents began more empirical projects and published more papers graded as higher quality and requiring greater effort via an LLM assessment. </p>
+<p>To establish causality, 400 social scientists without existing coding agent use were randomly assigned access to <em>Claude Code</em> accounts. After six months, this group demonstrated nearly double the usage of coding agents, even after their free allocation ended, and initiated more empirical research. However, this group did not ultimately complete more papers, and the LLM-assessed quality and effort of completed papers were not significantly different from a control group.  The treated group primarily used <em>Claude Code</em> for coding and data management, unlike early adopters who expanded use to non-coding tasks.</p>
+<p>These findings suggest that research acceleration from coding agents may be concentrated among those who adopt them independently, and the extent of acceleration is dampened in tasks where coding agents are not used. The research did not find that coding agents increased time spent away from coding for the treated group.</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <span class="source">Anthropic</span> · 
+      <span>research</span>
+      <span> · 2026-12-07</span>
+    </div>
+    <h3><a href="https://www.anthropic.com/research/social-science-rct" target="_blank" rel="noopener">Can coding agents accelerate social science?</a></h3>
+    
+    <div class="summary"><p>A randomized controlled trial involving 1208 social scientists investigated the impact of access to <strong>Claude Code</strong> on research productivity. Researchers not already using coding agents were randomly assigned access to a two-month free trial of <strong>Claude Max</strong>, with 400 receiving access and 560 serving as a control group, alongside 248 “early adopters” already using such tools. Results showed that providing access to Claude Code increased AI use for data cleaning (34% vs. 25%), analysis (42% vs. 35%), and robustness checks (39% vs. 28%) among those given access.</p>
+<p>The study found that early adopters of coding agents already produced more research of higher quality as judged by an automated LLM grader. While those given access to Claude Code started 14% more empirical research projects, there was no significant difference in papers submitted or posted compared to the control group after six months. Notably, 31% of the treated group paid for <strong>Claude Max</strong> after the trial, versus 14% of the control group, suggesting perceived value.</p>
+<p>Researchers identified data availability and writing as key barriers to progress, indicating that automated coding support alone may not fully accelerate social science research. The findings highlight that realizing the potential of AI in science may require broader workflow integration beyond automating individual coding tasks. The complete data and methodology are available in the linked report.</p></div>
+    
+  </div>
   
   <div class="card">
     <div class="meta">
@@ -464,36 +492,6 @@
     <div class="summary"><p>Anthropic researchers, utilizing Claude, have determined the first 3D structure of a vault particle found in prokaryotic cells – specifically, a bacteriophage called L05. Vaults are large protein shells whose function remains unknown, but are present across most life. This work demonstrates that these prokaryotic vaults, assembled from 96 copies of a single L05 protein (9.5 megadaltons), can form complete structures, unlike previous indications from genomic data. The L05 vault is roughly 54nm long and 45nm wide, enclosing 25% more volume than mammalian vaults due to its spherical shape.</p>
 <p>Claude accelerated research significantly by assisting with literature searches, DNA construct design, optimizing particle isolation (reducing purification time from three days to 90 minutes), and processing cryo-electron microscopy (cryo-EM) data, resulting in a preliminary structural model within 34 hours. Alterations to the L05 protein were also engineered, demonstrating opportunities to modify vault size and assembly. The team identified an unidentified small molecule pocket within the structure, potentially coenzyme A, hinting at possible function. </p>
 <p>This success highlights a new collaborative workflow with Claude, and has already informed improvements to the model’s performance. Structures and additional data will be released soon, and the team invites collaboration to investigate the function of these newly discovered vaults.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <span class="source">Anthropic</span> · 
-      <span>research</span>
-      <span> · 2026-11-02</span>
-    </div>
-    <h3><a href="https://www.anthropic.com/research/provable-inference" target="_blank" rel="noopener">Progress on provable inference for large language models</a></h3>
-    
-    <div class="summary"><p>Anthropic has developed FlashProve, a system for cryptographically proving that AI responses originate from a specific model – a technique known as provable inference. This addresses concerns about model substitution or tampering by allowing verification of each response without revealing the model’s weights. FlashProve leverages zkSNARKs to achieve this, demonstrating significantly faster proof generation than previous open-source systems.</p>
-<p>Specifically, using a 400-billion parameter Llama 4 Maverick model (quantized to 4-bit precision), FlashProve generates proofs at approximately 110 tokens per second on a single H100 GPU, with each 1,024-token request requiring a 19 MB proof. This is 70-95 times faster than running inference with vLLM, a common open-source library. The system includes executable code, Lean formalizations (providing auditable security guarantees), and a technical report, all released under the Apache 2.0 license. </p>
-<p>The work aims to accelerate development in provable inference and demonstrate the practicality of zero-knowledge succinct arguments for verifying AI outputs, addressing challenges in AI pacing, tamper detection, and text provenance. However, the current release is a research prototype with limitations including a focus on integer models with greedy decoding and no guarantees against side-channel attacks.</p></div>
-    
-  </div>
-  
-  
-  <h2 class="month">October 2026</h2>
-  
-  <div class="card">
-    <div class="meta">
-      <span class="source">Anthropic</span> · 
-      <span>news</span>
-      <span> · 2026-10-28</span>
-    </div>
-    <h3><a href="https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions" target="_blank" rel="noopener">AI for Science expands to foundations and institutions</a></h3>
-    
-    <div class="summary"><p>Anthropic has expanded its “AI for Science” program, initiated in May 2025, to include 20 scientific foundations, institutions, and research groups globally. The program provides free credits for use with the Claude AI model to researchers working on high-impact scientific projects. Scientists are reportedly utilizing Claude to generate hypotheses, design experiments, analyze data, and communicate findings. </p>
-<p>Recent partnerships include HHMI Janelia Research Campus to develop the Model Hardware Standard (MHS) — a specification for safe AI operation of lab instruments currently in research preview — and support for the Allen Institute’s use of AI agents to analyze large datasets.  The program is also supporting projects such as FlyWire (neuroscience), LEAP (Earth system modeling), AstroPath (cancer research), gnomAD (genomics), Tau Ceti (mathematics), and the Centre for Population Genomics. Anthropic intends to continue expanding the program and share its impact on scientific discovery.</p></div>
     
   </div>
   

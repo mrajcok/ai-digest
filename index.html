@@ -115,7 +115,7 @@
 </head>
 <body>
   <h1>AI Digest</h1>
-  <p class="generated-at" id="generated-at" data-iso="2026-12-07T11:15:44.060469+00:00">Generated 2026-12-07 11:15 UTC</p>
+  <p class="generated-at" id="generated-at" data-iso="2026-12-08T11:18:12.634047+00:00">Generated 2026-12-08 11:18 UTC</p>
   <div class="top-bar">
     <p class="index-hint">Showing the 3 most recent from each vendor and the 1 most recent from each press source — see each company's page for more.</p>
     <label class="theme-toggle" title="Toggle light/dark theme">
@@ -132,11 +132,11 @@
 
   
   <section class="overview">
-    <h2 class="overview-heading">Today in AI — Overview for 2026-12-05</h2>
-    <p class="overview-meta">2026-12-05 · 4 vendor sources · vendor sources only</p>
-    <div class="overview-text"><p>Today’s AI news centers on proposals for managing AI development alongside practical reports on AI implementation in both the public and private sectors. Anthropic published a detailed argument advocating for a more nuanced approach to “pacing the frontier” of AI, moving beyond solely monitoring pretraining loss as a proxy for capability. While a model’s compression ability, reflected in its loss curve, offers <em>some</em> predictive value, Anthropic’s internal data demonstrates that capability gains – particularly those arriving from techniques like Reinforcement Learning – don’t consistently correlate with declining loss. They highlight how OpenAI’s GPT-4o, o1, and o3 demonstrated significant capability improvement without substantial loss reductions, and that models with similar loss scores can exhibit different levels of performance. Anthropic proposes combining loss tracking with measures of overall capability, the ability to evade monitoring, and the pace of AI’s self-improvement, along with a pause in training large models to ensure alignment and safety.</p>
-<p>In practical applications, OpenAI announced a significant partnership with the State of California to provide ChatGPT Enterprise access to its public servants. This agreement offers a compelling price structure—no monthly platform fee per user and a 50% usage discount—and builds on similar initiatives in Minnesota and North Carolina. The goal is to improve efficiency and service delivery – potentially accelerating application processing – for California’s large population by automating administrative tasks, and freeing up employees to address higher-level priorities. Agencies interested in participating can request quotes and access purchasing information through California’s OpenAI listing.</p>
-<p>Elsewhere, the startup Sierra reported dramatically increased development speed using OpenAI’s Codex, claiming to have implemented role-based access control—a project they estimated would take three months—in just two days. The company credits Codex’s built-in agent harness, which reduced the need for custom development and enabled it to generate over 50,000 lines of code and 100 pull requests with automated verification. This success, combined with 90% employee adoption of their internally built AI platform, demonstrates a tangible acceleration of engineering workflows through AI assistance. Finally, AWS announced new features for monitoring usage of its Quick and Kiro platforms, now providing detailed vended logs through S3 buckets, dashboards, and integration with Amazon Athena for custom reporting.</p></div>
+    <h2 class="overview-heading">Today in AI — since 2026-12-07</h2>
+    <p class="overview-meta">2026-12-08 · 23 vendor sources · vendor sources only</p>
+    <div class="overview-text"><p>The most significant news today centers around the emerging best practices for building and deploying AI agents, particularly within enterprise settings. Several AWS posts detail how to integrate agents with existing infrastructure and workflows, emphasizing governance, security, and cost optimization.  A case study from Carbon Arc highlights a dramatic reduction in data pipeline build times – from nearly two months to under three hours – using Amazon Bedrock AgentCore, using an agent platform called MACARON. Similarly, CNX Resources built “Dwight,” an AI assistant on Bedrock, prioritizing data governance and access control through a zero-operator access security model. Multiple announcements showcase AgentCore features for memory management, authentication (AgentCore Gateway), and content safety (Policy in AgentCore), underlining AWS’s commitment to providing a comprehensive, managed environment for enterprise AI. Several posts highlight the importance of prompt engineering, especially for image summarization, and demonstrate how to leverage caching and specialized agents tailored using reinforcement learning to optimize performance and cost. </p>
+<p>Beyond the specifics of AWS’s toolset, a broader theme focuses on the "agentic approach" to foundation model development.  AWS advocates prioritizing system-level design—data, tools, and guardrails—before training custom models, starting with off-the-shelf options and progressing to fine-tuning only when necessary. This approach is echoed in the success of Telia, who scaled team-owned AI agents using AgentCore’s federated design, enforcing strong identity verification and human oversight.  This suggests a shift towards building robust, governed AI systems incrementally rather than pursuing large-scale custom model training as a first step. </p>
+<p>Finally, several announcements pertain to simplifying agent portability and integration. AWS Quick now supports importing Microsoft Copilot agents and offers a unified environment – the “Agentic OS” — for running agents across multiple surfaces (web, mobile, desktop). Furthermore, Google and Kaggle are launching a free 5-day AI Evaluation Intensive course, hinting at growing recognition of the need for standardized and rigorous methods for assessing agent performance. There are announcements for developer tooling, like integrated dashboards and datasets in AWS Quick, and access solutions for existing data stores with Nasuni and Carbon Arc.</p></div>
   </section>
   
 
@@ -144,6 +144,34 @@
 
   
   <h2 class="section">Vendors</h2>
+  
+  <div class="card">
+    <div class="meta">
+      <a href="anthropic/" class="badge badge-anthropic">Anthropic</a>
+      <span>research</span>
+      <span> · 2026-12-07</span>
+    </div>
+    <h2><a href="https://www.anthropic.com/research/working-papers/2026-03" target="_blank" rel="noopener">Coding Agents in the Social Sciences</a></h2>
+    
+    <div class="summary"><p>A study by Anthropic researchers Lyttelton, Massenkoff, and Wilmers finds that adoption of coding agents correlates with increased research output, but causal effects are nuanced. Survey data collected between February and August 2026 showed that regular use of coding agents rose from 20% to 40% among social scientists. Researchers already using these agents began more empirical projects and published more papers graded as higher quality and requiring greater effort via an LLM assessment. </p>
+<p>To establish causality, 400 social scientists without existing coding agent use were randomly assigned access to <em>Claude Code</em> accounts. After six months, this group demonstrated nearly double the usage of coding agents, even after their free allocation ended, and initiated more empirical research. However, this group did not ultimately complete more papers, and the LLM-assessed quality and effort of completed papers were not significantly different from a control group.  The treated group primarily used <em>Claude Code</em> for coding and data management, unlike early adopters who expanded use to non-coding tasks.</p>
+<p>These findings suggest that research acceleration from coding agents may be concentrated among those who adopt them independently, and the extent of acceleration is dampened in tasks where coding agents are not used. The research did not find that coding agents increased time spent away from coding for the treated group.</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <a href="anthropic/" class="badge badge-anthropic">Anthropic</a>
+      <span>research</span>
+      <span> · 2026-12-07</span>
+    </div>
+    <h2><a href="https://www.anthropic.com/research/social-science-rct" target="_blank" rel="noopener">Can coding agents accelerate social science?</a></h2>
+    
+    <div class="summary"><p>A randomized controlled trial involving 1208 social scientists investigated the impact of access to <strong>Claude Code</strong> on research productivity. Researchers not already using coding agents were randomly assigned access to a two-month free trial of <strong>Claude Max</strong>, with 400 receiving access and 560 serving as a control group, alongside 248 “early adopters” already using such tools. Results showed that providing access to Claude Code increased AI use for data cleaning (34% vs. 25%), analysis (42% vs. 35%), and robustness checks (39% vs. 28%) among those given access.</p>
+<p>The study found that early adopters of coding agents already produced more research of higher quality as judged by an automated LLM grader. While those given access to Claude Code started 14% more empirical research projects, there was no significant difference in papers submitted or posted compared to the control group after six months. Notably, 31% of the treated group paid for <strong>Claude Max</strong> after the trial, versus 14% of the control group, suggesting perceived value.</p>
+<p>Researchers identified data availability and writing as key barriers to progress, indicating that automated coding support alone may not fully accelerate social science research. The findings highlight that realizing the potential of AI in science may require broader workflow integration beyond automating individual coding tasks. The complete data and methodology are available in the linked report.</p></div>
+    
+  </div>
   
   <div class="card">
     <div class="meta">
@@ -156,33 +184,6 @@
     <div class="summary"><p>Anthropic and OpenAI have independently discovered pre-existing weaknesses in the mathematical foundations of some internet cryptography. These findings, reported to the US government, do not impact NIST’s post-quantum standards or pose an immediate public threat, according to the joint statement. The companies support the government’s call to accelerate the adoption of post-quantum cryptography, which utilizes different mathematical principles. </p>
 <p>Both labs are accelerating their internal migration to post-quantum cryptography, aiming to complete the process for most systems by the first half of 2027, with critical systems prioritized. They emphasize proactive cryptographic testing of models before release to identify vulnerabilities and allow for defensive measures. Access to the specific findings has been restricted, and security around their models has been tightened to prevent aiding cryptographic attacks.</p>
 <p>The discovery is unrelated to Anthropic's prior lattice cryptography research. The companies are not publishing methods or timelines, citing the need for responsible disclosure and referencing guidance from the NSA. They argue that restricting research won't prevent adversaries from similar findings.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <a href="anthropic/" class="badge badge-anthropic">Anthropic</a>
-      <span>news</span>
-      <span> · 2026-12-05</span>
-    </div>
-    <h2><a href="https://www.anthropic.com/news/announcements" target="_blank" rel="noopener">Announcements</a></h2>
-    
-    <div class="summary"><p>Anthropic recently launched several new models and programs, alongside significant corporate developments. New models include Claude Opus 5.5 – positioned as leading in agentic coding and knowledge work, and 40% cheaper to run than Opus 5 – and Claude Sonnet 5.5, which boasts a 30%+ speed increase and up to 30% cost reduction compared to Sonnet 5. Claude Haiku 5.5 was also released as their fastest small model for tasks like summarization. Additionally, Claude Fable 5.2 and Mythos 5.2 were introduced as their most capable models for technical fields.</p>
-<p>The company completed its initial public offering on November 20, 2026, with 1,127,000,000 shares of Class A common stock sold at $83.00 per share, including full underwriter option exercise. Anthropic also announced a $100 million investment in the Claude Frontier Academy to train 10,000 engineers by the end of 2027, and has expanded its AI for Science program to include 20 partner institutions.  They’ve also launched verification programs focused on life sciences and cyber security, offering more permissive safeguards and reduced blocking for qualified professionals.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <a href="anthropic/" class="badge badge-anthropic">Anthropic</a>
-      <span>research</span>
-      <span> · 2026-12-04</span>
-    </div>
-    <h2><a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier" target="_blank" rel="noopener">Measuring model capabilities for pacing the frontier</a></h2>
-    
-    <div class="summary"><p>Anthropic shares its pretraining loss curve alongside OpenAI’s, proposing this as one metric for “pacing the frontier” of AI development—limiting progress until understanding and monitoring of AI behavior improves. Pretraining loss, measuring a model's ability to compress information, is a useful research tool for forecasting post-training strength, but has limitations as a sole pacing metric. While loss trends are informative, gains from Reinforcement Learning (RL) aren’t reflected in loss scores; for example, OpenAI’s GPT-4o, o1, and o3 demonstrated significant capability increases (as measured by the Anthropic ECI, or Epoch Capabilities Index) with minimal loss changes. </p>
-<p>Loss can also be “gamed” through training choices, and limiting pretraining alone may incentivize more potentially risky RL-driven development. Anthropic’s data shows that capability, as measured by its internal AECI, doesn't consistently track with pretraining loss. Models like Claude 3.5, 3.6, and 3.7 Sonnet exhibit similar loss but differing AECI scores (130, 133, and 140, respectively). </p>
-<p>Anthropic recommends a combined approach, including tracking overall capability with a metric like ECI, measuring a model’s ability to evade monitoring, and assessing the degree to which AI is accelerating its own development. They also advocate for a pause after training frontier models, as proposed by Dario Amodei, alongside robust safety metrics.</p></div>
     
   </div>
   
@@ -232,6 +233,24 @@
     <div class="meta">
       <a href="google/" class="badge badge-google">Google</a>
       <span>blog</span>
+      <span> · 2026-12-07</span>
+    </div>
+    <h2><a href="https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/" target="_blank" rel="noopener">Join Google and Kaggle’s new AI Evaluation Intensive</a></h2>
+    
+    <div class="summary"><p>Google and Kaggle are launching a free 5-day AI Evaluation Intensive course, running January 25-29, 2027, focused on building robust AI agent evaluation practices.</p>
+<ul>
+<li>The course is designed for developers and engineers who have deployed AI agents and aims to move beyond subjective "vibe checks" to repeatable, rigorous evaluation.</li>
+<li>Content each day includes a whitepaper, podcast, codelab, case study of a Kaggle benchmark, and a livestream.</li>
+<li>The curriculum is platform-agnostic, meaning the techniques learned are applicable to any model, framework, or technology stack.</li>
+<li>The course was created by Google researchers and engineers involved with public Kaggle benchmarks.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <a href="google/" class="badge badge-google">Google</a>
+      <span>blog</span>
       <span> · 2026-12-03</span>
     </div>
     <h2><a href="https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/" target="_blank" rel="noopener">3 Gemini holiday trends — and prompts to try</a></h2>
@@ -259,23 +278,6 @@
 <li>Genie 4, a real-time world generation model, is now accessible to Google AI Ultra subscribers, allowing dynamic environment control via prompts and offering developer access through the Gemini API for 720p/24fps generation.</li>
 <li>Gemini Omni 1.2 Flash is generally available, enabling 15-second video creation with improved consistency and a 30% cost reduction, with free monthly usage via Google Vids.</li>
 <li>Google expanded its TPU lineup with TPU 8tx (confidential inference) and TPU 8i Max (large context windows), alongside updates to Pixel 10, Apple CarPlay, and new eyewear integrating Gemini features.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <a href="google/" class="badge badge-google">Google</a>
-      <span>blog</span>
-      <span> · 2026-12-03</span>
-    </div>
-    <h2><a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/" target="_blank" rel="noopener">Introducing mid-conversation instructions in the Gemini API</a></h2>
-    
-    <div class="summary"><ul>
-<li>The Gemini API now supports updating system instructions and tools mid-conversation via the Interactions API, preserving prompt caching and reducing costs.</li>
-<li>Updates are implemented using a <code>system_input</code> step, placed before <code>user_input</code> within the input array, and take precedence over prior instructions.</li>
-<li>Tool updates are managed using <code>added_tools</code> and <code>removed_tools</code> fields within the <code>system_input</code> step, keeping the top-level tools list constant for cache efficiency.</li>
-<li>The feature is currently in public preview for all Gemini 4 models via the v1beta endpoint of the Interactions API, with Gemini Enterprise Agent Platform support coming soon.</li>
 </ul></div>
     
   </div>
@@ -337,15 +339,15 @@
     <div class="meta">
       <a href="aws/" class="badge badge-aws">AWS</a>
       <span>blog</span>
-      <span> · 2026-12-04</span>
+      <span> · 2026-12-07</span>
     </div>
-    <h2><a href="https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/" target="_blank" rel="noopener">Monitor AWS Quick and Kiro usage and adoption across your organization</a></h2>
+    <h2><a href="https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/" target="_blank" rel="noopener">Cross-agent semantic memory with Amazon Bedrock AgentCore</a></h2>
     
     <div class="summary"><ul>
-<li>AWS Quick now publishes usage events as vended logs, enabling detailed monitoring of platform adoption and cost allocation.</li>
-<li>A setup script automates the creation of S3 buckets, CloudWatch Logs deliveries, AWS Glue tables, and SPICE datasets (chat activity, agent hours, feedback, index usage) for usage reporting.</li>
-<li>Additional scripts can integrate Kiro usage reports and organizational data (from AWS IAM Identity Center) into the Quick datasets and dashboards.</li>
-<li>Data is refreshed daily at 02:00 UTC, and can be queried directly via Quick’s natural language interface or through Amazon Athena for custom reporting and reconciliation.</li>
+<li>Amazon Bedrock AgentCore provides a fully managed memory capability, AgentCore memory, for cross-agent knowledge sharing using hierarchical namespaces and configurable memory strategies.</li>
+<li>AgentCore memory supports three key mechanisms: hierarchical namespaces for logical grouping of memories, memory strategies to automatically extract structured knowledge from conversations, and semantic retrieval for meaning-based search.</li>
+<li>The example implementation utilizes <code>boto3</code> (version &gt;= 1.43.0) to create a shared memory resource, ingest events from Sales, Support, and Recommendation agents, and retrieve customer context based on a consistent <code>actorId</code>.</li>
+<li>Security is handled via AWS IAM roles with least-privilege access, scoping permissions to specific namespaces and utilizing condition keys like <code>actorId</code> and <code>namespace</code> for fine-grained control.</li>
 </ul></div>
     
   </div>
@@ -354,16 +356,15 @@
     <div class="meta">
       <a href="aws/" class="badge badge-aws">AWS</a>
       <span>blog</span>
-      <span> · 2026-11-30</span>
+      <span> · 2026-12-07</span>
     </div>
-    <h2><a href="https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/" target="_blank" rel="noopener">Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI</a></h2>
+    <h2><a href="https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/" target="_blank" rel="noopener">How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore</a></h2>
     
-    <div class="summary"><p>Amazon SageMaker AI introduces the Fine-Tuning FLOPs Meter, an open-source toolkit for tracking compute used during Large Language Model (LLM) fine-tuning to help organizations navigate the EU AI Act requirements.</p>
-<ul>
-<li>The toolkit automatically calculates FLOPs using both architecture-based analytics and hardware-based GPU monitoring (NVML).</li>
-<li>It supports FLOPs estimation for full fine-tuning, LoRA, and Spectrum parameter-efficient methods, using enhanced formulas for accuracy.</li>
-<li>The toolkit determines the relevant FLOPs threshold (defaulting to 3.3×10²² FLOPs or using pretraining compute if provided) based on the EU AI Act guidelines.</li>
-<li>Tracking is activated via a single configuration flag (<code>compute_flops: true</code>) in SageMaker training jobs, and results are stored in JSON format, with options to persist to S3 or DynamoDB.</li>
+    <div class="summary"><ul>
+<li>Carbon Arc uses <strong>Amazon Bedrock AgentCore</strong> to automate the creation of data pipelines that previously required extensive manual coding, reducing build time from a median of 59 days to approximately 2.5 hours.</li>
+<li>The core of their implementation is <strong>MACARON</strong>, an agent platform built on <strong>AgentCore runtime</strong> utilizing <strong>Anthropic Claude models</strong> accessed through <strong>Amazon Bedrock</strong>.</li>
+<li><strong>AgentCore Gateway</strong> and <strong>AgentCore Identity</strong> manage secure access to tools like GitHub and Linear, while <strong>AgentCore Observability</strong> integrates with <strong>Amazon CloudWatch</strong> for monitoring and cost tracking.</li>
+<li>The automated process generates code with under 2% human modification for two recent data assets, with a median model cost of $23 per pipeline, and reduces overall delivery time to as little as four days, however the review process remains a rate limiting step.</li>
 </ul></div>
     
   </div>
@@ -372,16 +373,16 @@
     <div class="meta">
       <a href="aws/" class="badge badge-aws">AWS</a>
       <span>blog</span>
-      <span> · 2026-11-24</span>
+      <span> · 2026-12-07</span>
     </div>
-    <h2><a href="https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/" target="_blank" rel="noopener">Introducing the Amazon Bedrock Trusted Access API with Anthropic’s Enterprise Frontier Safeguards and Enterprise Data Controls</a></h2>
+    <h2><a href="https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/" target="_blank" rel="noopener">How Telia scales team-owned AI agents on Amazon Bedrock AgentCore</a></h2>
     
-    <div class="summary"><p>Amazon Bedrock now offers the Trusted Access API, providing a central location to discover and enroll in model provider programs like Anthropic’s Enterprise Frontier Safeguards (EFS) and Enterprise Data Controls (EDC).</p>
+    <div class="summary"><p>Telia scaled AI agents across its organization using Amazon Bedrock AgentCore to reduce support costs and improve metadata quality.</p>
 <ul>
-<li>EFS and EDC are generally available for Claude Fable, Claude Mythos, Claude Opus 5.5 and Sonnet 5.5 (via the Cyber Verification Program), allowing access to Anthropic’s most capable models with enhanced safety and data controls.</li>
-<li>EFS enables customers to retain data within their own AWS account (S3 bucket encrypted with their KMS key), ensuring neither Anthropic nor AWS accesses or uses it for training, with automated safety monitoring creating Safety Cases for review.</li>
-<li>EDC offers the same safety monitoring but stores retained data in Amazon-managed storage encrypted with AWS-managed keys, simplifying setup for customers without strict data residency requirements.</li>
-<li>The Trusted Access API allows administrators to control enrollment via IAM policies and SCPs, and supports checking eligibility and enrollment status across accounts, organizations, and projects.</li>
+<li>The solution uses a federated design with team-owned agents, each with its own trust boundary and access to internal APIs via AWS networking and AgentCore Gateway.</li>
+<li>Agents are built using Amazon Bedrock and the Strands Agents SDK, leveraging models like Anthropic Claude, and can be customized with tools built using AWS Lambda and AgentCore Code Interpreter.</li>
+<li>The architecture enforces identity verification, human approval for all production data changes (using the Model Context Protocol’s Multi Round-Trip Requests), and includes built-in evaluations via AgentCore Evaluations.</li>
+<li>A key component is the orchestrator, built on AWS Agent Registry, which routes requests to the appropriate domain agent and manages security and governance across the federation.</li>
 </ul></div>
     
   </div>
@@ -437,16 +438,16 @@
     <div class="meta">
       <a href="techcrunch/" class="badge badge-techcrunch">TechCrunch</a>
       <span>news</span>
-      <span> · 2026-12-06</span>
+      <span> · 2026-12-07</span>
     </div>
-    <h2><a href="https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/" target="_blank" rel="noopener">Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’</a></h2>
+    <h2><a href="https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/" target="_blank" rel="noopener">QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety</a></h2>
     
-    <div class="summary"><p>Pangram CEO Max Spero acknowledged limitations in the accuracy of their AI detection tool.</p>
+    <div class="summary"><p>QIZ Security secured $19 million in Series A funding led by Team8 to bolster its cryptographic security platform.</p>
 <ul>
-<li>Pangram aims for 100% accuracy in identifying fully human-written text, but acknowledges errors, particularly with “mixed text” (human and AI combined).</li>
-<li>The company recently raised $50 million in funding led by Andreessen Horowitz.</li>
-<li>Pangram’s detection flagged portions of a LessWrong blog post as potentially AI-generated, despite the author’s claim of fully human authorship, potentially due to influence from a prior conversation with the Sol 6.2 AI.</li>
-<li>Increasing scrutiny of Pangram’s accuracy coincides with wider concerns about AI detection impacting authors, particularly those whose writing styles may be misinterpreted as AI-generated due to their educational backgrounds.</li>
+<li>QIZ offers a “Cryptographic Posture Management” platform designed to assess and remediate an organization’s existing encryption infrastructure.</li>
+<li>Key features include a “Cryptographic Bill of Materials” for auditing defenses and assistance migrating to federally recommended encryption standards.</li>
+<li>The company focuses on identifying weak encryption, including systems vulnerable to both current and future threats from AI and quantum computing.</li>
+<li>QIZ currently serves clients in financial services, government, industrial, and telecommunication sectors and reports a recent surge in demand.</li>
 </ul></div>
     
   </div>
@@ -455,11 +456,17 @@
     <div class="meta">
       <a href="arstechnica/" class="badge badge-arstechnica">Ars Technica</a>
       <span>news</span>
-      <span> · 2026-12-04</span>
+      <span> · 2026-12-07</span>
     </div>
-    <h2><a href="https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/" target="_blank" rel="noopener">Ars Live: How to make sure AI benefits society</a></h2>
+    <h2><a href="https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/" target="_blank" rel="noopener">Tidal is getting rid of 29 million AI songs nobody asked for</a></h2>
     
-    <div class="summary"><p>Ars Technica will host a live discussion on December 8th with Alondra Nelson, former OSTP director, regarding AI policy and societal impact. The discussion will focus on aligning AI development with societal needs, specifically considering user rights and industry regulations. Nelson will share insights informed by her work on the AI Bill of Rights and assess whether the current rapid pace of AI development necessitates a shift in thinking. The event will be streamed live on YouTube at 1:30 pm Eastern, with an opportunity for audience questions.</p></div>
+    <div class="summary"><p>Tidal will remove approximately 29 million AI-generated songs from its platform starting December 9.</p>
+<ul>
+<li>Tidal is implementing a ban on fully AI-generated music, aiming to differentiate its catalog and address user complaints about “AI slop.”</li>
+<li>Approximately 43% of tracks submitted to Tidal in the three months prior to the policy change were flagged as AI-generated, averaging 85,000 songs daily.</li>
+<li>Tidal is partnering with Ircam Amplify to utilize a detection service with a claimed false-positive rate of under 0.02% to identify and remove AI-generated content.</li>
+<li>Artists can appeal decisions if they believe their music was incorrectly identified as AI-generated; the platform previously attempted demonetization of AI music without success.</li>
+</ul></div>
     
   </div>
   
