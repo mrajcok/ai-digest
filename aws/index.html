@@ -80,13 +80,83 @@
     </label>
   </div>
   <h1>AWS News & Blog Posts</h1>
-  <p class="generated-at">Generated 2026-12-08 11:18 UTC</p>
+  <p class="generated-at">Generated 2026-12-09 11:24 UTC</p>
   
   <p class="index-hint">Showing the most recent 30 articles.</p>
   
 
   
   <h2 class="month">December 2026</h2>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-08</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/" target="_blank" rel="noopener">Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime</a></h3>
+    
+    <div class="summary"><ul>
+<li>AWS announced new capabilities for deploying Strands Box – an open-source sandbox with policy-governed isolation – on Amazon Bedrock AgentCore runtime via the AgentCore CLI.</li>
+<li>Strands Box uses the Dogwood governance language to control agent behavior, allowing fine-grained control over file access, commands, HTTP requests, and Model Context Protocol (MCP) tool calls.</li>
+<li>The deployment utilizes a layered isolation approach, combining a Firecracker microVM (AgentCore runtime), Strands Box, an AgentCore gateway for credential management, and optionally a private VPC for network isolation.</li>
+<li>The AgentCore CLI simplifies deployment by automating the creation of necessary AWS resources (VPC, gateway, IAM roles) and ensuring consistent policy application between local development and production environments.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-08</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/" target="_blank" rel="noopener">How CentralSquare builds and tests software with AI-driven development</a></h3>
+    
+    <div class="summary"><ul>
+<li>CentralSquare Technologies achieved significant development speed improvements—reducing task times from weeks/hours to days/minutes—by integrating AI into their software development lifecycle (AI-DLC) between March and June 2026.</li>
+<li>The core technical implementation involved connecting AI coding tools, specifically Kiro and Claude Code (running Anthropic Claude models on Amazon Bedrock), to their DevOps system via the Model Context Protocol (MCP) to enable agentic AI and multi-step task automation.</li>
+<li>Teams created reusable “skills” – automated workflows – such as defect resolution, change impact analysis, and parallel code/test development, stored in a shared library accessible to over 100 engineers.</li>
+<li>Providing AI models with extensive codebase context – through <code>CLAUDE.md</code> files, AWS Transform analysis, and semantic indexing via MCP – significantly improved planning artifact generation compared to previous spec-driven workflows.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-08</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/" target="_blank" rel="noopener">Get transcripts in seconds with the new Amazon Transcribe synchronous API</a></h3>
+    
+    <div class="summary"><p>Amazon Transcribe introduces a synchronous API, <code>TranscribeAudio</code>, for generating full transcripts in seconds from complete audio files (up to 1 hour / 25MB inline or 500MB from S3).</p>
+<ul>
+<li>The API provides a single request/response model, eliminating job management and polling required by the batch transcription method.</li>
+<li>It supports existing Amazon Transcribe features including word-level timestamps, smart formatting, language identification, speaker diarization (2-30 speakers), channel identification (up to 2 channels), custom vocabularies, vocabulary filtering and PII redaction (in supported languages).</li>
+<li>Supported audio formats are WAV, MP3, FLAC, M4A, MP4, Ogg, WebM, and AMR, with best accuracy achieved using lossless formats like FLAC.</li>
+<li>The API is available in multiple AWS Regions and is priced at $0.0070 per minute of audio, billed per second.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-08</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/" target="_blank" rel="noopener">Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200</a></h3>
+    
+    <div class="summary"><p>Odyssey achieved significant performance gains optimizing their Odyssey-2 Max world model for real-time inference on Amazon EC2 P6-B200 instances.</p>
+<ul>
+<li>Initial lift-and-shift to the P6-B200 (from H100) yielded a 1.6x performance increase, below the hardware’s theoretical 2.3x capability.</li>
+<li>Phase 1 optimizations – including CUDA Graphs to reduce kernel launch overhead, improved kernel fusion, and adoption of FlashAttention-4 – increased performance to 2.1x over H100, achieving 13.3 FPS.</li>
+<li>Profiling revealed 18% GPU idle time initially, reduced to 0.4% after CUDA Graph implementation, and identified missed kernel fusion opportunities.</li>
+<li>Further optimizations using MXFP8 kernels bridged the remaining performance gap to meet the 16 FPS target, demonstrating the importance of lower-precision matrix multiplications for maximizing throughput.</li>
+</ul></div>
+    
+  </div>
   
   <div class="card">
     <div class="meta">
@@ -545,75 +615,6 @@
 <li>Deterministic steps have been added to Quick Flows, supporting longer-running workflows and larger data volumes for consistent and verifiable results.</li>
 <li>A redesigned web application provides a home screen with prioritized tasks, a consolidated "Customize" section for managing agents and skills, and cross-platform synchronization.</li>
 <li>Multi-agent orchestration allows for complex requests to be handled by multiple specialized agents simultaneously, combining their outputs into a single response, and new connectors have been added for Meta ads and Amplitude.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-11-20</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/introducing-enhanced-observability-in-amazon-sagemaker-hyperpod-to-diagnose-gpu-training-issues/" target="_blank" rel="noopener">Introducing enhanced infrastructure observability in Amazon SageMaker HyperPod</a></h3>
-    
-    <div class="summary"><ul>
-<li>Amazon SageMaker HyperPod now includes enhanced observability features for diagnosing GPU training issues, utilizing Amazon CloudWatch’s DetectGroupOutliers API to identify anomalous GPU behavior (utilization, memory, temperature, power, SM clock).</li>
-<li>Static diagnostic rules have been added to detect common failure patterns like GPU hardware faults (XID/ECC errors), EFA throughput drops, and thermal throttling.</li>
-<li>Telemetry is collected at two levels: default metrics (every 30 seconds, low overhead) and advanced metrics (optional, more detailed GPU/network/host data).</li>
-<li>Observability can be configured to use either Amazon CloudWatch (new default, lower pricing) or Amazon Managed Service for Prometheus as a metric store, with prebuilt dashboards available in both.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-11-20</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents/" target="_blank" rel="noopener">Announcing Amazon Textract Insights: Verifiable generative AI for documents</a></h3>
-    
-    <div class="summary"><ul>
-<li>Amazon Textract Insights is a generative AI feature within Amazon Textract, enabling users to extract data from documents by describing desired fields in natural language, without requiring model training.</li>
-<li>It handles mixed document packets (e.g., mortgage applications containing W-2s, payslips, and notes) by splitting them, matching content to defined blueprints, and extracting fields with associated confidence scores and page-level grounding.</li>
-<li>Blueprints are defined using JSON Schema, allowing users to leverage pre-built AWS blueprints (W-2, 1040, etc.) or create custom ones, and specifying whether fields should be read verbatim or inferred.</li>
-<li>The service provides both explicit (directly read) and inferred fields, each with confidence scores and grounding information aiding in auditable automation and enabling teams to focus manual review efforts.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-11-20</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai/" target="_blank" rel="noopener">How Standard Bank Group automates AI risk assessment for generative AI</a></h3>
-    
-    <div class="summary"><p>Standard Bank Group automated AI risk assessment for generative AI use cases using AWS services to accelerate governance and maintain compliance.</p>
-<ul>
-<li>The solution leverages the AWS Well-Architected Tool, AWS Step Functions, and Amazon Bedrock (using a foundation model via “LLM-as-a-judge”) to automate evidence gathering and testing against internal policies and international AI standards.</li>
-<li>The automated assessment pipeline incorporates four steps: evidence collection via a custom agent, pipeline examination of artifacts (documentation, code, live tests), LLM-based evaluation against controls, and report generation (executive presentation, mitigation checklist, technical report, CloudWatch dashboard).</li>
-<li>Amazon Bedrock Guardrails are used to protect AI model interactions, and evaluations are run multiple times to ensure consistency, with all judgments and evidence stored for review and auditing.</li>
-<li>A “question factory” allows internal policies to be translated into automated checks, enabling policy updates to automatically become test changes, reducing manual rework.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-11-20</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/introducing-amazon-sagemaker-hyperpod-global-inference-gateway-one-endpoint-across-regions-and-clusters/" target="_blank" rel="noopener">Introducing Amazon SageMaker HyperPod Global Inference Gateway: One endpoint across Regions and clusters</a></h3>
-    
-    <div class="summary"><ul>
-<li>Amazon SageMaker HyperPod introduces a Global Inference Gateway, providing a single managed endpoint to route requests across registered HyperPod clusters, even across AWS Regions.</li>
-<li>The gateway uses four weighted signals – KV cache headroom, queue depth, region proximity, and error rate (with configurable weights) – to determine the best cluster for each request, and automatically fails over if a cluster becomes unavailable.</li>
-<li>Setting up the gateway involves publishing clusters (enabling <code>globalRouting</code> in the <code>InferenceGatewayConfig</code>), creating the gateway specifying the clusters to route across, and authentication/authorization using SigV4 and IAM.</li>
-<li>The gateway operates routing fleets, manages private connectivity via AWS PrivateLink, and handles certificate validation, health checks, and rate limiting, reducing operational overhead for cross-cluster and cross-Region inference.</li>
 </ul></div>
     
   </div>
