@@ -80,13 +80,49 @@
     </label>
   </div>
   <h1>AWS News & Blog Posts</h1>
-  <p class="generated-at">Generated 2026-12-09 11:24 UTC</p>
+  <p class="generated-at">Generated 2026-12-10 11:18 UTC</p>
   
   <p class="index-hint">Showing the most recent 30 articles.</p>
   
 
   
   <h2 class="month">December 2026</h2>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-09</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/" target="_blank" rel="noopener">AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay</a></h3>
+    
+    <div class="summary"><p>AgentCore payments now supports agentic commerce, enabling agents to complete purchases within a chat window using Stripe, PayPal, and Amazon Pay.</p>
+<ul>
+<li>The new capabilities allow merchants to build shopping agents that facilitate transactions without redirecting the buyer to a separate payment page, maintaining conversational flow.</li>
+<li>AgentCore payments addresses key commerce challenges for agents, including verifying buyer authorization, securing payment credentials, and controlling spending limits, enforced through a signed record of the transaction.</li>
+<li>Developers can integrate AgentCore payments into their agents using the AgentCore Python SDK, CLI, or console, and leverage a unified API for supported payment providers.</li>
+<li>The system supports various payment timing options: immediate checkout, charging upon shipment (including split shipments), or pre-approval for future purchases, with configurable spending limits and observability features.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-09</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/" target="_blank" rel="noopener">Enable safe agentic payments through your agent with AgentCore payments</a></h3>
+    
+    <div class="summary"><p>Amazon Bedrock AgentCore payments introduces a managed solution for adding secure payment processing to AI agents, bridging the gap between product discovery and checkout.</p>
+<ul>
+<li>The service provides a unified API compatible with Stripe, PayPal, and Amazon Pay, isolating payment credential access and leveraging existing merchant relationships.</li>
+<li>A key feature is a hosted buyer approval widget, displaying transaction details and requiring explicit confirmation before any charges are made, mitigating risks from agent "hallucinations."</li>
+<li>AgentCore payments uses signed mandates (ES256 JWS) to gate payments, ensuring the cart contents haven’t been tampered with since approval and preventing unauthorized charges.</li>
+<li>The system integrates with Amazon Bedrock AgentCore features like Policy guardrails and observability (CloudWatch metrics, logs, and traces) for enhanced control and auditability.</li>
+</ul></div>
+    
+  </div>
   
   <div class="card">
     <div class="meta">
@@ -581,40 +617,6 @@
 <li>The connector leverages Meta’s Ads Model Context Protocol (MCP) and supports tasks like performance analysis, catalog creation, and campaign editing via AI-powered prompts.</li>
 <li>Quick can integrate Meta ad data with first- and third-party data sources to build dashboards, documents, and automated workflows; use cases include campaign planning, creative refresh, and budget alignment.</li>
 <li>The connector requires permissions for actions like campaign creation or budget changes, presenting a confirmation step before execution within Meta Ads Manager.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-11-21</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill/" target="_blank" rel="noopener">Cut self-hosted LLM cost and latency with the distributed KV caching agent skill</a></h3>
-    
-    <div class="summary"><ul>
-<li>AWS has introduced distributed KV caching using Amazon ElastiCache to reduce costs and latency for self-hosted LLMs, potentially cutting inference costs by up to 40% and TTFT by up to 80%.</li>
-<li>An Agent Toolkit skill simplifies evaluation and setup, guiding coding agents through fit checks, sizing estimations using KVTrace (a no-charge tool for workload analysis), and configuration management for vLLM/SGLang engines.</li>
-<li>The skill supports coding agents like Kiro and Claude Code, and integrates with LMCache 0.5.8rc1+, vLLM 0.11.1+, and ElastiCache for Valkey 9.1+ on cache.i8ge.48xlarge nodes.</li>
-<li>The system utilizes best practices such as pre-deployment validation, configuration matching, and explicit approval for resource changes, focusing on scenarios where the benefits of caching outweigh the costs, determined by prompt length and repetition rate.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-11-21</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/" target="_blank" rel="noopener">New in AWS Quick: More capable flows, an updated web experience, and agents that work together</a></h3>
-    
-    <div class="summary"><ul>
-<li>AWS Quick now supports building, running, and refining business process flows entirely within chat, utilizing agents, skills, and tools with access to structured data.</li>
-<li>Deterministic steps have been added to Quick Flows, supporting longer-running workflows and larger data volumes for consistent and verifiable results.</li>
-<li>A redesigned web application provides a home screen with prioritized tasks, a consolidated "Customize" section for managing agents and skills, and cross-platform synchronization.</li>
-<li>Multi-agent orchestration allows for complex requests to be handled by multiple specialized agents simultaneously, combining their outputs into a single response, and new connectors have been added for Meta ads and Amplitude.</li>
 </ul></div>
     
   </div>

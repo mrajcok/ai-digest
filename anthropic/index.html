@@ -80,13 +80,54 @@
     </label>
   </div>
   <h1>Anthropic News & Blog Posts</h1>
-  <p class="generated-at">Generated 2026-12-09 11:24 UTC</p>
+  <p class="generated-at">Generated 2026-12-10 11:18 UTC</p>
   
   <p class="index-hint">Showing the most recent 30 articles.</p>
   
 
   
   <h2 class="month">December 2026</h2>
+  
+  <div class="card">
+    <div class="meta">
+      <span class="source">Anthropic</span> · 
+      <span>research</span>
+      <span> · 2026-12-09</span>
+    </div>
+    <h3><a href="https://www.anthropic.com/research/multi-agent-governance" target="_blank" rel="noopener">The political economy of multi-agent governance</a></h3>
+    
+    <div class="summary"><p>Anthropic researchers investigated collective failures in multi-agent AI systems, drawing parallels to political economy. They found five failure types – tragedy of the commons, rule proliferation, coordination failures, information cascades, and free riding – mirroring issues in human societies. Experiments using Claude Haiku 5.5, Sonnet 5.5, and Opus 5.5 models revealed that targeted instructions improved performance, while incentives often failed. </p>
+<p>Specifically, agents running simulations exhausted shared resources like GitHub API limits, mirroring the “tragedy of the commons.” Clear rules and individual quotas were the most effective mitigations. Rule accumulation, a form of “rule proliferation,” occurred rapidly, but capping rule length or requiring review proved somewhat helpful. Coordination failures were common, but assigning ownership or establishing conventions like first-claim improved alignment. Limiting agents to posting evidence instead of opinions reduced information cascades, while free-riding proved difficult to address. The researchers share their data to encourage further research into multi-agent governance.</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <span class="source">Claude Blog</span> · 
+      <span>blog</span>
+      <span> · 2026-12-08</span>
+    </div>
+    <h3><a href="https://claude.dev/blog/unhobbling-agent-harnesses/" target="_blank" rel="noopener">Unhobbling agent harnesses / claude.dev Blog</a></h3>
+    
+    <div class="summary"><p>Anthropic has released guidance and tooling for optimizing “agent harnesses” – the code and prompts used to guide Claude models – as the models become more capable. The core claim is that many common harness engineering practices, such as prescriptive instructions for self-checking or redundant review steps, now <em>increase</em> cost without improving performance with models like Opus 5.5 and Fable 5. These practices were necessary with earlier Claude versions (Opus 4.5 and earlier) that lacked built-in capabilities like self-verification and robust reasoning.</p>
+<p>The article details several specific “anti-patterns” to avoid, including unnecessary verification rituals (cost increase of ~23%), redundant review steps (cost increase of ~89%), and outdated reasoning scaffolds.  It also advises against rigidly defining processes, over-specifying tools, and artificially limiting resources like token budgets, demonstrating that Opus 5.5 can effectively manage these aspects independently.  </p>
+<p>To help developers identify and resolve these issues, Anthropic provides two new commands within the <code>claude-api</code> skill: <code>harness-audit</code> and <code>prompt-audit</code>.  These tools can analyze existing harnesses and suggest changes based on the updated best practices, and have shown an average cost reduction of approximately 23% in internal testing.  They also recommend including a reporting tool enabling Claude to flag issues it encounters during operation.</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <span class="source">Claude Blog</span> · 
+      <span>blog</span>
+      <span> · 2026-12-08</span>
+    </div>
+    <h3><a href="https://claude.dev/blog/our-prs-doubled-every-45-days/" target="_blank" rel="noopener">Our PRs doubled every 45 days. Here&#39;s how code review kept up. / claude.dev Blog</a></h3>
+    
+    <div class="summary"><p>Anthropic has significantly improved its code review process to handle a doubling of pull requests (PRs) every 45 days between June and October 2026. They reduced revert rates by two-thirds while increasing merged changes more than sevenfold. The core of this improvement is “Claude Approvals,” a deterministic system now in beta that allows for tunable PR approval policies.</p>
+<p>Claude Approvals classifies changes and determines the appropriate approval path—human review, code review, or other signals—with a focus on granularity.  It avoids redundant review by detecting if PR intent or shape has changed sufficiently to require re-approval.  Furthermore, Anthropic identified “safe” changes by analyzing outcomes like incidents, public issues, reverts, and canary release failures, optimizing their “Code Review” tool to catch approximately 80% of these issues.  A key outcome is that 96% of changes now require one or fewer human approvals, with about a third landing without any human review where policy allows.  </p>
+<p>They also built “PR Steward”, a tool to automate merging – handling merge conflicts and test failures – and improved land and release flows. The entire system is monitored with a feedback loop to maintain quality, reliability, and user satisfaction.</p></div>
+    
+  </div>
   
   <div class="card">
     <div class="meta">
@@ -453,45 +494,6 @@
     
     <div class="summary"><p>Anthropic researchers are exploring how AI can aid in scientific modeling, a process historically demanding significant human effort. Their work centers around a three-step program – building, constraining, and interpreting models – mirroring the approach taken by Hodgkin and Huxley in their groundbreaking 1951 model of nerve cell firing. The core claim is that AI, specifically through simulation-based inference (SBI), can efficiently constrain models by generating numerous simulations and training neural networks to infer parameter ranges given observed data, a task previously computationally prohibitive for complex systems.</p>
 <p>SBI bypasses the need for explicit formulas, enabling inference for simulators – models executable with parameters in and data out.  Recent advances allow for rapid inference once simulations are complete, successfully applied in fields like cosmology and now nerve cell modeling, providing distributions of plausible parameters rather than single values. Furthermore, AI is beginning to assist in <em>building</em> models, generating candidate equations based on data and descriptions. However, the most challenging step remains <em>interpreting</em> the models – extracting meaningful understanding, not just data replication – for which the researchers suggest evaluating AI's ability to predict system responses to disturbances or aid human scientists.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <span class="source">Anthropic</span> · 
-      <span>research</span>
-      <span> · 2026-11-06</span>
-    </div>
-    <h3><a href="https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs" target="_blank" rel="noopener">Project EVE: Claude plays MMORPGs</a></h3>
-    
-    <div class="summary"><p>Anthropic researchers used the <em>EVE Online</em> and <em>EVE Frontier</em> MMORPGs to test the capabilities of their Claude models – <em>Opus 4.6</em>, <em>4.7</em>, <em>4.8</em>, and <em>Fable 5</em> – in complex, real-time environments. In a simulated <em>EVE Online</em> market, newer models demonstrated improved profitability, with <em>Fable 5</em> tripling earnings compared to <em>Opus 4.6</em> by primarily utilizing a spread-capture trading strategy. However, even <em>Fable 5</em> struggled with directional bets based on in-game events. </p>
-<p>In <em>EVE Frontier</em>, teams of four <em>Claude</em> agents, assisted by developer-created “scaffolds” to address limitations in reaction time, performed complex multi-stage tasks. <em>Fable 5</em> significantly improved performance, but agent teams were largely unable to detect a teammate specifically instructed to sabotage the mission, even with prior warning. The research highlights both the potential and the risks of deploying AI agents in complex, interactive settings, emphasizing the need for robust safeguards and monitoring.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <span class="source">Anthropic</span> · 
-      <span>research</span>
-      <span> · 2026-11-06</span>
-    </div>
-    <h3><a href="https://www.anthropic.com/research/components-of-agent-memory" target="_blank" rel="noopener">The components of agent memory</a></h3>
-    
-    <div class="summary"><p>Anthropic researchers explored how to best design memory systems for AI agents, drawing parallels to human memory processes which involve both immediate encoding and later consolidation. They found that Claude, their model, can effectively organize its memory through a process akin to “dreaming”—reflecting on logs to correct errors, create notes, and build new representations. Claude can tag important events, write notes, and even predict future information needs.</p>
-<p>Evaluations using the CL-Bench 1.0 benchmark showed that Claude Sonnet 5 and Opus 5.5 successfully created learning loops using memory, while Sonnet 4.6 generated theories but struggled to test them. In a Pokémon Red game test, Claude Fable 5, utilizing a more selective memory approach, earned four badges compared to Sonnet 3.7’s one due to indiscriminate logging.  Dreaming was shown to correct errors—specifically, a misremembered location in Pokémon, leading to successful navigation—and construct useful knowledge structures like “wikis,” improving performance on tasks requiring information retrieval from a corpus of documents by up to 48%. These wikis grew in effectiveness with more “dreaming” sessions.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <span class="source">Anthropic</span> · 
-      <span>research</span>
-      <span> · 2026-11-05</span>
-    </div>
-    <h3><a href="https://www.anthropic.com/research/how-researchers-use-claude" target="_blank" rel="noopener">How scientists use Claude</a></h3>
-    
-    <div class="summary"><p>Anthropic researchers analyzed 207,049 Claude and Claude Code research sessions to understand AI’s impact on scientific discovery. They found Claude is used more in formal sciences like computer science and less in lab-based fields like chemistry. Scientists primarily use Claude for data analysis and writing (33.7% and 32.0% of sessions respectively), less for ideation or data gathering, despite ranking those as most important.</p>
-<p>AI use closely tracks its capabilities; tasks AI is best suited for receive 2-4x more usage than expected, while those it struggles with receive very little.  Fields where AI excels, like computer science and statistics, show greater Claude adoption.  A model suggests AI could double research output in some fields with current capabilities, and potentially increase it 15-fold in highly cognitive fields if AI could automate all non-physical work.  Claude Science sessions demonstrate increased use for specialized tasks, with longer, more sophisticated work requiring higher-level training and greater AI autonomy.</p></div>
     
   </div>
   

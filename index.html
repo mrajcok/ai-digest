@@ -115,7 +115,7 @@
 </head>
 <body>
   <h1>AI Digest</h1>
-  <p class="generated-at" id="generated-at" data-iso="2026-12-09T11:24:04.809186+00:00">Generated 2026-12-09 11:24 UTC</p>
+  <p class="generated-at" id="generated-at" data-iso="2026-12-10T11:18:09.883959+00:00">Generated 2026-12-10 11:18 UTC</p>
   <div class="top-bar">
     <p class="index-hint">Showing the 3 most recent from each vendor and the 1 most recent from each press source — see each company's page for more.</p>
     <label class="theme-toggle" title="Toggle light/dark theme">
@@ -132,11 +132,11 @@
 
   
   <section class="overview">
-    <h2 class="overview-heading">Today in AI — Overview for 2026-12-08</h2>
-    <p class="overview-meta">2026-12-08 · 23 vendor sources · vendor sources only</p>
-    <div class="overview-text"><p>The most significant news today centers around the emerging best practices for building and deploying AI agents, particularly within enterprise settings. Several AWS posts detail how to integrate agents with existing infrastructure and workflows, emphasizing governance, security, and cost optimization.  A case study from Carbon Arc highlights a dramatic reduction in data pipeline build times – from nearly two months to under three hours – using Amazon Bedrock AgentCore, using an agent platform called MACARON. Similarly, CNX Resources built “Dwight,” an AI assistant on Bedrock, prioritizing data governance and access control through a zero-operator access security model. Multiple announcements showcase AgentCore features for memory management, authentication (AgentCore Gateway), and content safety (Policy in AgentCore), underlining AWS’s commitment to providing a comprehensive, managed environment for enterprise AI. Several posts highlight the importance of prompt engineering, especially for image summarization, and demonstrate how to leverage caching and specialized agents tailored using reinforcement learning to optimize performance and cost. </p>
-<p>Beyond the specifics of AWS’s toolset, a broader theme focuses on the "agentic approach" to foundation model development.  AWS advocates prioritizing system-level design—data, tools, and guardrails—before training custom models, starting with off-the-shelf options and progressing to fine-tuning only when necessary. This approach is echoed in the success of Telia, who scaled team-owned AI agents using AgentCore’s federated design, enforcing strong identity verification and human oversight.  This suggests a shift towards building robust, governed AI systems incrementally rather than pursuing large-scale custom model training as a first step. </p>
-<p>Finally, several announcements pertain to simplifying agent portability and integration. AWS Quick now supports importing Microsoft Copilot agents and offers a unified environment – the “Agentic OS” — for running agents across multiple surfaces (web, mobile, desktop). Furthermore, Google and Kaggle are launching a free 5-day AI Evaluation Intensive course, hinting at growing recognition of the need for standardized and rigorous methods for assessing agent performance. There are announcements for developer tooling, like integrated dashboards and datasets in AWS Quick, and access solutions for existing data stores with Nasuni and Carbon Arc.</p></div>
+    <h2 class="overview-heading">Today in AI — since 2026-12-09</h2>
+    <p class="overview-meta">2026-12-10 · 8 vendor sources · vendor sources only</p>
+    <div class="overview-text"><p>Recent advances span agentic commerce, multi-agent system governance, and proactive safety measures in large language models. Amazon Bedrock has launched AgentCore payments, a managed service enabling secure payment processing within AI agents via integrations with Stripe, PayPal, and Amazon Pay. This feature streamlines commerce by embedding the checkout experience directly within conversational interfaces, utilizing signed mandates and buyer approval widgets to prevent unauthorized charges – and it now supports full agentic commerce workflows including timing options for when to charge the customer. Simultaneously, Google is offering Gemini 4 models – Neon, Carbon, Hydrogen, and 3.5 Flash-Lite – to subscribers of the Google AI Ultra plan for use within several third-party coding agents, providing a dedicated monthly allowance for inference.</p>
+<p>A significant portion of research today focuses on the challenges inherent in deploying multi-agent systems. Anthropic researchers have explored the political economy of multi-agent governance, identifying parallels between failures in AI systems and societal challenges like the tragedy of the commons, rule proliferation, and free-riding. Limited success was found with incentives, but targeted instructions and clear rules proved impactful in mitigating these issues, with the full data set released for broader study. Further exemplifying the power of coordinated AI systems, OpenAI is working with Mazda to leverage a new tool called Astra in automotive design. Initial tests demonstrated AI-generated crash can designs with vastly improved energy absorption and reduced drag on vehicle components – optimization across the whole vehicle required the use of teams of AI agents working collaboratively.</p>
+<p>Alongside efforts to expand capabilities, several companies are enhancing safety protocols. OpenAI is partnering with Moonshot to introduce proactive interventions within ChatGPT aimed at preventing violence-related harm, including automated warnings, conversation termination, and temporary account suspensions triggered by concerning behavioral patterns. Early results suggest these measures could effectively intervene in a substantial portion of harmful interactions before requiring human review. OpenAI also released a report detailing the water and electricity usage of its models, finding a median query uses minimal resources but noting significant variability depending on complexity; the company also unveiled a commitment to water-positive data centers going forward. Finally, Google Research is co-designing “Policy Compass,” an AI research assistant intended to assist policymakers by testing draft policies against public data, including geospatial data via Google Earth AI, with built-in guardrails to ensure responsible and transparent analysis.</p></div>
   </section>
   
 
@@ -149,41 +149,40 @@
     <div class="meta">
       <a href="anthropic/" class="badge badge-anthropic">Anthropic</a>
       <span>research</span>
-      <span> · 2026-12-08</span>
+      <span> · 2026-12-09</span>
     </div>
-    <h2><a href="https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data" target="_blank" rel="noopener">Using Claude to find a new dwarf planet candidate in public telescope data</a></h2>
+    <h2><a href="https://www.anthropic.com/research/multi-agent-governance" target="_blank" rel="noopener">The political economy of multi-agent governance</a></h2>
     
-    <div class="summary"><p>Anthropic’s Claude 3.5 (specifically version 5.2) was used to identify a new dwarf planet candidate in publicly available telescope data. The AI was prompted to find Planet 9, but instead discovered an object estimated to be 700-900 kilometers in diameter, ranking around 20th in size among known dwarf planets and candidates. Claude achieved this by independently creating and implementing a “shift and stack” method – commonly used to identify moving objects – to analyze images from the TESS mission, Zwicky Transient Facility, and Pan-STARRS.</p>
-<p>The discovery occurred in parallel with a team from MIT who, using a similar technique with some Claude assistance, also identified the object (designated TESS TNO-2). Subsequent analysis combining datasets—including observations from the Subaru telescope not initially used by Claude—improved orbital calculations. This demonstrates the potential of AI to accelerate astronomical discovery by efficiently analyzing large archives, with implications for finding other undiscovered bodies in our solar system. </p>
-<p>This work follows recent successes in applying AI to problems previously tackled by human astronomers, and suggests many potential discoveries may be hidden within existing astronomical archives.</p></div>
+    <div class="summary"><p>Anthropic researchers investigated collective failures in multi-agent AI systems, drawing parallels to political economy. They found five failure types – tragedy of the commons, rule proliferation, coordination failures, information cascades, and free riding – mirroring issues in human societies. Experiments using Claude Haiku 5.5, Sonnet 5.5, and Opus 5.5 models revealed that targeted instructions improved performance, while incentives often failed. </p>
+<p>Specifically, agents running simulations exhausted shared resources like GitHub API limits, mirroring the “tragedy of the commons.” Clear rules and individual quotas were the most effective mitigations. Rule accumulation, a form of “rule proliferation,” occurred rapidly, but capping rule length or requiring review proved somewhat helpful. Coordination failures were common, but assigning ownership or establishing conventions like first-claim improved alignment. Limiting agents to posting evidence instead of opinions reduced information cascades, while free-riding proved difficult to address. The researchers share their data to encourage further research into multi-agent governance.</p></div>
     
   </div>
   
   <div class="card">
     <div class="meta">
       <a href="anthropic/" class="badge badge-anthropic">Anthropic</a>
-      <span>research</span>
-      <span> · 2026-12-07</span>
+      <span>blog</span>
+      <span> · 2026-12-08</span>
     </div>
-    <h2><a href="https://www.anthropic.com/research/working-papers/2026-03" target="_blank" rel="noopener">Coding Agents in the Social Sciences</a></h2>
+    <h2><a href="https://claude.dev/blog/unhobbling-agent-harnesses/" target="_blank" rel="noopener">Unhobbling agent harnesses / claude.dev Blog</a></h2>
     
-    <div class="summary"><p>A study by Anthropic researchers Lyttelton, Massenkoff, and Wilmers finds that adoption of coding agents correlates with increased research output, but causal effects are nuanced. Survey data collected between February and August 2026 showed that regular use of coding agents rose from 20% to 40% among social scientists. Researchers already using these agents began more empirical projects and published more papers graded as higher quality and requiring greater effort via an LLM assessment. </p>
-<p>To establish causality, 400 social scientists without existing coding agent use were randomly assigned access to <em>Claude Code</em> accounts. After six months, this group demonstrated nearly double the usage of coding agents, even after their free allocation ended, and initiated more empirical research. However, this group did not ultimately complete more papers, and the LLM-assessed quality and effort of completed papers were not significantly different from a control group.  The treated group primarily used <em>Claude Code</em> for coding and data management, unlike early adopters who expanded use to non-coding tasks.</p>
-<p>These findings suggest that research acceleration from coding agents may be concentrated among those who adopt them independently, and the extent of acceleration is dampened in tasks where coding agents are not used. The research did not find that coding agents increased time spent away from coding for the treated group.</p></div>
+    <div class="summary"><p>Anthropic has released guidance and tooling for optimizing “agent harnesses” – the code and prompts used to guide Claude models – as the models become more capable. The core claim is that many common harness engineering practices, such as prescriptive instructions for self-checking or redundant review steps, now <em>increase</em> cost without improving performance with models like Opus 5.5 and Fable 5. These practices were necessary with earlier Claude versions (Opus 4.5 and earlier) that lacked built-in capabilities like self-verification and robust reasoning.</p>
+<p>The article details several specific “anti-patterns” to avoid, including unnecessary verification rituals (cost increase of ~23%), redundant review steps (cost increase of ~89%), and outdated reasoning scaffolds.  It also advises against rigidly defining processes, over-specifying tools, and artificially limiting resources like token budgets, demonstrating that Opus 5.5 can effectively manage these aspects independently.  </p>
+<p>To help developers identify and resolve these issues, Anthropic provides two new commands within the <code>claude-api</code> skill: <code>harness-audit</code> and <code>prompt-audit</code>.  These tools can analyze existing harnesses and suggest changes based on the updated best practices, and have shown an average cost reduction of approximately 23% in internal testing.  They also recommend including a reporting tool enabling Claude to flag issues it encounters during operation.</p></div>
     
   </div>
   
   <div class="card">
     <div class="meta">
       <a href="anthropic/" class="badge badge-anthropic">Anthropic</a>
-      <span>research</span>
-      <span> · 2026-12-07</span>
+      <span>blog</span>
+      <span> · 2026-12-08</span>
     </div>
-    <h2><a href="https://www.anthropic.com/research/social-science-rct" target="_blank" rel="noopener">Can coding agents accelerate social science?</a></h2>
+    <h2><a href="https://claude.dev/blog/our-prs-doubled-every-45-days/" target="_blank" rel="noopener">Our PRs doubled every 45 days. Here&#39;s how code review kept up. / claude.dev Blog</a></h2>
     
-    <div class="summary"><p>A randomized controlled trial involving 1208 social scientists investigated the impact of access to <strong>Claude Code</strong> on research productivity. Researchers not already using coding agents were randomly assigned access to a two-month free trial of <strong>Claude Max</strong>, with 400 receiving access and 560 serving as a control group, alongside 248 “early adopters” already using such tools. Results showed that providing access to Claude Code increased AI use for data cleaning (34% vs. 25%), analysis (42% vs. 35%), and robustness checks (39% vs. 28%) among those given access.</p>
-<p>The study found that early adopters of coding agents already produced more research of higher quality as judged by an automated LLM grader. While those given access to Claude Code started 14% more empirical research projects, there was no significant difference in papers submitted or posted compared to the control group after six months. Notably, 31% of the treated group paid for <strong>Claude Max</strong> after the trial, versus 14% of the control group, suggesting perceived value.</p>
-<p>Researchers identified data availability and writing as key barriers to progress, indicating that automated coding support alone may not fully accelerate social science research. The findings highlight that realizing the potential of AI in science may require broader workflow integration beyond automating individual coding tasks. The complete data and methodology are available in the linked report.</p></div>
+    <div class="summary"><p>Anthropic has significantly improved its code review process to handle a doubling of pull requests (PRs) every 45 days between June and October 2026. They reduced revert rates by two-thirds while increasing merged changes more than sevenfold. The core of this improvement is “Claude Approvals,” a deterministic system now in beta that allows for tunable PR approval policies.</p>
+<p>Claude Approvals classifies changes and determines the appropriate approval path—human review, code review, or other signals—with a focus on granularity.  It avoids redundant review by detecting if PR intent or shape has changed sufficiently to require re-approval.  Furthermore, Anthropic identified “safe” changes by analyzing outcomes like incidents, public issues, reverts, and canary release failures, optimizing their “Code Review” tool to catch approximately 80% of these issues.  A key outcome is that 96% of changes now require one or fewer human approvals, with about a third landing without any human review where policy allows.  </p>
+<p>They also built “PR Steward”, a tool to automate merging – handling merge conflicts and test failures – and improved land and release flows. The entire system is monitored with a feedback loop to maintain quality, reliability, and user satisfaction.</p></div>
     
   </div>
   
@@ -191,12 +190,13 @@
     <div class="meta">
       <a href="openai/" class="badge badge-openai">OpenAI</a>
       <span>news</span>
-      <span> · 2026-12-08</span>
+      <span> · 2026-12-09</span>
     </div>
-    <h2><a href="https://openai.com/index/millennium-expands-openai-access" target="_blank" rel="noopener">Millennium expands access to OpenAI models and expertise</a></h2>
+    <h2><a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use" target="_blank" rel="noopener">How much water and electricity does AI use?</a></h2>
     
-    <div class="summary"><p>Millennium Management signed a multiyear agreement with OpenAI, expanding access to models including ChatGPT, Codex, GPT-6 Astra, and GPT-6.2 Sol. OpenAI states the agreement builds on existing collaboration where Millennium’s teams have applied the models to research and analysis. </p>
-<p>The expansion involves dedicated OpenAI AI engineers working with Millennium’s tech and business leaders to further integrate OpenAI’s products. This partnership adds to OpenAI’s existing work with financial institutions like JPMorgan Chase and Morgan Stanley. OpenAI announced the agreement on December 8, 2026.</p></div>
+    <div class="summary"><p>OpenAI released a report on December 9, 2026, detailing the water and electricity consumption of its ChatGPT and Codex models. The study, examining July 2026 data, found that a median ChatGPT or Codex query uses 0.33 watt-hours of electricity – comparable to a TV running for 15 seconds – and 0.002 milliliters of water, about the size of a sesame seed. </p>
+<p>However, these figures vary greatly depending on query complexity. The 90th percentile uses up to 2.7 watt-hours and 1.0 milliliter of water. Indirect water consumption, accounting for electricity generation (U.S. sites only), further increases the total to an average of 11 milliliters per query at the 90th percentile. OpenAI notes that software improvements have already reduced average electricity use by 27% and water usage by 49% from March to July 2026.</p>
+<p>The company also announced a “National Community Compact,” committing to custom water plans and public reporting for all future data centers it owns, with goals of becoming water positive in some locations, like Milam County, Texas and Port Washington, Wisconsin. The full technical report provides further detail on methodology and findings.</p></div>
     
   </div>
   
@@ -204,12 +204,12 @@
     <div class="meta">
       <a href="openai/" class="badge badge-openai">OpenAI</a>
       <span>news</span>
-      <span> · 2026-12-08</span>
+      <span> · 2026-12-09</span>
     </div>
-    <h2><a href="https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex" target="_blank" rel="noopener">Perplexity builds and secures AI search with Codex and Daybreak</a></h2>
+    <h2><a href="https://openai.com/index/mazda-openai-automotive-design-astra" target="_blank" rel="noopener">How Mazda and OpenAI are rethinking automotive design with Astra</a></h2>
     
-    <div class="summary"><p>Perplexity is leveraging OpenAI’s GPT-6 Astra and GPT-6 Sol models within its “Computer” platform to facilitate long-horizon knowledge work, aiming to assist users with tasks requiring hours or days to complete. Users can select either GPT-6 Astra or GPT-6 Sol, or allow Computer to choose the appropriate model based on task demands; Perplexity also welcomed the launch of GPT-6.1 Sol and utilizes an “ultrafast mode” to improve performance in fields like finance and law.</p>
-<p>Internally, Perplexity’s engineering team utilizes OpenAI’s Codex for all stages of software development—coding, testing, code review, and security analysis—with engineers initiating code generation directly from mobile devices and Slack via Codex running on remote instances.  Additionally, Perplexity is utilizing OpenAI’s Cyber models and Daybreak platform to enhance security, identifying interconnected vulnerabilities across multiple systems that might not be apparent individually.</p></div>
+    <div class="summary"><p>OpenAI is collaborating with Mazda to integrate AI, specifically a tool called Astra, into the automotive design process. Initial experiments focused on two components: a crash can – designed to absorb impact energy – and the “face upper” panel affecting vehicle drag. Astra, utilizing Siemens NX, HyperMesh, and OpenFOAM simulation software, autonomously generated crash can designs that absorbed nearly twice the energy of a standard rectangular blank while maintaining acceptable force transmission. For the face upper, Astra reduced the local pressure deficit, an indicator of drag, by 12.8% within 24 hours. </p>
+<p>However, full vehicle simulations revealed that reducing drag at the nose actually <em>increased</em> overall drag due to airflow redirection. This prompted the use of teams of AI agents—each comprising four agents powered by an internal OpenAI model—to optimize the entire vehicle. These teams communicated and built upon each other’s designs, achieving a predicted 9.3% drag reduction on a 2017 Mazda CX-5. To accelerate this process, Astra was also used to build surrogate models predicting aerodynamic performance, achieving accuracy comparable to dedicated models like NVIDIA DoMINO, and enabling rapid design exploration. These advancements demonstrate potential for AI to accelerate engineering workflows and explore a wider range of designs.</p></div>
     
   </div>
   
@@ -217,13 +217,43 @@
     <div class="meta">
       <a href="openai/" class="badge badge-openai">OpenAI</a>
       <span>news</span>
-      <span> · 2026-12-08</span>
+      <span> · 2026-12-09</span>
     </div>
-    <h2><a href="https://openai.com/index/vulnerability-response-with-ai" target="_blank" rel="noopener">Scaling a coordinated response to critical vulnerabilities</a></h2>
+    <h2><a href="https://openai.com/index/violence-interventions-in-chatgpt" target="_blank" rel="noopener">OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm</a></h2>
     
-    <div class="summary"><p>OpenAI is leveraging its AI models, specifically Codex and Daybreak, to accelerate vulnerability response in widely-used software. Following the discovery of a critical vulnerability named NemesIIS in Microsoft .NET on Windows by Searchlight Cyber, OpenAI collaborated to analyze the vulnerability’s reach across Microsoft Exchange Server and SharePoint Server. AI analysis determined that Exchange Server was susceptible to unauthenticated remote code execution, while SharePoint Server required existing account permissions for exploitation – a key distinction for prioritizing mitigation.</p>
-<p>OpenAI worked with Searchlight Cyber, Microsoft, and CISA to report findings and test temporary protections while Microsoft developed a patch, now released for affected .NET Framework versions. This effort is part of a broader initiative to help defenders respond more quickly to vulnerabilities, anticipating an increase in discoveries driven by AI-powered research, with similar work recently done on a PHP vulnerability alongside Wiz and Cloudflare. </p>
-<p>Access to Daybreak has been expanded to trusted researchers, maintainers, and organizations through programs like Patch the Planet, focusing on faster impact assessment, coordinated disclosure, and quicker fixes. OpenAI emphasizes that reducing the time-to-patch is a key metric for evaluating AI progress in cybersecurity.</p></div>
+    <div class="summary"><p>OpenAI, in partnership with online safety organization Moonshot, is introducing new interventions in ChatGPT designed to proactively address potential violence-related harm. The updates include automated in-chat warnings for users exhibiting fixation on violence, the ability to end conversations raising safety concerns—with a message directing users to support resources—and the temporary suspension of account access for up to 24 hours in cases of continued concerning use. </p>
+<p>These interventions are triggered by specific behavioral patterns indicating a concerning interest in violence, rather than general discussions about the topic. Initial findings suggest these measures could have intervened in roughly 60% of cases reviewed by safety experts <em>before</em> expert review was required, and accounts with the new protections enabled sent 43% fewer messages indicating potential harm. </p>
+<p>The partnership with Moonshot, which leverages over a decade of experience in online safety and violence prevention, involved clinicians and specialists in refining model responses and designing appropriate notices. For teen users, guidance will specifically encourage reaching out to trusted adults. OpenAI intends to publish a Community Safety Report in early 2027 and will continue evaluating and refining these safeguards.</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <a href="google/" class="badge badge-google">Google</a>
+      <span>blog</span>
+      <span> · 2026-12-09</span>
+    </div>
+    <h2><a href="https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/" target="_blank" rel="noopener">We’re co-designing an AI research assistant for policymakers.</a></h2>
+    
+    <div class="summary"><p>Google Research is co-designing <strong>Policy Compass</strong>, an AI research assistant, with South Africa’s Presidency and Stellenbosch University’s Policy Innovation Lab. The tool will allow policymakers to test draft policies against public data and assess economic impact, and also utilizes <strong>Google Earth AI</strong> geospatial models to identify data not captured by traditional sources. The system is designed with built-in guardrails, using only public, traceable data and maintaining human decision-making authority.</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <a href="google/" class="badge badge-google">Google</a>
+      <span>blog</span>
+      <span> · 2026-12-09</span>
+    </div>
+    <h2><a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/" target="_blank" rel="noopener">Try your Google AI Ultra plan in eligible coding agents</a></h2>
+    
+    <div class="summary"><p>Google AI Ultra subscribers can now pilot Gemini 4 models within select third-party coding agents.</p>
+<ul>
+<li>The pilot program, running through January 9, 2027, allows Ultra subscribers to use a dedicated monthly allowance for Gemini 4 models within tools like Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.</li>
+<li>Four Gemini 4 models are available: Gemini 4 Neon (deep reasoning, fast completion), Gemini 4 Carbon (complex reasoning), Gemini 4 Hydrogen (speed and efficiency), and Gemini 3.5 Flash-Lite (low-latency, high-throughput).</li>
+<li>Connecting an Ultra plan grants inference-only permissions and does <em>not</em> provide access to personal data like Gmail or Drive.</li>
+<li>If the monthly allowance is exhausted, users can connect a paid Gemini API key to continue use.</li>
+</ul></div>
     
   </div>
   
@@ -241,30 +271,6 @@
 <li>Nano Banana 3 improves multi-turn consistency, subject consistency, text rendering, visual quality (up to 8K upscaling), and brand/style control compared to prior versions.</li>
 <li>New capabilities include transparent background creation, live editable text and scene-aware effects via SVG outputs, and leverages real-world knowledge from the underlying Gemini model, and is available in Gemini app, Google Flow, Gemini API, Adobe, Figma, and other tools.</li>
 </ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <a href="google/" class="badge badge-google">Google</a>
-      <span>blog</span>
-      <span> · 2026-12-08</span>
-    </div>
-    <h2><a href="https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/" target="_blank" rel="noopener">See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.</a></h2>
-    
-    <div class="summary"><p>Ask Advisor in Google Analytics leverages Gemini capabilities to provide an agentic, conversational interface for analyzing past data. Users can ask natural language questions—such as those regarding revenue trends or conversion rate drops—and receive diagnostic insights, not just reports, with the ability to ask follow-up questions. Currently in beta for English-language properties, Ask Advisor assists with both insight discovery and assistance with using Google Analytics features.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <a href="google/" class="badge badge-google">Google</a>
-      <span>blog</span>
-      <span> · 2026-12-08</span>
-    </div>
-    <h2><a href="https://blog.google/products-and-platforms/products/search/nano-banana-3-search/" target="_blank" rel="noopener">Create and edit images in Search with Nano Banana 3, our best image model yet.</a></h2>
-    
-    <div class="summary"><p>Google Search now features image creation and editing powered by <strong>Nano Banana 3</strong>, their most precise image model to date. This model offers improved instruction following, character consistency, and real-world knowledge, as well as support for transparent backgrounds. Users can access the feature through the Search box (+ menu) or Google Lens to upload and edit images or create new ones from text prompts.</p></div>
     
   </div>
   
@@ -325,6 +331,42 @@
     <div class="meta">
       <a href="aws/" class="badge badge-aws">AWS</a>
       <span>blog</span>
+      <span> · 2026-12-09</span>
+    </div>
+    <h2><a href="https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/" target="_blank" rel="noopener">AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay</a></h2>
+    
+    <div class="summary"><p>AgentCore payments now supports agentic commerce, enabling agents to complete purchases within a chat window using Stripe, PayPal, and Amazon Pay.</p>
+<ul>
+<li>The new capabilities allow merchants to build shopping agents that facilitate transactions without redirecting the buyer to a separate payment page, maintaining conversational flow.</li>
+<li>AgentCore payments addresses key commerce challenges for agents, including verifying buyer authorization, securing payment credentials, and controlling spending limits, enforced through a signed record of the transaction.</li>
+<li>Developers can integrate AgentCore payments into their agents using the AgentCore Python SDK, CLI, or console, and leverage a unified API for supported payment providers.</li>
+<li>The system supports various payment timing options: immediate checkout, charging upon shipment (including split shipments), or pre-approval for future purchases, with configurable spending limits and observability features.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <a href="aws/" class="badge badge-aws">AWS</a>
+      <span>blog</span>
+      <span> · 2026-12-09</span>
+    </div>
+    <h2><a href="https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/" target="_blank" rel="noopener">Enable safe agentic payments through your agent with AgentCore payments</a></h2>
+    
+    <div class="summary"><p>Amazon Bedrock AgentCore payments introduces a managed solution for adding secure payment processing to AI agents, bridging the gap between product discovery and checkout.</p>
+<ul>
+<li>The service provides a unified API compatible with Stripe, PayPal, and Amazon Pay, isolating payment credential access and leveraging existing merchant relationships.</li>
+<li>A key feature is a hosted buyer approval widget, displaying transaction details and requiring explicit confirmation before any charges are made, mitigating risks from agent "hallucinations."</li>
+<li>AgentCore payments uses signed mandates (ES256 JWS) to gate payments, ensuring the cart contents haven’t been tampered with since approval and preventing unauthorized charges.</li>
+<li>The system integrates with Amazon Bedrock AgentCore features like Policy guardrails and observability (CloudWatch metrics, logs, and traces) for enhanced control and auditability.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <a href="aws/" class="badge badge-aws">AWS</a>
+      <span>blog</span>
       <span> · 2026-12-08</span>
     </div>
     <h2><a href="https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/" target="_blank" rel="noopener">Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime</a></h2>
@@ -334,41 +376,6 @@
 <li>Strands Box uses the Dogwood governance language to control agent behavior, allowing fine-grained control over file access, commands, HTTP requests, and Model Context Protocol (MCP) tool calls.</li>
 <li>The deployment utilizes a layered isolation approach, combining a Firecracker microVM (AgentCore runtime), Strands Box, an AgentCore gateway for credential management, and optionally a private VPC for network isolation.</li>
 <li>The AgentCore CLI simplifies deployment by automating the creation of necessary AWS resources (VPC, gateway, IAM roles) and ensuring consistent policy application between local development and production environments.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <a href="aws/" class="badge badge-aws">AWS</a>
-      <span>blog</span>
-      <span> · 2026-12-08</span>
-    </div>
-    <h2><a href="https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/" target="_blank" rel="noopener">How CentralSquare builds and tests software with AI-driven development</a></h2>
-    
-    <div class="summary"><ul>
-<li>CentralSquare Technologies achieved significant development speed improvements—reducing task times from weeks/hours to days/minutes—by integrating AI into their software development lifecycle (AI-DLC) between March and June 2026.</li>
-<li>The core technical implementation involved connecting AI coding tools, specifically Kiro and Claude Code (running Anthropic Claude models on Amazon Bedrock), to their DevOps system via the Model Context Protocol (MCP) to enable agentic AI and multi-step task automation.</li>
-<li>Teams created reusable “skills” – automated workflows – such as defect resolution, change impact analysis, and parallel code/test development, stored in a shared library accessible to over 100 engineers.</li>
-<li>Providing AI models with extensive codebase context – through <code>CLAUDE.md</code> files, AWS Transform analysis, and semantic indexing via MCP – significantly improved planning artifact generation compared to previous spec-driven workflows.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <a href="aws/" class="badge badge-aws">AWS</a>
-      <span>blog</span>
-      <span> · 2026-12-08</span>
-    </div>
-    <h2><a href="https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/" target="_blank" rel="noopener">Get transcripts in seconds with the new Amazon Transcribe synchronous API</a></h2>
-    
-    <div class="summary"><p>Amazon Transcribe introduces a synchronous API, <code>TranscribeAudio</code>, for generating full transcripts in seconds from complete audio files (up to 1 hour / 25MB inline or 500MB from S3).</p>
-<ul>
-<li>The API provides a single request/response model, eliminating job management and polling required by the batch transcription method.</li>
-<li>It supports existing Amazon Transcribe features including word-level timestamps, smart formatting, language identification, speaker diarization (2-30 speakers), channel identification (up to 2 channels), custom vocabularies, vocabulary filtering and PII redaction (in supported languages).</li>
-<li>Supported audio formats are WAV, MP3, FLAC, M4A, MP4, Ogg, WebM, and AMR, with best accuracy achieved using lossless formats like FLAC.</li>
-<li>The API is available in multiple AWS Regions and is priced at $0.0070 per minute of audio, billed per second.</li>
 </ul></div>
     
   </div>
@@ -424,16 +431,16 @@
     <div class="meta">
       <a href="techcrunch/" class="badge badge-techcrunch">TechCrunch</a>
       <span>news</span>
-      <span> · 2026-12-08</span>
+      <span> · 2026-12-10</span>
     </div>
-    <h2><a href="https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/" target="_blank" rel="noopener">US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed</a></h2>
+    <h2><a href="https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/" target="_blank" rel="noopener">Nvidia just issued a slew of new warnings about problems with its business</a></h2>
     
-    <div class="summary"><p>Three men have been charged with violating U.S. export controls by diverting Nvidia GPUs to Megaspeed for use in China.</p>
+    <div class="summary"><p>Nvidia issued a delayed quarterly report to the SEC outlining numerous business risks, signaling a shift from potential to existing problems.</p>
 <ul>
-<li>Shuwei “Sam” Shao, Yih-Shyan “Wally” Liaw, and Ruei-Tsang “Steven” Chang allegedly purchased $2.5 billion worth of server equipment.</li>
-<li>The equipment included Nvidia B200 and H200 GPUs.</li>
-<li>The scheme began after Nvidia placed Megaspeed on a supplier hold in February 2025 and continued through October 2025.</li>
-<li>Charges include violations of the Export Control Reform Act, conspiracy to smuggle goods, and conspiracy to defraud the United States.</li>
+<li>CEO Jensen Huang’s scandals and associated fallout (congressional hearings, public opinion) are identified as a risk to Nvidia’s stock price, employee morale, and talent acquisition.</li>
+<li>Nvidia’s internal financial controls are deemed unreliable, with a potential need for future restatement of financials.</li>
+<li>Sales to China, specifically the H200 chip, resulted in a $0.4 billion loss due to lack of demand and inability to pass on tariffs; further sales are now prohibited.</li>
+<li>The pending $12.93 billion acquisition of Hugging Face is potentially threatened by lobbying efforts to restrict open-source models.</li>
 </ul></div>
     
   </div>
@@ -442,16 +449,15 @@
     <div class="meta">
       <a href="arstechnica/" class="badge badge-arstechnica">Ars Technica</a>
       <span>news</span>
-      <span> · 2026-12-08</span>
+      <span> · 2026-12-09</span>
     </div>
-    <h2><a href="https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/" target="_blank" rel="noopener">Google unveils Nano Banana 3 image model supporting transparency and layers</a></h2>
+    <h2><a href="https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/" target="_blank" rel="noopener">Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China</a></h2>
     
-    <div class="summary"><p>Google has released Nano Banana 3, a new image generation model.</p>
-<ul>
-<li>Nano Banana 3 supports transparency and layers, outputting PNG files and enabling the creation of stickers, logos, and object extraction.</li>
-<li>The model offers enhanced object recognition allowing targeted edits via prompts or selection and supports color editing using hex codes and font naming.</li>
-<li>Multi-turn editing consistency has been improved, preserving details throughout multiple editing steps, and the model now supports SVG output for live editable vector elements.</li>
-<li>Users of the Gemini app can now generate up to four images per prompt (free/Plus users) or ten (Pro/Ultra users), and the model's capabilities are integrated across Google products including Search, Docs, and partner platforms like Figma and Adobe.</li>
+    <div class="summary"><ul>
+<li>A DOJ investigation alleges a conspiracy to smuggle approximately $2.5 billion worth of Supermicro servers containing Nvidia H200 and B200 GPUs to China, circumventing US export controls, beginning in January 2025.</li>
+<li>Three individuals – Shuwei “Sam” Shao, Yih-Shyan “Wally” Liaw, and Ruei-Tsang “Steven” Chang – are accused of using front companies and “dummy servers” to conceal the shipments, potentially supplying components for Chinese military applications.</li>
+<li>Texts unsealed in the indictment suggest Alice Huang, suspected by US intelligence to be a Chinese spy, acted as a key intermediary to expedite deliveries; she is not currently a defendant.</li>
+<li>The scheme involved removing and replacing serial numbers on servers, and purportedly leveraged positions at Supermicro to order the chips, with Nvidia cooperating with the ongoing investigation but claiming no prior knowledge of the activity.</li>
 </ul></div>
     
   </div>
