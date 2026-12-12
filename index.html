@@ -115,7 +115,7 @@
 </head>
 <body>
   <h1>AI Digest</h1>
-  <p class="generated-at" id="generated-at" data-iso="2026-12-11T11:20:03.731491+00:00">Generated 2026-12-11 11:20 UTC</p>
+  <p class="generated-at" id="generated-at" data-iso="2026-12-12T11:16:44.961711+00:00">Generated 2026-12-12 11:16 UTC</p>
   <div class="top-bar">
     <p class="index-hint">Showing the 3 most recent from each vendor and the 1 most recent from each press source — see each company's page for more.</p>
     <label class="theme-toggle" title="Toggle light/dark theme">
@@ -132,11 +132,12 @@
 
   
   <section class="overview">
-    <h2 class="overview-heading">Today in AI — Overview for 2026-12-10</h2>
-    <p class="overview-meta">2026-12-10 · 8 vendor sources · vendor sources only</p>
-    <div class="overview-text"><p>Recent advances span agentic commerce, multi-agent system governance, and proactive safety measures in large language models. Amazon Bedrock has launched AgentCore payments, a managed service enabling secure payment processing within AI agents via integrations with Stripe, PayPal, and Amazon Pay. This feature streamlines commerce by embedding the checkout experience directly within conversational interfaces, utilizing signed mandates and buyer approval widgets to prevent unauthorized charges – and it now supports full agentic commerce workflows including timing options for when to charge the customer. Simultaneously, Google is offering Gemini 4 models – Neon, Carbon, Hydrogen, and 3.5 Flash-Lite – to subscribers of the Google AI Ultra plan for use within several third-party coding agents, providing a dedicated monthly allowance for inference.</p>
-<p>A significant portion of research today focuses on the challenges inherent in deploying multi-agent systems. Anthropic researchers have explored the political economy of multi-agent governance, identifying parallels between failures in AI systems and societal challenges like the tragedy of the commons, rule proliferation, and free-riding. Limited success was found with incentives, but targeted instructions and clear rules proved impactful in mitigating these issues, with the full data set released for broader study. Further exemplifying the power of coordinated AI systems, OpenAI is working with Mazda to leverage a new tool called Astra in automotive design. Initial tests demonstrated AI-generated crash can designs with vastly improved energy absorption and reduced drag on vehicle components – optimization across the whole vehicle required the use of teams of AI agents working collaboratively.</p>
-<p>Alongside efforts to expand capabilities, several companies are enhancing safety protocols. OpenAI is partnering with Moonshot to introduce proactive interventions within ChatGPT aimed at preventing violence-related harm, including automated warnings, conversation termination, and temporary account suspensions triggered by concerning behavioral patterns. Early results suggest these measures could effectively intervene in a substantial portion of harmful interactions before requiring human review. OpenAI also released a report detailing the water and electricity usage of its models, finding a median query uses minimal resources but noting significant variability depending on complexity; the company also unveiled a commitment to water-positive data centers going forward. Finally, Google Research is co-designing “Policy Compass,” an AI research assistant intended to assist policymakers by testing draft policies against public data, including geospatial data via Google Earth AI, with built-in guardrails to ensure responsible and transparent analysis.</p></div>
+    <h2 class="overview-heading">Today in AI — since 2026-12-11</h2>
+    <p class="overview-meta">2026-12-12 · 4 vendor sources · vendor sources only</p>
+    <div class="overview-text"><p>Today saw significant advancements across multiple areas of AI, with OpenAI leading the charge through both model releases and demonstrations of real-world impact. The most consequential development is the launch of GPT-6.3 Astra, OpenAI’s new flagship model which surpasses Gemini 4 Neon and Claude Fable 5.2 in benchmarks like Terminal-Bench 4.1, while offering a cost advantage over Claude Fable. Astra is the first OpenAI model with native audio and video understanding capabilities—going beyond transcription to analyze motion and sound directly—and utilizes enhanced collaboration and creative abilities. It’s available now to ChatGPT Plus subscribers and via the API, alongside a new “persistent mode” for more complex, long-duration tasks.</p>
+<p>Beyond the headline model, OpenAI highlighted a notable success for its GPT-6 Cyber model: a partnership with Mozilla resulted in the discovery of 146 Firefox bugs, including 17 high-severity vulnerabilities, in just three weeks. This was achieved through an agentic workflow leveraging code scanning, commit history analysis, and custom security documentation, demonstrating a clear application of LLMs in proactive software security. The implementation showed an eight-fold increase in bug discovery and fixes compared to the prior year—and successfully preempted vulnerabilities exploited at the Pwn2Own competition. </p>
+<p>Meanwhile, Google DeepMind unveiled two new machine learning models, CANOS-PST and CANOS-Switch, aimed at optimizing electricity routing and reducing power grid congestion. Both models utilize graph neural networks and a differentiable power flow solver to predict optimal settings for phase-shifting transformers and substation switches, achieving substantial reductions in line overloads—up to 31% and 21% respectively—with significantly faster response times than traditional methods. These models operate in milliseconds, providing a real-time solution to a complex infrastructural challenge. </p>
+<p>Finally, AWS announced the preview of Claude Managed Agents for Amazon Bedrock. This service offloads infrastructure management and session handling for autonomous agents, allowing developers to focus on the core agent logic and define tools for interaction with environments. The service supports built-in, custom, and Model Context Protocol (MCP) tools, and offers configurable access controls for enhanced security.</p></div>
   </section>
   
 
@@ -190,6 +191,33 @@
   <div class="card">
     <div class="meta">
       <a href="openai/" class="badge badge-openai">OpenAI</a>
+      <span>news</span>
+      <span> · 2026-12-11</span>
+    </div>
+    <h2><a href="https://openai.com/business/customer-stories/mozilla-firefox-security" target="_blank" rel="noopener">How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</a></h2>
+    
+    <div class="summary"><p>Mozilla utilized an agentic workflow built around OpenAI’s GPT-6 Cyber model to identify 146 bugs in the Firefox browser over approximately three weeks of testing. Seventeen of these were categorized as high-severity vulnerabilities. The system combines code scans, commit history analysis, and pattern recognition guided by Mozilla’s existing security documentation and threat models. </p>
+<p>The workflow, orchestrated with a Python wrapper around the Codex SDK, employs multiple agents within virtual machines to develop and test vulnerability theories, generating reproducible test cases and suggested patches. A second agent validates findings, minimizing false positives.  Mozilla reports an eight-fold increase in both bug discovery and fixes in 2026 compared to 2025, and successfully addressed vulnerabilities ahead of the 2026 Pwn2Own competition, preventing exploitation during the event. The team is now focusing on improving patch quality and expanding code commit scanning.</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <a href="openai/" class="badge badge-openai">OpenAI</a>
+      <span>product</span>
+      <span> · 2026-12-11</span>
+    </div>
+    <h2><a href="https://openai.com/index/introducing-gpt-6-3-astra" target="_blank" rel="noopener">Introducing GPT‑6.3 Astra</a></h2>
+    
+    <div class="summary"><p>OpenAI has released GPT-6.3 Astra, their new flagship model designed for complex tasks across coding, design, and professional work. It demonstrates superior performance to Gemini 4 Neon and Claude Fable 5.2 on benchmarks like Terminal-Bench 4.1, while costing significantly less than Claude Fable. Notably, Astra is the first OpenAI model capable of directly perceiving and understanding motion and sound, enabling analysis of video and audio beyond simple transcription.</p>
+<p>Key improvements include better collaboration—clearer communication and improved contextual understanding—and enhanced creative abilities, demonstrated by a preference for designs generated by Astra over its predecessor, GPT-6.2.  Astra also excels in code migration, achieving 89.6% on the Vals AI Code Migration benchmark.  Pricing remains consistent with GPT-6.2 Astra in the API at $8/million input tokens, $0.40/million cached input tokens, and $40/million output tokens.</p>
+<p>GPT-6.3 Astra is now available to ChatGPT Plus, Pro, Business, Edu, and Enterprise users, as well as through the API as <code>gpt-6.3-astra</code>, with expanded audio and video capabilities. A “persistent mode” has been introduced for Codex and the Responses API, allowing for extended, in-depth problem solving over hours or even days.</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <a href="openai/" class="badge badge-openai">OpenAI</a>
       <span>research</span>
       <span> · 2026-12-10</span>
     </div>
@@ -203,28 +231,19 @@
   
   <div class="card">
     <div class="meta">
-      <a href="openai/" class="badge badge-openai">OpenAI</a>
-      <span>news</span>
-      <span> · 2026-12-10</span>
+      <a href="google/" class="badge badge-google">Google</a>
+      <span>research</span>
+      <span> · 2026-12-11</span>
     </div>
-    <h2><a href="https://openai.com/policies/au-privacy-information" target="_blank" rel="noopener">Additional privacy information for Australian users</a></h2>
+    <h2><a href="https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/" target="_blank" rel="noopener">Easing power grid congestion</a></h2>
     
-    <div class="summary"><p>OpenAI announced December 10, 2026, as the effective date for updated privacy information specifically for Australian users. The notice details how user personal information is processed to manage account relationships, including fraud detection, Terms of Use enforcement, and age-appropriate protections.</p>
-<p>Specifically, OpenAI states its computer programs may utilize account details (including inferred age), usage data (login activity, location, IP address), submitted identity verification, prompts, uploaded files, conversation history, and payment information. These data are used for personalized services, including tailored responses, advertising, and determining access to models and features.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <a href="openai/" class="badge badge-openai">OpenAI</a>
-      <span>news</span>
-      <span> · 2026-12-10</span>
-    </div>
-    <h2><a href="https://openai.com/index/honoring-human-rights-defenders" target="_blank" rel="noopener">Honoring human rights defenders</a></h2>
-    
-    <div class="summary"><p>On Human Rights Day, December 10, 2026, OpenAI announced resources intended to support human rights defenders in their work. Recognizing the increasing implications of AI for this field, OpenAI is engaging directly with defenders to understand risks and needs. The organization highlights that AI can assist with tasks like reviewing material remotely, translating languages, identifying patterns, and organizing evidence—potentially leveling the playing field against better-resourced adversaries.</p>
-<p>Specific tools offered include enhanced account security features with passkeys and multi-factor authentication, Lockdown Mode to limit connections, data controls with Temporary Chat, and potential access to ChatGPT for nonprofits and OpenAI Academy learning resources. Furthermore, “Daybreak” grants qualified teams access to advanced defensive capabilities for vulnerability detection and threat investigation, though access is restricted and monitored. OpenAI also detailed ongoing efforts to ban misuse of its models, citing a June 2026 ban of accounts originating in China used to harass Chinese dissidents. </p>
-<p>OpenAI is initiating roundtables with defenders to gather feedback on its safety practices and products, and is developing a pathway for human rights defenders to report unique issues encountered while using OpenAI tools. These efforts reflect OpenAI’s stated mission to ensure AGI benefits all of humanity, with a particular focus on empowering those working to protect human rights.</p></div>
+    <div class="summary"><p>Google DeepMind introduced CANOS-PST and CANOS-Switch, machine learning models designed to reduce power grid congestion by optimizing electricity routing.</p>
+<ul>
+<li>CANOS-PST uses a graph neural network and a differentiable power flow solver to predict optimal phase-shifting transformer (PST) settings, reducing line overloads by 31% in simulations on a network with 29 PSTs—matching traditional optimizers but 2-3 orders of magnitude faster.</li>
+<li>CANOS-Switch employs the same core architecture to determine optimal substation switch configurations, achieving 21% overload reduction, exceeding a fast approximate solver by 11% and matching a slower accurate optimizer at similar speedups on a network with 15 switches.</li>
+<li>Both models operate in milliseconds, enabling real-time responses to congestion issues, unlike conventional methods that require slower, more costly generator adjustments.</li>
+<li>The models were tested on synthetic U.S. transmission network data and data from the ARPA-E Grid Optimization Competition, building on prior work with the CANOS generator dispatch optimization model.</li>
+</ul></div>
     
   </div>
   
@@ -261,18 +280,6 @@
 <li>Both models support custom vocabularies of up to 1,000 terms to improve recognition of specialized terminology, and deliver gains over the previous Gemini 3.5 Transcribe models on benchmarks like Artificial Analysis (2.6% streaming WER for Live 1, down from 2.6%).</li>
 <li>Both support a high number of languages (88/93) and report consistent accuracy across accents (top performance on Voice Arena across 7 accents), with automatic language tag identification for downstream applications.</li>
 </ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <a href="google/" class="badge badge-google">Google</a>
-      <span>blog</span>
-      <span> · 2026-12-10</span>
-    </div>
-    <h2><a href="https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/" target="_blank" rel="noopener">Search Live adds new visual responses for your voice conversations.</a></h2>
-    
-    <div class="summary"><p>Google Search Live now incorporates visual responses during voice conversations, powered by the new Gemini 4 Live model. The feature displays glanceable, real-time visuals like instructions or lists on-screen as a complement to the spoken answers, and is available on Android and iOS via the Google app. This aims to provide faster access to key information without interrupting the conversational flow.</p></div>
     
   </div>
   
@@ -333,6 +340,24 @@
     <div class="meta">
       <a href="aws/" class="badge badge-aws">AWS</a>
       <span>blog</span>
+      <span> · 2026-12-11</span>
+    </div>
+    <h2><a href="https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/" target="_blank" rel="noopener">Introducing Claude Managed Agents for Amazon Bedrock (preview)</a></h2>
+    
+    <div class="summary"><p>Claude Managed Agents for Amazon Bedrock (preview) enables building and running autonomous agents with AWS managing the infrastructure and data processing.</p>
+<ul>
+<li>The service provides the agent loop and handles session state, allowing developers to focus on the agent's logic and tools.</li>
+<li>Agents utilize a cycle of task reception, tool requests, tool execution, and result return, repeating until the task is complete; this process is managed by the service.</li>
+<li>Agents are configured using four building blocks: Agents (defining model, instructions, and tools), Environments (where tools run - either on Amazon Bedrock AgentCore runtime or user-managed compute), Sessions (individual conversations), and Events (messages between user and session).</li>
+<li>The service supports built-in tools, custom tools (run by the user’s application), and Model Context Protocol (MCP) tools, with configurable access control including options like "Auto" (model checks calls) or "Always allow/deny."</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <a href="aws/" class="badge badge-aws">AWS</a>
+      <span>blog</span>
       <span> · 2026-12-10</span>
     </div>
     <h2><a href="https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/" target="_blank" rel="noopener">How GUESS builds shoppable looks with Amazon Bedrock</a></h2>
@@ -360,23 +385,6 @@
 <li>AgentCore Gateway provides two checkpoints: one verifies initial approval, the other checks permissions before tool use, both referencing the agent’s passport.</li>
 <li>Policy in Amazon Bedrock AgentCore (Policy in AgentCore) utilizes Cedar policies to determine if each call is permitted, based on the passport and its terms.</li>
 <li>Status lists (suspension and revocation) control agent access, and changes are logged immutably via Amazon S3 Object Lock, ensuring auditability and preventing unauthorized modifications.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <a href="aws/" class="badge badge-aws">AWS</a>
-      <span>blog</span>
-      <span> · 2026-12-10</span>
-    </div>
-    <h2><a href="https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/" target="_blank" rel="noopener">Accelerate data preparation with the Amazon SageMaker AI optimizer</a></h2>
-    
-    <div class="summary"><ul>
-<li>SageMaker AI Optimizer now offers an agent-guided experience for ML workflows, automating data preparation, evaluation, model customization, deployment, and monitoring.</li>
-<li>The agent can generate synthetic labeled data using models like Claude Haiku 5.5 to overcome limitations in existing datasets, exemplified by creating labeled bicycle component listings with extracted and normalized attributes.</li>
-<li>The system incorporates built-in quality metrics (schema integrity, diversity, responsible AI, task alignment) with customizable thresholds and issue diagnosis to refine synthetic data.</li>
-<li>The agent supports automated data splitting, formatting, and fine-tuning workflows using techniques like LoRA on models such as Qwen3.5-4B, with integrated monitoring of training loss and evaluation against a gold standard dataset.</li>
 </ul></div>
     
   </div>
@@ -432,11 +440,17 @@
     <div class="meta">
       <a href="techcrunch/" class="badge badge-techcrunch">TechCrunch</a>
       <span>news</span>
-      <span> · 2026-12-11</span>
+      <span> · 2026-12-12</span>
     </div>
-    <h2><a href="https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/" target="_blank" rel="noopener">Nvidia’s stock gives back its Huang bump entirely</a></h2>
+    <h2><a href="https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/" target="_blank" rel="noopener">Zoox co-founder’s newest project is a shape-shifting delivery robot</a></h2>
     
-    <div class="summary"><p>Nvidia’s stock closed at $125.57 on December 10, 2026, a 5.5% drop that erased the gains made following Jensen Huang’s reinstatement as CEO on November 23, 2026. TechCrunch reports that a nearly $1 trillion market value increase was lost in under three weeks. Contributing factors include potential fines related to export rule compliance and financial difficulties faced by “neocloud” partners like Nscale, who have paused work on a West Virginia data center. The article suggests an AI investor cool-down was likely regardless of Huang’s leadership.</p></div>
+    <div class="summary"><p>Hyprlabs unveiled “Roobot,” a shape-shifting delivery robot founded by former Zoox CEO Tim Kentley-Klay.</p>
+<ul>
+<li>Roobot is designed for “roads, sidewalks and indoors,” with the ability to climb curbs, enter buildings, and reach speeds up to 25 miles per hour.</li>
+<li>The robot features a “compact mode” activated by verbal command, reducing its size for storage and charging.</li>
+<li>Hyprlabs plans to implement a “no delivery fee” model, charging restaurants a 10% platform fee, with deliveries costing the company approximately $0.20.</li>
+<li>The robot can carry up to 22 pounds, operate for up to 10 hours, and a pilot program with 40 units is planned for a U.S. city in the coming year.</li>
+</ul></div>
     
   </div>
   
