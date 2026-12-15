@@ -80,13 +80,49 @@
     </label>
   </div>
   <h1>AWS News & Blog Posts</h1>
-  <p class="generated-at">Generated 2026-12-14 11:15 UTC</p>
+  <p class="generated-at">Generated 2026-12-15 11:19 UTC</p>
   
   <p class="index-hint">Showing the most recent 30 articles.</p>
   
 
   
   <h2 class="month">December 2026</h2>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-14</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/" target="_blank" rel="noopener">re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands</a></h3>
+    
+    <div class="summary"><p>AWS re:Invent 2026 introduced several features focused on controlling costs and governing AI agent fleets.</p>
+<ul>
+<li><strong>Amazon Bedrock Gateway</strong> (gated preview) provides centralized governance for all AI requests, enabling user/application tracking, budget controls per user/group, and audit trails via AWS CloudTrail.</li>
+<li><strong>Smart Routing in Amazon Bedrock</strong> (gated preview) dynamically routes requests to the most cost-effective model based on task complexity and defined cost/quality goals, achieving up to 57% cost reduction in internal benchmarks.</li>
+<li><strong>Amazon Ergo</strong> is a new, generally available open-weight model on Amazon Bedrock designed to assist agents with planning, tool usage, and self-checking.</li>
+<li><strong>AgentCore &amp; AWS Agent Registry</strong> (in preview) offer cost visibility at the session and fleet level, with AgentCore offering 10x &amp; 3x price cuts on built-in and custom evaluations, and Strands Stash reducing context costs by storing large results externally.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-14</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/" target="_blank" rel="noopener">From pilot to production: What it takes to deploy AWS Quick at enterprise scale</a></h3>
+    
+    <div class="summary"><p>AWS Quick production deployments require a holistic approach encompassing governance, integration, enablement, and measurement – dimensions that are continuously revisited.</p>
+<ul>
+<li><strong>Governance:</strong> AWS Quick includes built-in controls for access, security, and auditing; key setup choices (identity method, AWS Region, KMS key) are difficult to change post-deployment and should be prioritized.</li>
+<li><strong>Integration:</strong> Production deployments necessitate secure connections to data sources and applications, moving beyond pilot shortcuts like shared credentials; a single Quick account per organization is recommended for centralized management.</li>
+<li><strong>Connectors &amp; Knowledge Bases:</strong>  Quick offers 100+ pre-built action connectors and supports custom connectors via REST APIs, OpenAPI, and MCP; document-level access control should be enabled for knowledge bases (supported for S3, Google Drive, SharePoint, Confluence, and OneDrive).</li>
+<li><strong>Shared Responsibility:</strong> AWS manages the service infrastructure, while organizations control configuration and usage; a clear division of responsibility between platform and business teams optimizes deployment and maintenance.</li>
+</ul></div>
+    
+  </div>
   
   <div class="card">
     <div class="meta">
@@ -577,42 +613,6 @@
 <li>The system utilizes Amazon Bedrock Guardrails to evaluate inputs and outputs against configured thresholds for content safety (violence, hate speech) and security (injection, leakage, PII detection).</li>
 <li>Guardrail policies can either allow requests/responses below a threshold, block those exceeding it, or suppress model outputs based on evaluations using <code>context.input.*</code> or <code>context.output.*</code> data paths.</li>
 <li>The sample deployment includes an agent runtime, gateway with targets &amp; schemas, a policy engine with seven policies, and log deliveries accessible through AWS CDK, supporting both HTTP and Model Context Protocol (MCP) targets.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-12-07</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/" target="_blank" rel="noopener">Migrate your Microsoft Copilot agents to AWS Quick</a></h3>
-    
-    <div class="summary"><p>AWS Quick now supports importing Microsoft Copilot agents to reduce rework when transitioning platforms.</p>
-<ul>
-<li>The Agent To Quick Skill workflow adapts Copilot agents by transferring instructions, while requiring separate setup of knowledge sources and connectors.</li>
-<li>The workflow supports importing from a configuration file, Markdown definition, or via a guided field-by-field capture process.</li>
-<li>Users choose whether the result is a reusable skill (for repeatable tasks) or an agent (with its own configuration and grounding), and the workflow guides this decision.</li>
-<li>The process involves remapping knowledge sources and tools to AWS Quick equivalents (connectors, knowledge bases, etc.) and evaluating the migrated agent/skill against original test prompts for accuracy and completeness.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-12-07</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/" target="_blank" rel="noopener">Bring dashboards, datasets, and agents into one AWS Quick conversation</a></h3>
-    
-    <div class="summary"><p>AWS Quick now integrates dashboards, datasets, and AI agents into a single conversational interface.</p>
-<ul>
-<li>The integration utilizes the open Model Context Protocol (MCP) for discovering and calling tools, with the Amazon Bedrock AgentCore Gateway providing secure routing and identity management.</li>
-<li>AWS Quick handles the conversational UI and orchestration, while “skills” files manage intent routing, response rules, and domain context, directing questions to the appropriate source.</li>
-<li>The architecture supports five user personas—business leaders, field sellers, sales operations, technical field teams, and partner/specialist teams—delivering tailored responses based on their needs.</li>
-<li>The solution leverages managed services like AWS Quick and Amazon Bedrock AgentCore, alongside purpose-built tools running on AgentCore Runtime and existing dashboard/dataset tooling within Quick, minimizing custom development effort.</li>
 </ul></div>
     
   </div>
