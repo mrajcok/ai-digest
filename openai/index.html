@@ -80,13 +80,83 @@
     </label>
   </div>
   <h1>OpenAI News & Blog Posts</h1>
-  <p class="generated-at">Generated 2026-12-15 11:19 UTC</p>
+  <p class="generated-at">Generated 2026-12-16 11:19 UTC</p>
   
   <p class="index-hint">Showing the most recent 30 articles.</p>
   
 
   
   <h2 class="month">December 2026</h2>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>news</span>
+      <span> · 2026-12-16</span>
+    </div>
+    <h3><a href="https://openai.com/business/customer-stories/deutsche-telekom-iaw" target="_blank" rel="noopener">How Deutsche Telekom turns conversation into connection</a></h3>
+    
+    <div class="summary"><p>Deutsche Telekom has launched the Magenta AI Assistant, a live translation service integrated directly into phone calls, powered by OpenAI models and developed with Codex. This allows users to conduct conversations in different languages without needing translation apps or smartphones – the AI is embedded within the telecommunications network itself. </p>
+<p>The service, live since December 2026, aims to solve the problem of understanding during crucial calls where language barriers exist. Deutsche Telekom reports a build time of approximately 12 months from initial OpenAI demonstration to network integration, significantly faster than traditional development cycles. They are also leveraging Codex to rapidly prototype and test translation features, reducing prototype creation time from days to hours.</p>
+<p>Beyond the translation service, Deutsche Telekom has seen rapid internal adoption of ChatGPT Enterprise, growing from 18,000 to 50,000 employees in weeks, indicating a company-wide embrace of AI tools. The focus is now shifting towards personalized services, extending the AI’s capabilities across various customer interaction channels to act as a proactive personal assistant.</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>news</span>
+      <span> · 2026-12-15</span>
+    </div>
+    <h3><a href="https://openai.com/index/enterprise-ai-in-2027" target="_blank" rel="noopener">AI use is accelerating. So is the gap between companies.</a></h3>
+    
+    <div class="summary"><p>OpenAI released data indicating a rapidly accelerating adoption of AI across enterprises in 2026, but a widening gap between leading (“frontier”) and typical firms. Typical firms more than doubled AI usage in the past year, yet the output from frontier firms—the top 10%—is now 8.1 times higher per active user than that of typical firms, up from a 4.9x difference in May 2026.</p>
+<p>This growth has been largely driven by “agents”—Codex, ChatGPT Work, and Dots—which now account for 76% of enterprise output tokens as of November 2026, compared to just 3% a year prior. Examples cited include Asana using Codex agents to replace a five-year testing system migration in two weeks, and BNY reducing legal review time by 75% using an AI agent for contract review. </p>
+<p>OpenAI is offering ChatGPT Enterprise users access to “Sign in with ChatGPT” to benchmark their AI usage against these trends, anticipating 2027 as “the year of agentic enterprises” characterized by ongoing, proactive AI agents tackling complex problems with minimal prompting. OpenAI employees demonstrate higher usage of AI tools like browser/computer automation (75% vs. 2% at typical firms) and skills/plugins, suggesting further optimization potential for all organizations.</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>news</span>
+      <span> · 2026-12-15</span>
+    </div>
+    <h3><a href="https://openai.com/business/customer-stories/meesho-code-review-codex" target="_blank" rel="noopener">How Meesho lets AI clear low-risk pull requests</a></h3>
+    
+    <div class="summary"><p>Meesho, an Indian e-commerce marketplace, implemented a code review system called mReview built with OpenAI’s GPT-6.1 Sol and the Codex SDK. The system aims to automate the review of low-risk pull requests while flagging potentially problematic changes for human examination. mReview utilizes multiple agents—one each for functional errors, security issues, and performance impacts—to identify potential problems, even in code surrounding the changes themselves. </p>
+<p>A separate agent verifies these findings by tracing the changes through dependent code and services, filtering out unsupported issues. Duplicate findings are consolidated, prioritizing blockers and warnings for developer feedback. Meesho tracks both the bugs caught and the rate at which developers resolve mReview’s comments as metrics of tool trust. In one instance, mReview identified a flawed automated test that would not detect incorrect product pricing within an analytics report.</p>
+<p>According to Vibin Reddy, Principal Engineer at Meesho, GPT-6.1 Sol's ability to handle complex problems with large datasets makes it cost-effective for this application. mReview automatically approves pull requests only when assessed as low risk and all comments are resolved; higher-risk changes still require human review.</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>news</span>
+      <span> · 2026-12-15</span>
+    </div>
+    <h3><a href="https://openai.com/index/the-judgement-bubble" target="_blank" rel="noopener">The judgement bubble</a></h3>
+    
+    <div class="summary"><p>OpenAI researchers Hemanth Asirvatham and Elliott Mokski published an essay examining the limits of delegating decision-making to even a “superintelligent” AI. They argue that despite an AI’s superior rational judgement, there will always be a “judgement bubble” – a space around individual decisions where the cost of receiving and processing detailed advice outweighs its benefits.  This is due to inherent communication costs and the inefficiencies of constant external direction.</p>
+<p>The authors differentiate between tasks suited for complete AI delegation (like generating memos or code) and those requiring live, nuanced decision-making (courtroom arguments, patient care), where the benefits of AI assistance are limited by the need for human agency.  They foresee superintelligence potentially <em>expanding</em> judgement bubbles in areas where individuals currently lack expertise – offering improved guidance for medical or legal choices, for example – but also caution against the risk of becoming overly reliant on AI, potentially diminishing the drive to develop independent expertise. </p>
+<p>Ultimately, the essay posits that the judgement bubble will remain a necessary element of human experience, preserving a space for individual competence and motivation, even in a world with readily available superintelligence. The future will require fostering relational talents, better leveraging high-quality advice, and prioritizing broad education to maximize agency within this protected sphere.</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>research</span>
+      <span> · 2026-12-15</span>
+    </div>
+    <h3><a href="https://openai.com/index/dynamic-weird-machine-programming" target="_blank" rel="noopener">Dynamic Weird Machine Programming</a></h3>
+    
+    <div class="summary"><p>OpenAI researchers demonstrated a new exploitation technique called “dynamic weird machine programming” using GPT-6 Cyber, achieving reliable code execution against an NGINX HTTP/2 vulnerability where conventional exploits failed. This method allows a model to dynamically customize its payload and exploit techniques based on the live target’s runtime state—specifically, adapting to variations in heap memory contents. Traditionally, exploit development required extensive testing across different configurations and versions, often taking weeks or months; this new approach enables an “agentic” exploit that adapts during execution.</p>
+<p>The core of the technique involves leveraging a live memory reader primitive from the vulnerability combined with access to the NGINX source code, allowing the model to inspect the target, interpret results, and choose the next action. Unlike static exploits that require pre-determined paths, the model found a usable object on the fly, circumventing obstacles its initial logic would have stopped at. Tests showed the model successfully determined AVX-512 support at runtime and yielded both information disclosure and remote code execution.</p>
+<p>This research highlights a shift in exploit development, where the exploit itself can adapt to the target, potentially increasing the real-world exploitability of vulnerabilities. OpenAI recommends defenders integrate AI-assisted testing into vulnerability triage and reassess CVSS scores to reflect this increased exploitability, and they are actively working to share exploitability context with defenders.</p></div>
+    
+  </div>
   
   <div class="card">
     <div class="meta">
@@ -429,75 +499,6 @@
     <div class="summary"><p>Intuit and OpenAI have collaborated to create NightFalcon, an AI-powered security review system designed to identify vulnerabilities in complex business workflows. NightFalcon leverages OpenAI models available through Daybreak Red and Daybreak Blue, combining them with Intuit’s business context to automate investigations and guide remediation efforts. The system maps application code to create a code graph, then uses agents to investigate potential vulnerabilities based on supplied policies and authorization rules.</p>
 <p>During internal use, Intuit found that 87% of NightFalcon’s identified issues were confirmed vulnerabilities and subsequently fixed, while the remaining 13% were deemed benign. Common findings included authorization gaps (30%), excessive permissions (20%), and missing authentication (14%). Intuit reports that NightFalcon significantly reduces the engineering effort required to map security findings to business impact, enabling security teams to prioritize issues and focus on proactive security measures. </p>
 <p>Intuit has open-sourced NightFalcon, encouraging contributions from other security teams to improve its capabilities and expand its application to other complex workflows. The system is aimed at organizations facing challenges in keeping pace with security vulnerabilities as AI accelerates code production, particularly within interconnected systems and services.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>product</span>
-      <span> · 2026-12-02</span>
-    </div>
-    <h3><a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt" target="_blank" rel="noopener">Bringing dots to more people in ChatGPT</a></h3>
-    
-    <div class="summary"><p>OpenAI has expanded “dots,” its proactive AI assistants, to more users and plans globally, including the EEA, UK, and Switzerland. Available with ChatGPT Plus, Pro, Business Standard, and Business Premium (and enabled by default for Enterprise users), dots learn user preferences and autonomously handle ongoing responsibilities – such as monitoring bills, finding price drops, scheduling, and even aiding in business tasks like lead generation and bug detection. </p>
-<p>Recent improvements include expanded model support for faster and more reliable performance, better instruction-following, and refined permission handling.  New features allow secure login to websites via 1Password or ChatGPT Wallet (US only, with AmEx, Chase, Mastercard, and Visa), broader accessibility via Slack, CarPlay, iMessage, RCS, and an upcoming email interface. Users can now monitor dot activity and manage tasks through a dedicated profile view.</p>
-<p>Dots integrate with numerous apps and websites via plugins (over 10,000 available) and direct web access, supporting tasks like reservations, grocery orders, and design work. Enterprise users can now access dots across their organizations with a free trial extended to January 13, 2027. Usage of dots utilizing Codex or ChatGPT Work counts toward existing plan allowances.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>news</span>
-      <span> · 2026-12-02</span>
-    </div>
-    <h3><a href="https://openai.com/business/customer-stories/momentic" target="_blank" rel="noopener">Momentic builds software tests that adapt as products change</a></h3>
-    
-    <div class="summary"><p>Momentic, a North American startup, is leveraging OpenAI’s GPT-6.2 Sol and GPT-6 Luna models to build self-maintaining software tests. Traditionally, software tests break when a product’s interface changes, requiring constant engineer maintenance. Momentic aims to shift testing from selector-based automation to intent-based verification, allowing engineers to describe <em>what</em> should happen rather than <em>how</em> to test it.</p>
-<p>Their current product features self-maintaining test suites, identifying and updating tests as products evolve, and “Mo,” an AI QA engineer. Mo bug-bashes applications – web, mobile, and desktop – reproducing issues with repro steps, logs, and video recordings. Independent benchmarking (“QA Bench”) demonstrated Mo found 4.6x more labeled bugs than a top setup using Claude Code. </p>
-<p>Momentic’s agents, numbering over two dozen specializing in areas like visual understanding and action planning, work together to run tests, categorize failures, and automatically repair tests.  Over 15,000 sessions with Mo have been used across 2,400+ organizations, running over 3.6 million tests since September 2026, and testing 1.2 million commits. Momentic is focused on creating a verification layer that keeps pace with the speed of AI-driven code development.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>news</span>
-      <span> · 2026-12-02</span>
-    </div>
-    <h3><a href="https://openai.com/business/customer-stories/godaddy" target="_blank" rel="noopener">How GoDaddy brings OpenAI Daybreak into everyday security work</a></h3>
-    
-    <div class="summary"><p>On December 2, 2026, OpenAI announced that GoDaddy is utilizing its Daybreak platform to enhance its security practices. GoDaddy’s implementation centers on two Daybreak models: Daybreak Blue and Daybreak Red. Daybreak Blue assists developers with code review and vulnerability triage, aiming to identify and prioritize potential security flaws. Daybreak Red supports GoDaddy’s security teams in performing red teaming exercises, simulating attacks to uncover system weaknesses.</p>
-<p>GoDaddy reports that this integration allows them to automate security testing for new products and major enhancements, keeping pace with rapid product development.  According to GoDaddy’s Chief Information Security Officer, Sarath Geethakumar, Daybreak Blue is “extremely powerful” for code review, while Daybreak Red is “critical” for red teaming.  The company is also working to leverage Daybreak’s capabilities on legacy systems to address accumulated vulnerabilities.</p>
-<p>The broader goal, as stated by GoDaddy, is to maintain development velocity without increasing security risks, and to improve understanding of interconnected system vulnerabilities. This builds on OpenAI’s existing collaborations, including work announced with Sophos (96% threat investigation time reduction), Check Point, and Cisco in October and November of 2026.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>news</span>
-      <span> · 2026-12-02</span>
-    </div>
-    <h3><a href="https://openai.com/index/expanding-our-salesforce-partnership" target="_blank" rel="noopener">OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots</a></h3>
-    
-    <div class="summary"><p>OpenAI and Salesforce are expanding their partnership, announced December 2, 2026, to integrate Salesforce workflows directly into ChatGPT and its proactive agent system, “dots.” A beta version of an enhanced Salesforce plugin now allows users to access and interact with Salesforce data—specifically from Sales Cloud, Marketing Cloud, and Revenue Cloud—through voice commands within ChatGPT. </p>
-<p>This integration aims to streamline sales, marketing, and revenue operations by allowing teams to prepare for meetings, draft follow-ups, build quotes, and manage campaigns without leaving ChatGPT.  “Dots,” OpenAI's autonomous agents, can be assigned tasks related to Salesforce data, such as updating briefing materials or flagging important changes. Salesforce is also providing ChatGPT Enterprise and Codex to its developers and knowledge workers.</p>
-<p>Additionally, Salesforce will leverage OpenAI’s GPT-Live models to improve voice functionality within Slack Voice and Fin Voice, and will participate in OpenAI’s Daybreak program for enhanced security. The enhanced Salesforce plugin is currently in beta, with the Tableau plugin available now; access depends on ChatGPT plan and workspace settings.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>news</span>
-      <span> · 2026-12-02</span>
-    </div>
-    <h3><a href="https://openai.com/index/joint-statement-post-quantum-cryptography" target="_blank" rel="noopener">Joint statement on transition to post-quantum cryptography</a></h3>
-    
-    <div class="summary"><p>On December 2, 2026, OpenAI joined Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, and Oracle in a joint statement supporting U.S. government guidance to transition to post-quantum cryptography (PQC). The statement specifically cites the National Institute of Standards and Technology (NIST) PQC standards, urging organizations to accelerate adoption.</p>
-<p>The companies collectively commit to supporting the implementation of these changes across the internet for organizations and governments. This shift aims to bolster cybersecurity against potential future threats from quantum computing, though specific implementation details weren’t outlined in the statement.</p></div>
     
   </div>
   

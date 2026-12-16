@@ -80,13 +80,120 @@
     </label>
   </div>
   <h1>AWS News & Blog Posts</h1>
-  <p class="generated-at">Generated 2026-12-15 11:19 UTC</p>
+  <p class="generated-at">Generated 2026-12-16 11:19 UTC</p>
   
   <p class="index-hint">Showing the most recent 30 articles.</p>
   
 
   
   <h2 class="month">December 2026</h2>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-15</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/" target="_blank" rel="noopener">Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore</a></h3>
+    
+    <div class="summary"><p>Amazon Finance Technology (FinTech) built a multi-agent workflow on Amazon Bedrock AgentCore, integrated with a human-in-the-loop, to automate bank account management tasks – opening, modification, KYC refreshes and closure – reducing processing times significantly.</p>
+<ul>
+<li>The workflow utilizes five specialized agents: a planning agent, a document retrieval agent, a form population agent, a bank communication agent, and an account onboarding agent, each handling specific tasks within the process.</li>
+<li>Agents leverage Anthropic Claude models via Amazon Bedrock, with Amazon Bedrock Guardrails for data protection and operate within a deterministic environment managed by AgentCore runtime, interacting with tools through Amazon Bedrock AgentCore Gateway.</li>
+<li>An event-driven reconciliation loop, built on Amazon DynamoDB and EventBridge, coordinates the agents and manages workflow state, dynamically adjusting tasks based on bank replies or human intervention.</li>
+<li>The architecture prioritizes human review for high-cost error scenarios, while automating variable tasks, and improves agent performance through structured “bank knowledge” providing context like document checklists and form profiles.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-15</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/" target="_blank" rel="noopener">Harness engineering in practice: moving Deep Insight from development to production</a></h3>
+    
+    <div class="summary"><p>Production AI agents require a robust environment managing resources, state, and security, and this post details how AWS Deep Insight—a multi-agent system converting CSV data and questions into DOCX reports—demonstrates this in production.</p>
+<ul>
+<li>Deep Insight utilizes Amazon Bedrock AgentCore runtime, providing serverless execution with microVM-based session isolation, support for long-running sessions (up to 8 hours), active CPU-based billing with autoscaling, and private VPC connectivity.</li>
+<li>To handle resource contention, Deep Insight separates agent orchestration (in AgentCore runtime) from code execution (in AWS Fargate), enabling independent scaling and isolation.</li>
+<li>Code is securely transferred between AgentCore runtime and Fargate via an Application Load Balancer (ALB) using Base64 encoding to prevent escaping conflicts, and Fargate tasks use sticky sessions for stateful analysis.</li>
+<li>Intermediate results and artifacts are persistently stored in Amazon S3, accessed through VPC endpoints, allowing agents to retain information across sessions and enabling continued analysis.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-15</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/" target="_blank" rel="noopener">When answering isn’t enough: Moving from Q&amp;A to chat agents in AWS Quick</a></h3>
+    
+    <div class="summary"><p>AWS Quick now offers chat agents extending beyond Q&amp;A functionality to perform actions and automate workflows.</p>
+<ul>
+<li>Chat agents maintain conversation state, enabling follow-up questions and contextual understanding, unlike Q&amp;A’s stateless nature.</li>
+<li>Agents can query multiple data sources – knowledge bases, CRMs, databases – and combine results into a single, permission-aware response.</li>
+<li>Agents execute custom actions triggered by user intent, utilizing APIs or AWS Lambda for backend processing with built-in security features.</li>
+<li>The architecture allows for single agents managing multiple skills, or specialized agents, configurable through the AWS Quick console without code (though custom action backends require code development).</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-15</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/" target="_blank" rel="noopener">Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer</a></h3>
+    
+    <div class="summary"><p>Amazon SageMaker AI introduces online model monitoring for generative AI models, enabling real-time quality assessment of live traffic.</p>
+<ul>
+<li>The system samples requests and responses (traces) and scores responses using evaluators (built-in LLMs, custom prompts, or Lambda functions) against user-defined pass conditions.</li>
+<li>Monitoring configurations define what to watch (endpoints, variants, or Bedrock models), evaluation criteria, traffic sampling rates, and scheduling, with results written to CloudWatch.</li>
+<li>The system supported models include Qwen3-32B and Qwen3-8B, with examples showing how to detect regressions (e.g., a drop in helpfulness due to incomplete context) and compare model variants.</li>
+<li>The workflow integrates with SageMaker AI optimizer, providing an agent-guided experience for model tuning based on quality, cost, and latency goals, with all steps tracked for reproducibility.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-15</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/" target="_blank" rel="noopener">Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring</a></h3>
+    
+    <div class="summary"><ul>
+<li>Amazon Bedrock AgentCore Policy Authoring now supports new effects leveraging Amazon Bedrock Guardrails to inspect and control model and tool inputs/outputs.</li>
+<li>Four new effects are available: <code>redactInput</code> masks sensitive data in requests, <code>redactOutput</code> masks sensitive data in responses, <code>suppressOutput</code> withholds the entire response based on detected content, and <code>interruptOutput</code> stops a streaming response upon detecting unwanted content.</li>
+<li>Policies can be authored in natural language and translated into Dogwood governance language for runtime enforcement by the Dogwood monitor, supporting content filtering, sensitive information detection, and prompt attack detection.</li>
+<li>Examples demonstrate applying these effects to a banking agent scenario using tools like <code>verify_identity</code>, <code>file_dispute</code>, and model APIs from Anthropic Claude, controlling access and content based on user roles and confidence thresholds.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-15</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/" target="_blank" rel="noopener">How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock</a></h3>
+    
+    <div class="summary"><p>Churchill Downs prepared its agentic AI assistant, Paddock PRO, for high-volume use during the Kentucky Derby using Amazon Bedrock.</p>
+<ul>
+<li>The team optimized Paddock PRO's performance through techniques like using TOON (Token-Oriented Object Notation) to reduce token waste in API responses and distilling large responses with a smaller, faster model.</li>
+<li>They leveraged Amazon Bedrock features like cross-Region inference, quota increase requests, and prompt/tool caching to handle anticipated peak loads during the Derby, targeting 10-15 prompts per minute scaling to hundreds of thousands of players.</li>
+<li>Paddock PRO was upgraded to utilize Claude Haiku 4.5 for faster response times and lower costs, while retaining compatibility with larger models like Claude Sonnet 4.5 for complex queries.</li>
+<li>A parallel prototype, built using the Strands Agents SDK on Amazon Bedrock AgentCore, demonstrated potential to reduce median response time to first token from 30 seconds to 8-9 seconds, with tools hosted on AgentCore Gateway as MCP servers.</li>
+</ul></div>
+    
+  </div>
   
   <div class="card">
     <div class="meta">
@@ -506,113 +613,6 @@
 <li>Sessions, comprised of event logs, ensure agent work is preserved across interruptions (e.g., app closure) and allow seamless resumption on different devices.</li>
 <li>The architecture supports multiple surfaces (desktop, web, mobile) through configurations rather than code duplication, allowing a single runtime to serve all applications.</li>
 <li>A case study demonstrates the use of Agentic OS to rebuild AWS Quick's deep research agent, achieving a leading score (82.2 on the DRACO benchmark) and adding features like conversational planning and auditable research tracks.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-12-07</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/" target="_blank" rel="noopener">Optimize biomedical database agents on AgentCore with reinforcement learning</a></h3>
-    
-    <div class="summary"><p>AWS demonstrated improved accuracy in biomedical database querying using reinforcement learning (RL) to train specialized agents.</p>
-<ul>
-<li>Two agents, powered by Qwen3.6-27B, were trained using the AgentCore RL Toolkit (ART) to query Open Targets (via GraphQL) and GWAS Catalog (via SQL).</li>
-<li>RL training improved accuracy from 47.8% to 73.2% across 138 evaluation questions, with gains from resolving context/turn limits and improving answer selection.</li>
-<li>Integration with Codex and GPT Astra via the Model Context Protocol (MCP) achieved 73.9% accuracy (vs. 71.7% with raw tools) and reduced combined token usage by 75%.</li>
-<li>The trained agents and implementation details (code, database integrations, training recipe, and MCP deployment guide) are available as a Strands biomedical database agent example.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-12-07</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/" target="_blank" rel="noopener">Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore</a></h3>
-    
-    <div class="summary"><p>Nasuni AI Activate provides governed AI access to file data stored in platforms like Nasuni, leveraging Amazon Bedrock AgentCore and the Model Context Protocol (MCP).</p>
-<ul>
-<li>AI Activate uses Amazon Bedrock AgentCore to host an MCP server, enabling access to file data without data duplication or custom infrastructure deployment.</li>
-<li>The solution enforces existing file-level permissions <em>before</em> returning search results to AI applications, ensuring users only see authorized content.</li>
-<li>Nasuni AI Activate utilizes the open Model Context Protocol (MCP) for vendor-agnostic connectivity with AI apps like Claude and ChatGPT.</li>
-<li>Key AWS services used include Amazon Bedrock, Amazon S3, Amazon S3 Object Lambda, Amazon CloudFront, and Amazon DynamoDB, alongside Amazon API Gateway and AWS Lambda for authentication.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-12-07</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/" target="_blank" rel="noopener">How to use prompt caching for LLMs on Amazon SageMaker AI</a></h3>
-    
-    <div class="summary"><h2>Prompt Caching for LLMs on Amazon SageMaker AI</h2>
-<p>This post details how to utilize prompt caching with Large Language Models (LLMs) on Amazon SageMaker AI, leveraging the AWS SGLang Deep Learning Container (DLC) and RadixAttention. Implementing prompt caching significantly reduces time-to-first-token (TTFT) and improves GPU capacity by reusing the computed key/value (KV) state for shared prompt prefixes.</p>
-<ul>
-<li>The AWS SGLang DLC (v1.4.1, packaging SGLang 0.5.19) enables prefix caching by default using RadixAttention, which reuses KV state based on token sequences.</li>
-<li>Benchmarking with DeepSeek-R1-Distill-Qwen-1.5B and DeepSeek-R1-Distill-Qwen-7B on a single ml.g5.xlarge instance showed TTFT reductions of up to 96.4% with a shared 8,192-token prefix.</li>
-<li>Throughput increased up to 4.0x (6.26 requests/s vs. 1.56 requests/s for the 7B model) with caching enabled, decreasing the cost per million requests from $251.17 to $62.48.</li>
-<li>The results demonstrated that the hit rate is based on the prefix and not the whole prompt, and warm TTFT remains nearly flat regardless of prefix length, signifying that the savings primarily come from reusing the shared context instead of decoding.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-12-07</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/" target="_blank" rel="noopener">Governed AI at scale: How CNX built Dwight on Amazon Bedrock</a></h3>
-    
-    <div class="summary"><p>CNX Resources built “Dwight,” an AI assistant on Amazon Bedrock, to provide governed access to the company’s extensive data corpus (over 76 TB of documents and a multi-terabyte Snowflake data lake).</p>
-<ul>
-<li>Dwight utilizes Amazon Bedrock’s zero-operator access security model, ensuring CNX maintains control over its data and limits external access to two scoped exceptions (third-party parsing API and web search).</li>
-<li>The solution employs a multi-agent layer built with the Strands Agents SDK and Amazon Bedrock AgentCore runtime, routing questions to specialized agents for SharePoint documents (via Amazon Bedrock Knowledge Bases) and Snowflake data (with read-only access).</li>
-<li>CNX leverages Amazon Titan Text Embeddings V2 with pgvector in Amazon Aurora PostgreSQL for document embeddings and metadata-aware retrieval, improving search quality.</li>
-<li>Authorization is handled at query time using Microsoft Entra ID groups mapped to application roles that control data source access, avoiding data duplication and ensuring dynamic permission enforcement.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-12-07</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/" target="_blank" rel="noopener">Best practices for reducing image summarization costs with prompt engineering strategies</a></h3>
-    
-    <div class="summary"><ul>
-<li>This post details strategies for reducing the cost of image summarization pipelines while maintaining or improving quality, achieved through prompt engineering and architectural adjustments.</li>
-<li>A key technique is decomposing the summarization process into two calls: one to “observe” the image for complete information, and another to “refine and condense” that information into a concise, verified summary, yielding a +2.4 to +4.6 percentage point gain in accuracy.</li>
-<li>“Anti-fabrication guardrails” were implemented in prompts to prevent confidently stating details not supported by the image or provided CV signals (logos, text, numbers), improving trustworthiness without impacting recall.</li>
-<li>Tier-specific prompt optimization revealed that prompt tuning, rather than simply using a cheaper inference tier, was the limiting factor in maintaining quality, achieving production parity at one-third the cost with some configurations.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-12-07</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/" target="_blank" rel="noopener">Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore</a></h3>
-    
-    <div class="summary"><ul>
-<li>Policy in Amazon Bedrock AgentCore allows enforcement of content safety guardrails at the gateway level, evaluating requests and tool outputs before they reach the agent without modifying agent code.</li>
-<li>The system utilizes Amazon Bedrock Guardrails to evaluate inputs and outputs against configured thresholds for content safety (violence, hate speech) and security (injection, leakage, PII detection).</li>
-<li>Guardrail policies can either allow requests/responses below a threshold, block those exceeding it, or suppress model outputs based on evaluations using <code>context.input.*</code> or <code>context.output.*</code> data paths.</li>
-<li>The sample deployment includes an agent runtime, gateway with targets &amp; schemas, a policy engine with seven policies, and log deliveries accessible through AWS CDK, supporting both HTTP and Model Context Protocol (MCP) targets.</li>
 </ul></div>
     
   </div>
