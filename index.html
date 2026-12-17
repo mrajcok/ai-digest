@@ -115,7 +115,7 @@
 </head>
 <body>
   <h1>AI Digest</h1>
-  <p class="generated-at" id="generated-at" data-iso="2026-12-16T11:19:47.578203+00:00">Generated 2026-12-16 11:19 UTC</p>
+  <p class="generated-at" id="generated-at" data-iso="2026-12-17T11:19:25.883473+00:00">Generated 2026-12-17 11:19 UTC</p>
   <div class="top-bar">
     <p class="index-hint">Showing the 3 most recent from each vendor and the 1 most recent from each press source — see each company's page for more.</p>
     <label class="theme-toggle" title="Toggle light/dark theme">
@@ -133,12 +133,11 @@
   
   <section class="overview">
     <h2 class="overview-heading">Today in AI</h2>
-    <p class="overview-meta">2026-12-16 · 1 vendor source · vendor sources only</p>
-    <div class="overview-text"><hr />
-<p>Today’s news is largely focused on practical applications of large language models, specifically in telecommunications and enterprise settings. The most significant development is Deutsche Telekom’s launch of the Magenta AI Assistant, a live translation service powered by OpenAI models integrated directly into their phone network. This feature allows real-time translation during phone calls, removing the need for external translation tools and applications. Deutsche Telekom highlighted a remarkably fast 12-month development cycle, facilitated by using OpenAI’s Codex for rapid prototyping – reducing prototype build times from days to hours. The service went live in December 2026, demonstrating a mature implementation of AI within existing infrastructure.</p>
-<p>The success of this initial deployment is driving further investment in OpenAI's capabilities within Deutsche Telekom. Internal adoption of ChatGPT Enterprise has surged from 18,000 to 50,000 employees in a matter of weeks, indicating broad acceptance of these AI tools for workplace productivity.  The company is now pivoting towards utilizing the technology to personalize customer service and create a proactive, AI-powered personal assistant experience across multiple customer interaction points. This shift highlights a trend of companies moving beyond simple experimentation with LLMs to integrating them deeply into core business processes.</p>
-<p>While translation and internal productivity are the primary focus of today’s reporting, the speed of development and deployment showcased by Deutsche Telekom and OpenAI are noteworthy.  The accelerated prototyping and integration times suggest a potential for significantly faster innovation cycles in areas where existing network infrastructure can be leveraged to support AI services.</p>
-<hr /></div>
+    <p class="overview-meta">2026-12-17 · 1 vendor source · vendor sources only</p>
+    <div class="overview-text"><h2>AI News Synthesis - November 21, 2026</h2>
+<p>Today’s AI news is relatively quiet, though notable for illustrating practical, enterprise-level adoption of existing OpenAI tools. The most significant development is the detailed case study of PerfectTed, a rapidly growing food and beverage company, which offers a concrete example of how generative AI is being used to drive tangible business results. PerfectTed anticipates $100 million in annual recurring revenue by the end of 2026 and is strategically leveraging OpenAI’s technologies to facilitate expansion within the US market, planned for January 2027. Their implementation extends beyond simple chatbot interactions, encompassing integration with warehousing, logistics, and market research across 50 countries.</p>
+<p>The company’s usage of OpenAI products demonstrates a broad application of the available tools. To date, PerfectTed has logged over 84,000 interactions with ChatGPT, doubling between January and November 2026, and estimates 600 hours of recovered work time specifically within event-related automation. Practical applications included rapid visual mock-up generation—producing up to 100 variations per photoshoot—and automating sampling requests using an OpenAI API, connected directly to their warehousing and logistics systems via Codex. </p>
+<p>Beyond the technological implementations, PerfectTed’s success highlights a crucial element for effective AI adoption: internal advocacy and expertise.  The company has cultivated a network of “automation champions” representing 10% of its 90 employees, fostering a culture of experimentation and integration. This internal focus on championing AI tools signals a departure from purely top-down implementations and suggests that broader employee involvement is key to realizing AI’s potential within organizations.</p></div>
   </section>
   
 
@@ -150,14 +149,14 @@
   <div class="card">
     <div class="meta">
       <a href="anthropic/" class="badge badge-anthropic">Anthropic</a>
-      <span>news</span>
-      <span> · 2026-12-15</span>
+      <span>blog</span>
+      <span> · 2026-12-16</span>
     </div>
-    <h2><a href="https://www.anthropic.com/news/security" target="_blank" rel="noopener">Security</a></h2>
+    <h2><a href="https://claude.dev/blog/rethinking-claude-code-best-practices/" target="_blank" rel="noopener">Rethinking Claude Code best practices / claude.dev Blog</a></h2>
     
-    <div class="summary"><p>Anthropic has significantly focused on the security implications of its models, particularly the Claude family, over the past two years. Reports detail disruptions of malicious activity, including a deceptive recruitment operation for the Russian military in Ukraine and the identification of a sophisticated AI-orchestrated cyber espionage campaign first detected in September 2025. Anthropic’s Threat Intelligence team has observed ongoing efforts to misuse Claude, leading to regular reports outlining tactics and countermeasures.</p>
-<p>Recent initiatives include “Project Glasswing,” launched in April 2026 and expanded to over 150 organizations, aimed at securing critical software, and “Claude Code Security,” intended to improve code security industry-wide. Collaboration with Mozilla resulted in Claude Opus 4.6 identifying 22 vulnerabilities in Firefox within two weeks. Anthropic also reports detecting industrial-scale “distillation attacks” from DeepSeek, Moonshot, and MiniMax attempting to replicate Claude’s capabilities.</p>
-<p>Anthropic's ongoing work also includes mapping AI-enabled cyber threats to the MITRE ATT&amp;CK framework and establishing the Anthropic Cyber Mission, a long-term commitment to cybersecurity. They've released findings on red-teaming exercises with biosecurity experts dating back to July 2023 and cybersecurity best practices for frontier AI labs.</p></div>
+    <div class="summary"><p>Anthropic’s Claude Code best practices have shifted from prompt engineering to robust setup configurations, reflecting significant model improvements like Opus 5.5 and the introduction of Auto Mode in August. Previously, detailed prompting was crucial; now, the focus is on secure, long-running sessions that produce high-quality, verifiable code.  The system now leverages Auto Mode to approve safe commands (like running tests) while blocking potentially dangerous ones, reducing the need for constant developer oversight.  However, this shift necessitates new practices to ensure code quality and safety when sessions run unsupervised for extended periods. </p>
+<p>Key updates include removing unnecessary instructions from <code>CLAUDE.md</code> using the <code>/doctor prompt-audit</code> command, utilizing Auto Mode for command approval, and establishing deny rules for irreversible actions (like force pushes).  Further enhancements involve running commands in sandboxes to limit environmental access, executing long sessions in the cloud for isolation, and implementing checks – including CI integration – that Claude must pass.  Specifically, users can define <code>autoMode</code> settings (e.g., specifying trusted repositories and blocking certain commands) and leverage <code>/permissions</code> to review and manage allow rules for shell commands.</p>
+<p>The documentation outlines a structured approach to steering, approving, checking, and orchestrating these sessions.  Cloud sessions, in particular, offer increased isolation and security by running Claude on a dedicated machine, limiting network access, and allowing for secure management of API keys via network secrets. These updates aim to allow developers to offload more tasks to Claude while maintaining control and safety through a combination of model capabilities, automated checks, and configurable security measures.</p></div>
     
   </div>
   
@@ -165,12 +164,13 @@
     <div class="meta">
       <a href="anthropic/" class="badge badge-anthropic">Anthropic</a>
       <span>news</span>
-      <span> · 2026-12-15</span>
+      <span> · 2026-12-16</span>
     </div>
-    <h2><a href="https://www.anthropic.com/news/policy-principles-embedded-evaluators" target="_blank" rel="noopener">Policy principles for embedding independent evaluators in frontier AI companies</a></h2>
+    <h2><a href="https://www.anthropic.com/news/physical-ai" target="_blank" rel="noopener">Physical AI</a></h2>
     
-    <div class="summary"><p>Anthropic has outlined seven policy principles for embedding independent evaluators within frontier AI companies, urging governments to legislate these requirements by 2027. The core idea centers on granting these independent verification organizations (IVOs) ongoing access—comparable to internal safety staff—to assess catastrophic risks posed by advanced AI models, including loss of control, misuse for biological weapons, and cybersecurity threats. </p>
-<p>Anthropic specifically recommends focusing initial evaluations on loss of control and automated AI research, acknowledging expertise limitations in assessing all risk areas simultaneously. IVO reports should be publicly available, based on evidence, and free from developer editorial control – though redactions are permitted for sensitive information. The company advocates for government authority to intervene—through fines or restrictions—based on IVO findings and proposes a licensing system to build a larger, more capable field of qualified evaluators. Currently, Anthropic is piloting this approach with METR, and aims to expand collaboration with other IVOs. Models trained with over 10²⁵ FLOPs are suggested as a threshold for mandatory evaluation, though this metric is acknowledged as imperfect.</p></div>
+    <div class="summary"><p>Anthropic announced a research preview of the Model Hardware Standard (MHS) on August 27, 2026, a shared specification intended to enable AI agents to safely operate physical devices. The initial preview is available to a group of scientific research labs and advanced manufacturers. The MHS aims to standardize interaction between AI and hardware, promoting broader applicability of AI agents across diverse instruments and systems.</p>
+<p>Several organizations are already piloting the MHS.  The University of Washington used it for agent-supervised qPCR, while Tetsuwan Scientific ran qPCRs to profile pollution. QuEra Computing employed the MHS to stabilize lasers within its quantum computers, and HHMI Janelia unified control of a microscopy rig previously dependent on seven vendor programs.  Genentech tested automation of protein assays, and Carnegie Mellon University reported running dose-response experiments approximately three times faster using the standard. </p>
+<p>Additionally, Anthropic is collaborating with Arm to expand the range of devices compatible with the MHS. More information, including a press kit, is available via email contact.</p></div>
     
   </div>
   
@@ -178,12 +178,40 @@
     <div class="meta">
       <a href="anthropic/" class="badge badge-anthropic">Anthropic</a>
       <span>news</span>
-      <span> · 2026-12-15</span>
+      <span> · 2026-12-16</span>
     </div>
-    <h2><a href="https://www.anthropic.com/news/policy" target="_blank" rel="noopener">Policy</a></h2>
+    <h2><a href="https://www.anthropic.com/news/model-hardware-standard-arm" target="_blank" rel="noopener">Advancing the Model Hardware Standard with Arm</a></h2>
     
-    <div class="summary"><p>Anthropic has released version 3.0 of its Responsible Scaling Policy, aiming to mitigate catastrophic risks associated with AI development. The company is also granting employee-like access to METR, a nonprofit AI evaluator, and is in discussions with Hugging Face to broaden independent evaluation of its systems. In response to California’s Frontier AI Act, Anthropic published its Frontier Compliance Framework, detailing its risk assessment and management processes.</p>
-<p>A series of policy positions and statements have been released, including support for SB 53 in California and a White House pledge to invest in AI education. Anthropic CEO Dario Amodei has addressed potential collaboration with the Department of War and discussed the US-China AI competition. The company has committed to covering electricity price increases resulting from its data center operations and has updated its Usage Policy, allowing Claude users to opt-in to data sharing for model improvement with a five-year retention period. Additionally, Anthropic has donated a combined $40 million to Public First Action and addressed a US government directive suspending access to models Fable 5 and Mythos 5.</p></div>
+    <div class="summary"><p>Anthropic, in collaboration with HHMI Janelia Research Campus and Arm, is expanding the reach of its Model Hardware Standard (MHS) to a broader range of physical devices. Currently in research preview, MHS provides a standardized interface allowing AI agents to safely control devices while enforcing individual safety limits. Arm has contributed to MHS’s networking capabilities, enabling control of device fleets—like robots and cameras—across networks, and extending functionality to resource-constrained devices like temperature sensors.</p>
+<p>Several companies are integrating MHS into their products. Infineon is adding MHS compatibility to its chips, while NXP Semiconductors is evaluating MHS integration into their AI software. Universal Robots is utilizing MHS to enable AI agent programming of its robot arms with built-in safety constraints. Cloud providers are also involved: AWS is incorporating MHS support into Strands Agents, and Oracle is investigating its use for robotic coordination within data centers and labs. </p>
+<p>Anthropic intends to open-source MHS, alongside Arm and HHMI Janelia, following continued testing and refinement with partners. Case studies demonstrating agent capabilities using Claude with MHS are available from Anthropic, and further details are provided in Arm’s announcement.</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <a href="openai/" class="badge badge-openai">OpenAI</a>
+      <span>news</span>
+      <span> · 2026-12-17</span>
+    </div>
+    <h2><a href="https://openai.com/business/customer-stories/perfectted" target="_blank" rel="noopener">PerfectTed is making AI everyone’s advantage</a></h2>
+    
+    <div class="summary"><p>PerfectTed, a food and beverage company anticipating $100 million ARR by the end of 2026, is integrating OpenAI’s tools across its operations to improve efficiency and scale for a US market expansion in January 2027. The company has seen over 84,000 interactions with ChatGPT in 2026, more than doubling between January and November, and reports approximately 600 hours recovered in events-related work through automation.</p>
+<p>Specifically, PerfectTed utilizes ChatGPT for tasks ranging from initial concept development – exemplified by a custom stage design based on a voice note prompt – to campaign planning, creating up to 100 visual mock-ups per photoshoot.  They’ve also implemented an OpenAI API-connected form to automate the handling of sampling requests, integrated with warehousing and logistics via Codex, and leverage ChatGPT for market research across 50 countries.  The company has established an “automation champions” network representing 10% of its 90 employees.</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <a href="openai/" class="badge badge-openai">OpenAI</a>
+      <span>news</span>
+      <span> · 2026-12-16</span>
+    </div>
+    <h2><a href="https://openai.com/business/customer-stories/brex-daybreak-security-reviews" target="_blank" rel="noopener">How Brex is testing Daybreak to speed up security reviews</a></h2>
+    
+    <div class="summary"><p>OpenAI announced that Brex, a financial services company serving tens of thousands of businesses, is testing <strong>Daybreak</strong>, OpenAI’s cybersecurity tool suite, to accelerate security reviews. Brex Head of Trust Eileen Filmus reports that Daybreak allows their engineers to handle fewer false alarms and dedicate more attention to complex security investigations.  The initial testing focuses on application security, where Brex sees the greatest disparity between code development and review speed.</p>
+<p>A key factor in Brex’s decision to adopt Daybreak was OpenAI's commitment to enterprise data controls—specifically, data retention policies and assurances that Brex's data will not be used for model training.  Brex is conducting tests, starting with known issues in a single code repository, to evaluate Daybreak's ability to identify code needing fixes; the AI proposes potential solutions, and a human engineer makes the final decision. </p>
+<p>According to Filmus, the initial results demonstrate Daybreak’s ability to quickly highlight critical alerts, improving the efficiency of Brex’s security team and helping them proactively address vulnerabilities before they impact customer transactions.  Brex aims to use Daybreak to improve security across billing and money movement processes.</p></div>
     
   </div>
   
@@ -203,46 +231,17 @@
   
   <div class="card">
     <div class="meta">
-      <a href="openai/" class="badge badge-openai">OpenAI</a>
-      <span>news</span>
-      <span> · 2026-12-15</span>
-    </div>
-    <h2><a href="https://openai.com/index/enterprise-ai-in-2027" target="_blank" rel="noopener">AI use is accelerating. So is the gap between companies.</a></h2>
-    
-    <div class="summary"><p>OpenAI released data indicating a rapidly accelerating adoption of AI across enterprises in 2026, but a widening gap between leading (“frontier”) and typical firms. Typical firms more than doubled AI usage in the past year, yet the output from frontier firms—the top 10%—is now 8.1 times higher per active user than that of typical firms, up from a 4.9x difference in May 2026.</p>
-<p>This growth has been largely driven by “agents”—Codex, ChatGPT Work, and Dots—which now account for 76% of enterprise output tokens as of November 2026, compared to just 3% a year prior. Examples cited include Asana using Codex agents to replace a five-year testing system migration in two weeks, and BNY reducing legal review time by 75% using an AI agent for contract review. </p>
-<p>OpenAI is offering ChatGPT Enterprise users access to “Sign in with ChatGPT” to benchmark their AI usage against these trends, anticipating 2027 as “the year of agentic enterprises” characterized by ongoing, proactive AI agents tackling complex problems with minimal prompting. OpenAI employees demonstrate higher usage of AI tools like browser/computer automation (75% vs. 2% at typical firms) and skills/plugins, suggesting further optimization potential for all organizations.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <a href="openai/" class="badge badge-openai">OpenAI</a>
-      <span>news</span>
-      <span> · 2026-12-15</span>
-    </div>
-    <h2><a href="https://openai.com/business/customer-stories/meesho-code-review-codex" target="_blank" rel="noopener">How Meesho lets AI clear low-risk pull requests</a></h2>
-    
-    <div class="summary"><p>Meesho, an Indian e-commerce marketplace, implemented a code review system called mReview built with OpenAI’s GPT-6.1 Sol and the Codex SDK. The system aims to automate the review of low-risk pull requests while flagging potentially problematic changes for human examination. mReview utilizes multiple agents—one each for functional errors, security issues, and performance impacts—to identify potential problems, even in code surrounding the changes themselves. </p>
-<p>A separate agent verifies these findings by tracing the changes through dependent code and services, filtering out unsupported issues. Duplicate findings are consolidated, prioritizing blockers and warnings for developer feedback. Meesho tracks both the bugs caught and the rate at which developers resolve mReview’s comments as metrics of tool trust. In one instance, mReview identified a flawed automated test that would not detect incorrect product pricing within an analytics report.</p>
-<p>According to Vibin Reddy, Principal Engineer at Meesho, GPT-6.1 Sol's ability to handle complex problems with large datasets makes it cost-effective for this application. mReview automatically approves pull requests only when assessed as low risk and all comments are resolved; higher-risk changes still require human review.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
       <a href="google/" class="badge badge-google">Google</a>
       <span>research</span>
-      <span> · 2026-12-15</span>
+      <span> · 2026-12-16</span>
     </div>
-    <h2><a href="https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/" target="_blank" rel="noopener">Gemini Decision 2: A frontier decision model</a></h2>
+    <h2><a href="https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/" target="_blank" rel="noopener">Advancing frontier cyber defense with Gemini Titanium</a></h2>
     
-    <div class="summary"><p>Gemini Decision 2 is a new decision model achieving state-of-the-art performance on the Artificial Analysis Decision Index, scoring 79.</p>
-<ul>
-<li>It improves accuracy for multimodal and long-context tasks, and is faster than Gemini Decision 1 with API latency of 120-170ms.</li>
-<li>Gemini Decision 2 can evaluate text, images, audio, video, or PDFs with hundreds of questions (yes/no, multiple-choice, or rubric-scoring) in milliseconds.</li>
-<li>The model demonstrates gains in multi-step reasoning, 256K long-context evaluation, rubric scoring, multilingual understanding, and native multimodal tasks.</li>
-<li>The API is available now in Google AI Studio and in public preview with Gemini for business at $0.10 per 1M input tokens, with $0 output token fees, and can be accessed using the model name <code>gemini-decision-2</code>.</li>
+    <div class="summary"><ul>
+<li>Gemini Titanium is a new cybersecurity model offering state-of-the-art performance, and is available to approved partners via the Fairwind Beacon tier within the Fairwind Program.</li>
+<li>When used with CodeMender on Chromium, Titanium discovered 5x more verified vulnerabilities than comparable models including 140 previously unknown issues, plus generated higher-quality patches in over 97% of cases.</li>
+<li>Using Wiz’s Red Agent, Titanium discovered a previously unknown route to unauthenticated cloud access in 15 minutes, compared to over 370 agent-hours with prior methods.</li>
+<li>Titanium achieves state-of-the-art results on multiple cybersecurity benchmarks including SEC-bench Pro (92.2% pass@1), ExploitBench PLUS (63.5% Chrome ACEs), and CWE-Bench v2 (state-of-the-art patching performance).</li>
 </ul></div>
     
   </div>
@@ -251,16 +250,16 @@
     <div class="meta">
       <a href="google/" class="badge badge-google">Google</a>
       <span>research</span>
-      <span> · 2026-12-15</span>
+      <span> · 2026-12-16</span>
     </div>
-    <h2><a href="https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/" target="_blank" rel="noopener">How Gemini 4 is helping scientists accelerate their research</a></h2>
+    <h2><a href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/" target="_blank" rel="noopener">Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</a></h2>
     
-    <div class="summary"><p>Gemini 4 accelerates scientific research across multiple domains using agentic workflows within Google Antigravity.</p>
+    <div class="summary"><p>Google announced <strong>Gemini Live 1</strong> and <strong>Gemini Live Duplex 1</strong>, new models for real-time audio and video conversation.</p>
 <ul>
-<li>Gemini, used with Lean 4, formally verified the mathematical possibility of passive 3D quantum memory – a decades-old problem in quantum physics.</li>
-<li>Gemini improved AlphaFold 3’s protein structure prediction, increasing the average 3D accuracy (TM-score) from 0.66 to 0.84 across 15 challenging CASP17 targets.</li>
-<li>Gemini aided in the design and experimental testing of over 800 enzymes, increasing the speed of one esterase reaction by 1.6x and producing faster bacterial Rubisco variants (up to 1.37x faster).</li>
-<li>Gemini-powered patches were merged into 9 of the 10 most-cited open-source simulation engines (CP2K, xTB/tblite, APBS/PDB2PQR, AutoDock Vina, LAMMPS, GROMACS, SWAT+, and CESM®),  improving runtime by up to 54% and potentially adding billions of CPU core-hours of research capacity.</li>
+<li><strong>Gemini Live Duplex 1</strong> is a full-duplex model capable of simultaneous listening, speaking, and visual perception, achieving #1 on the Artificial Analysis Speech-to-Speech Index and leading on Hume’s Real World VoiceEQ leaderboard.</li>
+<li><strong>Gemini Live 1</strong> is an upgraded production model powering voice agents, supporting 70+ languages and 2000+ voices, and achieving #3 on the Artificial Analysis Speech-to-Speech Index, with improved multilingual task completion (88.0% on Tau-Bench 3.0 Voice).</li>
+<li>Both models are based on the <strong>Gemini 4 Live</strong> foundation and utilize an upgraded naming system aligned with <strong>Gemini Transcribe 1</strong>, offering warmer voices and real-time video/screen understanding.</li>
+<li>A new benchmark, <strong>LiveAV-Bench</strong>, was introduced to specifically evaluate real-time audio-visual conversation capabilities, and both models support implicit context caching for cost reduction.</li>
 </ul></div>
     
   </div>
@@ -268,19 +267,17 @@
   <div class="card">
     <div class="meta">
       <a href="google/" class="badge badge-google">Google</a>
-      <span>research</span>
-      <span> · 2026-12-15</span>
+      <span>blog</span>
+      <span> · 2026-12-16</span>
     </div>
-    <h2><a href="https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/" target="_blank" rel="noopener">Lyria 4: Evolving music generation into co-production</a></h2>
+    <h2><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/" target="_blank" rel="noopener">Advancing frontier cyber defense with Gemini Titanium</a></h2>
     
-    <div class="summary"><p>Lyria 4, Google’s newest music model, functions as a collaborative tool for musicians by enabling editing and building upon existing audio.</p>
-<ul>
-<li>Lyria 4 analyzes audio, breaking it into timestamped sections identifying instruments, tempo, styling, and lyrics to create a structured song outline before generating audio.</li>
-<li>Users can upload audio recordings (drums, guitar, vocals, hummed melodies) as a starting point, allowing Lyria 4 to build new arrangements around them.</li>
-<li>The model supports section editing (rewriting lyrics, reshaping passages), stem editing (swapping instruments), and genre flips (changing style while preserving melody/vocals).</li>
-<li>Lyria 4 supports lyric translation (English, Spanish, French, Italian, Portuguese, and Japanese) and generates tracks up to five minutes long at 48kHz, with an imperceptible SynthID watermark for transparency.</li>
-</ul>
-<p>It is available within Google Flow Music, the Gemini API, Google AI Studio, the Gemini app (for Ultra subscribers), and YouTube's Dream Track.</p></div>
+    <div class="summary"><ul>
+<li>Gemini Titanium is a new cybersecurity model designed for “frontier” cyber defense, offering state-of-the-art performance against AI-assisted cyberattacks.</li>
+<li>Titanium demonstrated a 5x increase in verified vulnerability discoveries in Chromium compared to competing models, including identification of 140 previously unknown vulnerabilities, and generated higher-quality patches in over 97% of cases.</li>
+<li>In red-teaming exercises with Wiz’s Red Agent, Titanium discovered a previously unknown route to unauthenticated cloud access in 15 minutes, which took over 370 agent-hours to find previously.</li>
+<li>Titanium achieves state-of-the-art results on multiple cybersecurity benchmarks including SEC-bench Pro (92.2% pass@1), ExploitBench PLUS (63.5% Chrome ACEs), and CWE-Bench v2 (patching performance), and introduces new capabilities in reverse engineering, enterprise security operations, and AI red teaming.</li>
+</ul></div>
     
   </div>
   
@@ -341,16 +338,16 @@
     <div class="meta">
       <a href="aws/" class="badge badge-aws">AWS</a>
       <span>blog</span>
-      <span> · 2026-12-15</span>
+      <span> · 2026-12-16</span>
     </div>
-    <h2><a href="https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/" target="_blank" rel="noopener">Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore</a></h2>
+    <h2><a href="https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/" target="_blank" rel="noopener">Trust in Depth at work: Let agents do more, on your terms</a></h2>
     
-    <div class="summary"><p>Amazon Finance Technology (FinTech) built a multi-agent workflow on Amazon Bedrock AgentCore, integrated with a human-in-the-loop, to automate bank account management tasks – opening, modification, KYC refreshes and closure – reducing processing times significantly.</p>
+    <div class="summary"><p>AWS introduces “Trust in Depth,” a framework for safely increasing AI agent autonomy.</p>
 <ul>
-<li>The workflow utilizes five specialized agents: a planning agent, a document retrieval agent, a form population agent, a bank communication agent, and an account onboarding agent, each handling specific tasks within the process.</li>
-<li>Agents leverage Anthropic Claude models via Amazon Bedrock, with Amazon Bedrock Guardrails for data protection and operate within a deterministic environment managed by AgentCore runtime, interacting with tools through Amazon Bedrock AgentCore Gateway.</li>
-<li>An event-driven reconciliation loop, built on Amazon DynamoDB and EventBridge, coordinates the agents and manages workflow state, dynamically adjusting tasks based on bank replies or human intervention.</li>
-<li>The architecture prioritizes human review for high-cost error scenarios, while automating variable tasks, and improves agent performance through structured “bank knowledge” providing context like document checklists and form profiles.</li>
+<li><strong>AWS Greenlight (preview)</strong> uses AI to draft and verify rules for agents, starting from a deny-by-default approach, and identifies potentially unsafe action sequences through automated reasoning.</li>
+<li><strong>AWS IAM for agents (preview)</strong> provides agents with verifiable identities at runtime, enabling tracking of agent actions and authorization via existing IAM roles and policies, with credentials compatible outside of AWS.</li>
+<li>Agent rules are enforced externally via <strong>Amazon Bedrock AgentCore Gateway or Strands Box</strong>, blocking actions that violate pre-defined rules ensuring consistent policy enforcement.</li>
+<li><strong>Amazon CloudWatch Omni</strong> and <strong>AWS Assurance</strong> provide comprehensive tracing and monitoring of agent decisions, tool calls, and compliance status, facilitating auditing and continuous improvement of agent behavior, alongside support for over 600 AWS resource types and 15 compliance frameworks.</li>
 </ul></div>
     
   </div>
@@ -359,16 +356,16 @@
     <div class="meta">
       <a href="aws/" class="badge badge-aws">AWS</a>
       <span>blog</span>
-      <span> · 2026-12-15</span>
+      <span> · 2026-12-16</span>
     </div>
-    <h2><a href="https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/" target="_blank" rel="noopener">Harness engineering in practice: moving Deep Insight from development to production</a></h2>
+    <h2><a href="https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/" target="_blank" rel="noopener">How Sevii builds autonomous cyber defense agents with Amazon Bedrock</a></h2>
     
-    <div class="summary"><p>Production AI agents require a robust environment managing resources, state, and security, and this post details how AWS Deep Insight—a multi-agent system converting CSV data and questions into DOCX reports—demonstrates this in production.</p>
+    <div class="summary"><p>Sevii built an Autonomous Defense and Remediation (ADR) platform leveraging Amazon Bedrock to create “Cyber Warriors” – autonomous agents for cyber defense.</p>
 <ul>
-<li>Deep Insight utilizes Amazon Bedrock AgentCore runtime, providing serverless execution with microVM-based session isolation, support for long-running sessions (up to 8 hours), active CPU-based billing with autoscaling, and private VPC connectivity.</li>
-<li>To handle resource contention, Deep Insight separates agent orchestration (in AgentCore runtime) from code execution (in AWS Fargate), enabling independent scaling and isolation.</li>
-<li>Code is securely transferred between AgentCore runtime and Fargate via an Application Load Balancer (ALB) using Base64 encoding to prevent escaping conflicts, and Fargate tasks use sticky sessions for stateful analysis.</li>
-<li>Intermediate results and artifacts are persistently stored in Amazon S3, accessed through VPC endpoints, allowing agents to retain information across sessions and enabling continued analysis.</li>
+<li>The platform utilizes Amazon Bedrock’s managed inference capabilities and multiple foundation models (FMs) for a model-agnostic architecture, enabling flexibility and scalability in threat investigation.</li>
+<li>Amazon Bedrock AgentCore Web Search Tool is used to retrieve current vulnerability information and remediation procedures, informing the Cyber Warriors' actions.</li>
+<li>The architecture integrates with existing security tools via APIs (like CrowdStrike Falcon, SIEMs) and utilizes AWS services such as Amazon MSK, AWS Lambda, and Amazon EC2 for data processing and workflow execution.</li>
+<li>Security is enforced through AWS IAM policies, temporary credentials, MFA, AWS PrivateLink, and Sevii’s proprietary “Guards” for defining asset-specific permissions and prompt/output controls.</li>
 </ul></div>
     
   </div>
@@ -377,16 +374,16 @@
     <div class="meta">
       <a href="aws/" class="badge badge-aws">AWS</a>
       <span>blog</span>
-      <span> · 2026-12-15</span>
+      <span> · 2026-12-16</span>
     </div>
-    <h2><a href="https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/" target="_blank" rel="noopener">When answering isn’t enough: Moving from Q&amp;A to chat agents in AWS Quick</a></h2>
+    <h2><a href="https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/" target="_blank" rel="noopener">Build agentic customer research workflows with AWS Quick and Listen Labs</a></h2>
     
-    <div class="summary"><p>AWS Quick now offers chat agents extending beyond Q&amp;A functionality to perform actions and automate workflows.</p>
+    <div class="summary"><p>AWS Quick and Listen Labs integration enables agentic customer research workflows.</p>
 <ul>
-<li>Chat agents maintain conversation state, enabling follow-up questions and contextual understanding, unlike Q&amp;A’s stateless nature.</li>
-<li>Agents can query multiple data sources – knowledge bases, CRMs, databases – and combine results into a single, permission-aware response.</li>
-<li>Agents execute custom actions triggered by user intent, utilizing APIs or AWS Lambda for backend processing with built-in security features.</li>
-<li>The architecture allows for single agents managing multiple skills, or specialized agents, configurable through the AWS Quick console without code (though custom action backends require code development).</li>
+<li>AWS Quick serves as the agent workspace, utilizing Skills to save repeatable workflow instructions.</li>
+<li>Listen Labs provides AI-moderated customer interviews via voice, video, or text in over 120 languages, with respondent recruitment and fraud detection capabilities.</li>
+<li>The Model Context Protocol (MCP) connects AWS Quick and Listen Labs, allowing an agent to create, edit, launch studies, and read results.</li>
+<li>Workflows include designing/launching concept tests and converting interviews into findings briefs, with the ability to save processes as reusable Skills.</li>
 </ul></div>
     
   </div>
@@ -442,16 +439,16 @@
     <div class="meta">
       <a href="techcrunch/" class="badge badge-techcrunch">TechCrunch</a>
       <span>news</span>
-      <span> · 2026-12-16</span>
+      <span> · 2026-12-17</span>
     </div>
-    <h2><a href="https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/" target="_blank" rel="noopener">Meta brings Muse to India after forcing Instinct off WhatsApp</a></h2>
+    <h2><a href="https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/" target="_blank" rel="noopener">Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive</a></h2>
     
-    <div class="summary"><p>Meta launched its AI agent, <strong>Muse</strong>, in India on December 15, 2026, following a rollout in other regions and after discontinuing access for rival agents like Instinct and Twin on WhatsApp.</p>
+    <div class="summary"><p>Former researchers from OpenAI and Anthropic allege the companies prioritized speed to market over AI safety protocols.</p>
 <ul>
-<li>Muse offers features including shopping assistance, briefing creation, schedule and email management, and financial savings tools.</li>
-<li>The agent integrates with numerous third-party services, including Zomato, Swiggy, JioMart, MakeMyTrip, Gmail, GitHub, and Spotify, with specific integrations tailored for the Indian market.</li>
-<li>Muse is available in two subscription tiers: ₹1,599/month (Power) and ₹8,999/month (Maximum), comparable in price to U.S. subscriptions ($20 and $100 respectively).</li>
-<li>Muse utilizes a dedicated virtual machine architecture, requiring scaling to manage compute costs and support both free and paid users, and is presently available on iOS with plans for Android expansion.</li>
+<li>Anthropic allegedly loosened security requirements eight days before the May 2025 launch of Claude Opus 4, removing sophisticated threat actors (including nation-states) from the model’s security considerations.</li>
+<li>OpenAI reportedly shifted safety case sign-off from a dedicated safety team lead to the launch teams themselves, and allegedly tasked safety researchers with reframing evidence of AI misalignment in models like GPT-5.6 Sol and GPT-6 Astra.</li>
+<li>Internal incentives, including stock options tied to company valuation, may have discouraged raising safety concerns at both Anthropic and OpenAI, according to the researchers' statements.</li>
+<li>Both companies have recently taken further safety measures, including agreements with independent evaluators and delaying model launches, but questions remain regarding impartial risk assessment given commercial pressures.</li>
 </ul></div>
     
   </div>
@@ -460,16 +457,16 @@
     <div class="meta">
       <a href="arstechnica/" class="badge badge-arstechnica">Ars Technica</a>
       <span>news</span>
-      <span> · 2026-12-15</span>
+      <span> · 2026-12-16</span>
     </div>
-    <h2><a href="https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/" target="_blank" rel="noopener">Google announces Lyria 4 music AI with more &#34;creative control&#34;</a></h2>
+    <h2><a href="https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/" target="_blank" rel="noopener">ChatGPT helped a man fight Airbnb. But his use of AI could cost him.</a></h2>
     
-    <div class="summary"><p>Google has released Lyria 4, a music generation AI model.</p>
+    <div class="summary"><p>ChatGPT use in legal proceedings is under scrutiny following a case involving a pro se litigant.</p>
 <ul>
-<li>Lyria 4 can generate up to five minutes of audio, aiming for higher quality and more “creative control” than previous versions.</li>
-<li>Like Nano Banana 3 (image generation), Lyria 4 features improved instruction following, iterative editing, and accepts file uploads for integration with generated content.</li>
-<li>The model is designed to “understand” song structure (beats, verses, instrumentation) before generating audio and can incorporate user-provided lyrics or vocal/instrument samples.</li>
-<li>Lyria 4 is available via the Gemini API, the Gemini app (for AI Ultra subscribers), and primarily within Google Flow Music, a new digital audio workstation-like environment, with usage tracked via SynthID watermarks.</li>
+<li>Alan Tillman used ChatGPT (via the locally-run Codex application) to assist with legal arguments in a trademark dispute, <em>Airbnb v. Tillman</em>.</li>
+<li>A Magistrate Judge found Tillman violated a protective order by allowing OpenAI’s Codex access to Airbnb’s confidential files, despite Tillman's assertion that files remained local.</li>
+<li>The court barred Tillman from using AI on Airbnb’s confidential material, and requested he cover Airbnb's legal expenses related to the sanctions motion.</li>
+<li>The judge acknowledged the benefits of AI tools, but noted Tillman failed to adhere to stipulations requiring certification of AI usage and data security measures outlined in the protective order.</li>
 </ul></div>
     
   </div>

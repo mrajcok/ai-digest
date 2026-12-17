@@ -80,13 +80,67 @@
     </label>
   </div>
   <h1>AWS News & Blog Posts</h1>
-  <p class="generated-at">Generated 2026-12-16 11:19 UTC</p>
+  <p class="generated-at">Generated 2026-12-17 11:19 UTC</p>
   
   <p class="index-hint">Showing the most recent 30 articles.</p>
   
 
   
   <h2 class="month">December 2026</h2>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-16</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/" target="_blank" rel="noopener">Trust in Depth at work: Let agents do more, on your terms</a></h3>
+    
+    <div class="summary"><p>AWS introduces “Trust in Depth,” a framework for safely increasing AI agent autonomy.</p>
+<ul>
+<li><strong>AWS Greenlight (preview)</strong> uses AI to draft and verify rules for agents, starting from a deny-by-default approach, and identifies potentially unsafe action sequences through automated reasoning.</li>
+<li><strong>AWS IAM for agents (preview)</strong> provides agents with verifiable identities at runtime, enabling tracking of agent actions and authorization via existing IAM roles and policies, with credentials compatible outside of AWS.</li>
+<li>Agent rules are enforced externally via <strong>Amazon Bedrock AgentCore Gateway or Strands Box</strong>, blocking actions that violate pre-defined rules ensuring consistent policy enforcement.</li>
+<li><strong>Amazon CloudWatch Omni</strong> and <strong>AWS Assurance</strong> provide comprehensive tracing and monitoring of agent decisions, tool calls, and compliance status, facilitating auditing and continuous improvement of agent behavior, alongside support for over 600 AWS resource types and 15 compliance frameworks.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-16</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/" target="_blank" rel="noopener">How Sevii builds autonomous cyber defense agents with Amazon Bedrock</a></h3>
+    
+    <div class="summary"><p>Sevii built an Autonomous Defense and Remediation (ADR) platform leveraging Amazon Bedrock to create “Cyber Warriors” – autonomous agents for cyber defense.</p>
+<ul>
+<li>The platform utilizes Amazon Bedrock’s managed inference capabilities and multiple foundation models (FMs) for a model-agnostic architecture, enabling flexibility and scalability in threat investigation.</li>
+<li>Amazon Bedrock AgentCore Web Search Tool is used to retrieve current vulnerability information and remediation procedures, informing the Cyber Warriors' actions.</li>
+<li>The architecture integrates with existing security tools via APIs (like CrowdStrike Falcon, SIEMs) and utilizes AWS services such as Amazon MSK, AWS Lambda, and Amazon EC2 for data processing and workflow execution.</li>
+<li>Security is enforced through AWS IAM policies, temporary credentials, MFA, AWS PrivateLink, and Sevii’s proprietary “Guards” for defining asset-specific permissions and prompt/output controls.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-16</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/" target="_blank" rel="noopener">Build agentic customer research workflows with AWS Quick and Listen Labs</a></h3>
+    
+    <div class="summary"><p>AWS Quick and Listen Labs integration enables agentic customer research workflows.</p>
+<ul>
+<li>AWS Quick serves as the agent workspace, utilizing Skills to save repeatable workflow instructions.</li>
+<li>Listen Labs provides AI-moderated customer interviews via voice, video, or text in over 120 languages, with respondent recruitment and fraud detection capabilities.</li>
+<li>The Model Context Protocol (MCP) connects AWS Quick and Listen Labs, allowing an agent to create, edit, launch studies, and read results.</li>
+<li>Workflows include designing/launching concept tests and converting interviews into findings briefs, with the ability to save processes as reusable Skills.</li>
+</ul></div>
+    
+  </div>
   
   <div class="card">
     <div class="meta">
@@ -559,60 +613,6 @@
 <li>Each work item is processed in isolation, with fault tolerance achieved through containerization and the ability to resubmit failed jobs without reprocessing successful ones.</li>
 <li>Per-item cost attribution is enabled by capturing token usage and costs directly from the model invocation output, providing a detailed breakdown of expenses.</li>
 <li>The architecture leverages AWS IAM task roles for secure access to Amazon Bedrock, eliminating the need for API keys and enabling operation within a private subnet without internet access.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-12-07</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/" target="_blank" rel="noopener">Build a governed generative AI inference solution on Amazon Bedrock</a></h3>
-    
-    <div class="summary"><p>AWS released a solution for building a governed generative AI inference solution on Amazon Bedrock.</p>
-<ul>
-<li>The solution uses OpenID Connect (OIDC) sign-in with AWS Security Token Service (AWS STS) and IAM to control access to models and Regions.</li>
-<li>It provides a shared control point for managing usage, model access (currently Anthropic models by default, with optional OpenAI and open-weight model support like gpt-oss), and cost across various clients like Claude Code, Claude Desktop, and applications using AWS SDKs.</li>
-<li>The core components are an IAM OIDC identity provider and a Go binary named <code>credential-process</code> that handles credential exchange and optional quota checks.</li>
-<li>Optional modules provide server-side metering, guardrails (via Amazon Bedrock Guardrails), per-user quotas, and client telemetry, though these are disabled by default; the solution is deployed via CloudFormation and requires Python 3.10-3.13, Poetry, Git, and Go 1.24+ on an administrator machine.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-12-07</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/" target="_blank" rel="noopener">Foundation first: an agentic approach to foundation model development</a></h3>
-    
-    <div class="summary"><ul>
-<li>The post advocates for an “agentic approach” to foundation model (FM) development, prioritizing system-level design – data, tools, guardrails – <em>before</em> model training.</li>
-<li>Rather than immediately training models on proprietary data, teams should first build agentic systems with existing models (like those available on Amazon Bedrock) to identify specific capability gaps.</li>
-<li>Customization should follow a staged approach: prompt engineering, then retrieval/tools, then Supervised Fine-Tuning (SFT), and finally Continued Pre-Training (CPT) only when necessary, with CPT requiring very large, high-quality datasets (over 10 billion tokens suggested for Amazon Nova Forge).</li>
-<li>Success is measured by defining both technical metrics (e.g., accuracy) and business metrics (e.g., resolution time) and establishing a baseline system with an off-the-shelf model before any custom training occurs.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-12-07</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/" target="_blank" rel="noopener">Agentic OS: How AWS Quick runs and coordinates agents</a></h3>
-    
-    <div class="summary"><h2>Agentic OS: AWS Quick’s Agent Runtime</h2>
-<p>AWS Quick introduces the Agentic OS, an open-source operating system for running and coordinating AI agents. This system enables agents to operate persistently, survive interruptions, and collaborate on tasks.</p>
-<ul>
-<li>The Agentic OS utilizes a coordinator to manage AIThreads—representing running agents and their state—and allocates these threads to available workers for execution.</li>
-<li>Sessions, comprised of event logs, ensure agent work is preserved across interruptions (e.g., app closure) and allow seamless resumption on different devices.</li>
-<li>The architecture supports multiple surfaces (desktop, web, mobile) through configurations rather than code duplication, allowing a single runtime to serve all applications.</li>
-<li>A case study demonstrates the use of Agentic OS to rebuild AWS Quick's deep research agent, achieving a leading score (82.2 on the DRACO benchmark) and adding features like conversational planning and auditable research tracks.</li>
 </ul></div>
     
   </div>

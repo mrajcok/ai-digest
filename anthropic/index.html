@@ -80,13 +80,81 @@
     </label>
   </div>
   <h1>Anthropic News & Blog Posts</h1>
-  <p class="generated-at">Generated 2026-12-16 11:19 UTC</p>
+  <p class="generated-at">Generated 2026-12-17 11:19 UTC</p>
   
   <p class="index-hint">Showing the most recent 30 articles.</p>
   
 
   
   <h2 class="month">December 2026</h2>
+  
+  <div class="card">
+    <div class="meta">
+      <span class="source">Claude Blog</span> · 
+      <span>blog</span>
+      <span> · 2026-12-16</span>
+    </div>
+    <h3><a href="https://claude.dev/blog/rethinking-claude-code-best-practices/" target="_blank" rel="noopener">Rethinking Claude Code best practices / claude.dev Blog</a></h3>
+    
+    <div class="summary"><p>Anthropic’s Claude Code best practices have shifted from prompt engineering to robust setup configurations, reflecting significant model improvements like Opus 5.5 and the introduction of Auto Mode in August. Previously, detailed prompting was crucial; now, the focus is on secure, long-running sessions that produce high-quality, verifiable code.  The system now leverages Auto Mode to approve safe commands (like running tests) while blocking potentially dangerous ones, reducing the need for constant developer oversight.  However, this shift necessitates new practices to ensure code quality and safety when sessions run unsupervised for extended periods. </p>
+<p>Key updates include removing unnecessary instructions from <code>CLAUDE.md</code> using the <code>/doctor prompt-audit</code> command, utilizing Auto Mode for command approval, and establishing deny rules for irreversible actions (like force pushes).  Further enhancements involve running commands in sandboxes to limit environmental access, executing long sessions in the cloud for isolation, and implementing checks – including CI integration – that Claude must pass.  Specifically, users can define <code>autoMode</code> settings (e.g., specifying trusted repositories and blocking certain commands) and leverage <code>/permissions</code> to review and manage allow rules for shell commands.</p>
+<p>The documentation outlines a structured approach to steering, approving, checking, and orchestrating these sessions.  Cloud sessions, in particular, offer increased isolation and security by running Claude on a dedicated machine, limiting network access, and allowing for secure management of API keys via network secrets. These updates aim to allow developers to offload more tasks to Claude while maintaining control and safety through a combination of model capabilities, automated checks, and configurable security measures.</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <span class="source">Anthropic</span> · 
+      <span>news</span>
+      <span> · 2026-12-16</span>
+    </div>
+    <h3><a href="https://www.anthropic.com/news/physical-ai" target="_blank" rel="noopener">Physical AI</a></h3>
+    
+    <div class="summary"><p>Anthropic announced a research preview of the Model Hardware Standard (MHS) on August 27, 2026, a shared specification intended to enable AI agents to safely operate physical devices. The initial preview is available to a group of scientific research labs and advanced manufacturers. The MHS aims to standardize interaction between AI and hardware, promoting broader applicability of AI agents across diverse instruments and systems.</p>
+<p>Several organizations are already piloting the MHS.  The University of Washington used it for agent-supervised qPCR, while Tetsuwan Scientific ran qPCRs to profile pollution. QuEra Computing employed the MHS to stabilize lasers within its quantum computers, and HHMI Janelia unified control of a microscopy rig previously dependent on seven vendor programs.  Genentech tested automation of protein assays, and Carnegie Mellon University reported running dose-response experiments approximately three times faster using the standard. </p>
+<p>Additionally, Anthropic is collaborating with Arm to expand the range of devices compatible with the MHS. More information, including a press kit, is available via email contact.</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <span class="source">Anthropic</span> · 
+      <span>news</span>
+      <span> · 2026-12-16</span>
+    </div>
+    <h3><a href="https://www.anthropic.com/news/model-hardware-standard-arm" target="_blank" rel="noopener">Advancing the Model Hardware Standard with Arm</a></h3>
+    
+    <div class="summary"><p>Anthropic, in collaboration with HHMI Janelia Research Campus and Arm, is expanding the reach of its Model Hardware Standard (MHS) to a broader range of physical devices. Currently in research preview, MHS provides a standardized interface allowing AI agents to safely control devices while enforcing individual safety limits. Arm has contributed to MHS’s networking capabilities, enabling control of device fleets—like robots and cameras—across networks, and extending functionality to resource-constrained devices like temperature sensors.</p>
+<p>Several companies are integrating MHS into their products. Infineon is adding MHS compatibility to its chips, while NXP Semiconductors is evaluating MHS integration into their AI software. Universal Robots is utilizing MHS to enable AI agent programming of its robot arms with built-in safety constraints. Cloud providers are also involved: AWS is incorporating MHS support into Strands Agents, and Oracle is investigating its use for robotic coordination within data centers and labs. </p>
+<p>Anthropic intends to open-source MHS, alongside Arm and HHMI Janelia, following continued testing and refinement with partners. Case studies demonstrating agent capabilities using Claude with MHS are available from Anthropic, and further details are provided in Arm’s announcement.</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <span class="source">Anthropic</span> · 
+      <span>news</span>
+      <span> · 2026-12-16</span>
+    </div>
+    <h3><a href="https://www.anthropic.com/news/announcements" target="_blank" rel="noopener">Announcements</a></h3>
+    
+    <div class="summary"><p>Anthropic recently completed its initial public offering, selling 1,127,000,000 shares of Class A common stock at $83.00 per share, including full underwriter option exercise. The company also filed Form S-1 with the SEC regarding this offering. Concurrently, Anthropic launched a roadshow to present the offering and has opened an office in Singapore with a memorandum of understanding with the Singaporean government for responsible AI adoption.</p>
+<p>Several model updates were announced: Claude Haiku 5.5, positioned as the fastest and most capable small model, Claude Sonnet 5.5 offering a 30%+ speed increase and up to 30% cost reduction, and Claude Opus 5.5, optimized for coding &amp; knowledge work at 40% less cost than Opus 5. Additionally, Claude Fable 5.2 and Mythos 5.2 were released as their most capable models for technical fields, and a Life Sciences Verification Program grants access to Mythos, Opus, and Sonnet models with adjusted safeguards. Anthropic is also investing $100 million to train 10,000 engineers through the Claude Frontier Academy by the end of 2027.</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <span class="source">Anthropic</span> · 
+      <span>research</span>
+      <span> · 2026-12-15</span>
+    </div>
+    <h3><a href="https://www.anthropic.com/research/economic-index-december-2026-report" target="_blank" rel="noopener">Anthropic Economic Index report: Undercurrents</a></h3>
+    
+    <div class="summary"><p>Anthropic’s recent “Undercurrents” report finds labor productivity is growing faster in industries more exposed to AI – up over 20% since late 2022 compared to 3% in less exposed industries, though other economic factors are likely also at play.  Since 2025, productivity in AI-exposed industries has grown 6 percentage points faster than others. Despite these productivity gains, unemployment and wages haven’t visibly been affected, remaining steady since the end of the pandemic.</p>
+<p>Claude users report increasing productivity benefits from AI; 84% of those in AI-exposed jobs now say AI raises their productivity “a lot” or “enormously,” up from 73% in April.  Respondents estimate AI can now handle 44% of their work tasks autonomously, up from 36% earlier in the year.  However, enrollment in computing majors has fallen almost 20% since 2024, potentially reflecting changing career expectations due to AI, and firms are reporting shifts in roles for workers adopting AI.  The report estimates AI contributes 0.3–1 percentage points to annual US labor productivity growth since 2025.</p></div>
+    
+  </div>
   
   <div class="card">
     <div class="meta">
@@ -148,20 +216,6 @@
       <span>research</span>
       <span> · 2026-12-15</span>
     </div>
-    <h3><a href="https://www.anthropic.com/research/economic-index-december-2026-report" target="_blank" rel="noopener">Anthropic Economic Index report: Undercurrents</a></h3>
-    
-    <div class="summary"><p>Anthropic’s “Undercurrents” report finds labor productivity is growing faster in industries more exposed to AI – up over 20% since late 2022 compared to 3% in less exposed industries, though other economic factors may contribute.  This acceleration began around 2025, representing a 6 percentage point increase beyond existing trends.  Despite these productivity gains, unemployment and wages haven't visibly shifted based on AI exposure, remaining steady since the end of the pandemic.</p>
-<p>Claude users report increasing productivity benefits from AI; those in more AI-exposed jobs saw a rise from 73% to 84% reporting “a lot” or “enormous” productivity gains between April and October.  They also estimate AI can now handle 44% of their work tasks autonomously, up from 36% in April.  However, enrollment in computing majors has fallen almost 20% since 2024, potentially reflecting changing expectations about the job market and emerging concerns about AI’s impact on employment, alongside shifts in firm roles toward those adopting AI tools. </p>
-<p>The report estimates AI contributes 0.3-1 percentage points to annual US labor productivity growth since 2025. While early data suggests AI impacts are largely “under the surface,” with effects seen in investment and productivity, the authors anticipate coming years will reveal the extent of technology-driven shifts across the broader economy. Their analysis utilizes data from sources like the Bureau of Economic Analysis, the Current Population Survey, and their own Anthropic Economic Index Survey.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <span class="source">Anthropic</span> · 
-      <span>research</span>
-      <span> · 2026-12-15</span>
-    </div>
     <h3><a href="https://www.anthropic.com/research/economic-index-data-release-december-2026" target="_blank" rel="noopener">Anthropic Economic Index data release: December 2026</a></h3>
     
     <div class="summary"><p>Anthropic has released December 2026 data for the Anthropic Economic Index, now published monthly, tracking usage of their AI models. The Index analyzes how users interact with <em>Claude</em>, <em>Chat</em>, <em>Cowork</em>, and <em>Claude Code</em> across various sectors. Data now covers periods back to April 2024 for Chat, and April 2026 for the API and Claude Code. </p>
@@ -209,19 +263,6 @@
     <div class="summary"><p>Anthropic has updated its August 2026 Risk Report, assessing catastrophic risk from both AI misalignment and automated AI Research &amp; Development (R&amp;D). Their assessment of misalignment risk has increased from “very low” to “low,” not due to any specific incident, but because their newest model, internally referred to as “Model 7,” is significantly more capable, increasing assessment uncertainty. The update notes that current risk assessments rely partially on subjective judgments and details ongoing improvements to evaluations and mitigations.</p>
 <p>Regarding automated AI R&amp;D – using AI to develop successors – the risk assessment has moved from “low” to “uncertain.” This change is primarily due to security concerns; Anthropic believes no current AI developer has sufficient security to prevent sophisticated actors from stealing model weights. While full automation of AI R&amp;D hasn’t been achieved, models are now capable of self-improvement directly applicable to production. </p>
 <p>Anthropic is pacing development of its next frontier model, delaying pretraining until January to improve model-weight security and alignment, potentially delaying further if progress is insufficient. They are also implementing a potential 14-day waiting period before using new models for capabilities research, and are investing in risk assessments – including pretraining evaluations – and improved model-weight security through restricted computing clusters.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <span class="source">Anthropic</span> · 
-      <span>news</span>
-      <span> · 2026-12-10</span>
-    </div>
-    <h3><a href="https://www.anthropic.com/news/announcements" target="_blank" rel="noopener">Announcements</a></h3>
-    
-    <div class="summary"><p>Anthropic recently completed its initial public offering (IPO) on November 20, 2026, selling 1,127,000,000 shares of Class A common stock at $83.00 per share, including a full exercise of underwriter options for an additional 147,000,000 shares.  Prior to this, Anthropic filed its S-1 registration statement with the SEC on October 26, 2026, and launched a roadshow on November 10, 2026, to prepare for the IPO.  The company has also committed shares to the Anthropic Public Benefit Fund, structured to grow with the company's success.</p>
-<p>Alongside financial news, Anthropic released several model updates including Claude Opus 5.5, which boasts a 40% cost reduction compared to Opus 5, and Claude Fable 5.2 &amp; Mythos 5.2, positioned as leading models for computationally intensive tasks. Smaller models also received updates: Claude Haiku 5.5 is now the fastest, and Claude Sonnet 5.5 is 30%+ faster and up to 30% cheaper than Sonnet 5. Dedicated verification programs for cybersecurity and life sciences professionals were introduced, offering access to models with tailored safeguards. Anthropic is also investing $100 million to train 10,000 engineers through the Claude Frontier Academy by the end of 2027.</p></div>
     
   </div>
   
@@ -458,46 +499,6 @@
     <div class="summary"><p>Anthropic completed its initial public offering on November 19, 2026, selling 1,127,000,000 shares of Class A common stock at $83.00 per share. Underwriters fully exercised their option to purchase an additional 147,000,000 shares. The offering generated approximately $93.5 billion in gross proceeds for Anthropic, with $91.6 billion directly received by the company.</p>
 <p>Concurrently, Anthropic closed a private placement, selling 313,253,007 shares of Class N common stock to Advanced Micro Devices, Broadcom, Google, Micron Technology, Microsoft, NVIDIA, and TSMC for $26.0 billion – again, at $83.00 per share. The combined gross proceeds from both offerings totaled approximately $119.5 billion before deducting associated fees. </p>
 <p>Anthropic’s Class A common stock began trading on the Nasdaq Global Select Market under the ticker symbol “ANT.” Goldman Sachs &amp; Co. LLC and Morgan Stanley led the book-running for the offering.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <span class="source">Anthropic</span> · 
-      <span>news</span>
-      <span> · 2026-11-18</span>
-    </div>
-    <h3><a href="https://www.anthropic.com/news/anthropic-prices-initial-public-offering" target="_blank" rel="noopener">Anthropic prices initial public offering</a></h3>
-    
-    <div class="summary"><p>Anthropic has priced its initial public offering at $83.00 per share, offering 980,000,000 shares of Class A common stock. 956,351,354 shares will be sold by Anthropic directly, while 23,648,646 shares come from existing stockholders; Anthropic will not receive proceeds from these latter sales. </p>
-<p>Trading is expected to begin on the Nasdaq Global Select Market under the symbol “ANT” on November 19, 2026, with final closing anticipated on November 20, 2026, pending standard closing conditions. Underwriters have an option to purchase up to an additional 147,000,000 shares. The SEC declared the registration statement effective on November 18, 2026.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <span class="source">Claude Blog</span> · 
-      <span>blog</span>
-      <span> · 2026-11-17</span>
-    </div>
-    <h3><a href="https://claude.dev/blog/chaos-loop-claude-docs-launch/" target="_blank" rel="noopener">Using a &#34;chaos loop&#34; to harden the Claude Docs launch: 60 server errors across billions of requests / claude.dev Blog</a></h3>
-    
-    <div class="summary"><p>Anthropic used a “chaos loop” powered by an internal Claude model (comparable to Claude Fable 5.2) to harden the launch of Claude Docs, a collaborative document editor.  Prior to release, the model was set to proactively break the service in a staging environment, simulating high load and failure scenarios – including creating millions of synthetic documents and simulating reconnection spikes. The loop involved Claude reading telemetry, proposing fixes, and deploying them to staging for retesting, iterating continuously for two weeks.</p>
-<p>Key to success was making the service “legible” to Claude: utilizing Rust to avoid unpredictable memory management inherent in garbage-collected runtimes, minimizing external dependencies, and generating detailed telemetry on every operation (database queries, memory usage).  This allowed Claude to accurately diagnose issues and implement targeted solutions.  The process resulted in only 60 server errors across 2 billion requests during the first week of launch despite estimates of millions of documents being created daily, and required roughly 50 memory-optimized pods. The total inference cost was approximately $125,000.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <span class="source">Anthropic</span> · 
-      <span>research</span>
-      <span> · 2026-11-17</span>
-    </div>
-    <h3><a href="https://www.anthropic.com/research/claude-black-hole-physics" target="_blank" rel="noopener">Claude Fable 5.2 solves two open problems in the physics of black holes</a></h3>
-    
-    <div class="summary"><p>Claude Fable 5.2 has solved two open problems in theoretical physics concerning black holes and quantum gravity. The first involved completing a calculation, begun over 20 years ago, demonstrating that the abrupt phase transition associated with black hole formation persists even when spacetime loses a definite shape. Using a research group of self-replicating agents, Claude verified the Hawking-Page transition, showing it remains abrupt across different regimes.</p>
-<p>Separately, Claude determined the precise limit for the simplest version of a technique called the modular bootstrap, used to test candidate quantum gravity theories in a two-dimensional universe. It identified a previously unnoticed pattern in numerical results and applied a spectral curve method borrowed from other areas of physics, proving the lightest black hole must be heavier than a specific threshold—effectively narrowing the search for consistent theories of quantum gravity. The precise limit is calculated as M₁ ≤ c/9.1266, where c represents the number of microscopic building blocks. </p>
-<p>These results, verified in a computerized proof checker, were achieved with minimal guidance and represent progress in understanding the relationship between quantum mechanics and general relativity.</p></div>
     
   </div>
   
