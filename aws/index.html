@@ -80,13 +80,118 @@
     </label>
   </div>
   <h1>AWS News & Blog Posts</h1>
-  <p class="generated-at">Generated 2026-12-17 11:19 UTC</p>
+  <p class="generated-at">Generated 2026-12-18 11:18 UTC</p>
   
   <p class="index-hint">Showing the most recent 30 articles.</p>
   
 
   
   <h2 class="month">December 2026</h2>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-17</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/" target="_blank" rel="noopener">From baseline to best model: Customizing and hosting models with SageMaker AI optimizer</a></h3>
+    
+    <div class="summary"><ul>
+<li>Amazon SageMaker AI Optimizer is an agent-guided experience for customizing and hosting machine learning models, supporting tasks from prompt optimization to fine-tuning.</li>
+<li>The agent proposes a plan, tests models from Amazon Bedrock and SageMaker JumpStart, and manages resource creation/costs with user approval.</li>
+<li>A key workflow includes defining a goal and metrics, evaluating baseline models, optionally performing prompt optimization, and fine-tuning models (using techniques like LoRA) based on results.</li>
+<li>The system supports evaluation using LLM judges, custom scoring functions, or benchmark evaluators, and integrates with SageMaker Studio, the Python SDK, and coding agents like Claude or Codex.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-17</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/" target="_blank" rel="noopener">Where to split large models across GPU nodes, Part 2: Inference</a></h3>
+    
+    <div class="summary"><ul>
+<li>The blog details strategies for serving large language models (LLMs) across multiple GPU nodes, focusing on minimizing network latency.</li>
+<li>It outlines four approaches: replicating the model if it fits on a single node, using pipeline parallelism across nodes with tensor parallelism within each, employing expert parallelism with DeepEP V2 on EFA for MoE models, and disaggregating prefill and decode stages across nodes using NVIDIA Inference Xfer Library (NIXL).</li>
+<li>The post validates these methods with models like DeepSeek-V3 and Kimi K2 on p5en.48xlarge nodes (eight NVIDIA H200 GPUs) using vLLM (version 0.20 or later), and frameworks like Amazon EKS and SageMaker HyperPod.</li>
+<li>Performance results show that replication is optimal if the model fits on one node, pipeline parallelism benefits high-concurrency, sustained workloads, and expert parallelism's efficiency hinges on network proximity and backend selection (GPU-initiated backend via EFA-GDA is preferred).</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-17</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/" target="_blank" rel="noopener">Where to split large models across GPU nodes, Part 1: Training</a></h3>
+    
+    <div class="summary"><p>AWS details a five-step workflow for optimizing multi-node training jobs on Amazon EKS and SageMaker HyperPod, focusing on minimizing network costs.</p>
+<ul>
+<li>The solution emphasizes verifying NCCL traffic uses EFA (Elastic Fabric Adapter) to avoid significant performance drops – a fallback to TCP sockets resulted in 64% throughput loss in testing.</li>
+<li>It leverages Amazon EC2’s <code>DescribeInstanceTopology</code> API or Amazon EKS node labels to understand the network topology and identify the closest nodes for job placement.</li>
+<li>The core recommendation is to keep tensor parallelism (TP) within a single node, as it involves frequent communication within a layer, while allowing data (DP) and pipeline parallelism (PP) to cross node boundaries.</li>
+<li>Testing with a 5-billion parameter GPT model showed that layouts forcing all-reduce operations across nodes (TP 16 configuration) resulted in a 47% throughput reduction compared to keeping TP within each node (TP 8 configuration).</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-17</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/" target="_blank" rel="noopener">How operations teams use AWS Quick to achieve operational excellence</a></h3>
+    
+    <div class="summary"><p>AWS Quick enables operational excellence by automating tasks and surfacing insights from disparate data sources.</p>
+<ul>
+<li><strong>Quick Flows</strong> automate multi-step processes in natural language, integrating systems like dashboards, ticketing (ServiceNow, Jira), and communication tools (Slack, Teams, email).</li>
+<li><strong>Automated Reporting</strong> assembles reports from QuickSight dashboards, databases (Amazon RDS, Redshift, Athena), and documents (Amazon S3, SharePoint), including root cause analysis and recommended actions.</li>
+<li><strong>Quick Spaces &amp; Agents</strong> create a curated knowledge hub and allow teams to ask questions in natural language, retrieving information from logs, manuals, and event histories – supported by integrations with PagerDuty.</li>
+<li>Quick integrates with numerous systems via MCP and OpenAPI, and offers customizable agents tailored to specific operational needs, running on existing AWS security infrastructure.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-17</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/" target="_blank" rel="noopener">Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2</a></h3>
+    
+    <div class="summary"><p>GS Caltex partnered with GS Neotek to streamline MLOps for their rapidly growing number of machine learning models predicting product quality and yield, utilizing Amazon SageMaker AI. They moved to a system where a single Jenkins pipeline, driven by a standard template, handles code and deployment.</p>
+<ul>
+<li>A Claude Code agent, built on Anthropic Claude models via Amazon Bedrock, manages judgment calls via a GitLab issue board, reducing resolution times to a median of 7 minutes.</li>
+<li>The system employs a layered approach with <code>CLAUDE.md</code> (mapping), invariants (rules), skills (procedures), and hooks (checks) to govern the agent's actions and enforce boundaries.</li>
+<li>Crucially, write access to AWS resources is restricted; the agent uses Model Context Protocol (MCP) servers in Amazon Bedrock AgentCore runtime with read-only tools to look up resources, and human sign-off is required for critical actions like production deployment.</li>
+<li>This architecture reduced the time to onboard a new model to the pipeline from a week to a median of 4.3 hours across 11 projects.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-17</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/" target="_blank" rel="noopener">Build and refine dashboards through conversation in AWS Quick</a></h3>
+    
+    <div class="summary"><ul>
+<li>AWS QuickSight now allows users to build and refine dashboards conversationally within AWS Quick.</li>
+<li>Users can generate an analysis from a natural language prompt, and then iteratively refine visuals, filters, parameters, and calculated fields using chat.</li>
+<li>The system provides checks and confirmations, showing expressions it writes and flagging potential data visibility issues during modifications.</li>
+<li>New features include the ability to add analysis-level and visual-level calculated fields, utilize Highcharts visuals, and add new sheets to an existing analysis—all through conversational prompts.</li>
+</ul></div>
+    
+  </div>
   
   <div class="card">
     <div class="meta">
@@ -507,112 +612,6 @@
 <li>The core technical implementation involved connecting AI coding tools, specifically Kiro and Claude Code (running Anthropic Claude models on Amazon Bedrock), to their DevOps system via the Model Context Protocol (MCP) to enable agentic AI and multi-step task automation.</li>
 <li>Teams created reusable “skills” – automated workflows – such as defect resolution, change impact analysis, and parallel code/test development, stored in a shared library accessible to over 100 engineers.</li>
 <li>Providing AI models with extensive codebase context – through <code>CLAUDE.md</code> files, AWS Transform analysis, and semantic indexing via MCP – significantly improved planning artifact generation compared to previous spec-driven workflows.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-12-08</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/" target="_blank" rel="noopener">Get transcripts in seconds with the new Amazon Transcribe synchronous API</a></h3>
-    
-    <div class="summary"><p>Amazon Transcribe introduces a synchronous API, <code>TranscribeAudio</code>, for generating full transcripts in seconds from complete audio files (up to 1 hour / 25MB inline or 500MB from S3).</p>
-<ul>
-<li>The API provides a single request/response model, eliminating job management and polling required by the batch transcription method.</li>
-<li>It supports existing Amazon Transcribe features including word-level timestamps, smart formatting, language identification, speaker diarization (2-30 speakers), channel identification (up to 2 channels), custom vocabularies, vocabulary filtering and PII redaction (in supported languages).</li>
-<li>Supported audio formats are WAV, MP3, FLAC, M4A, MP4, Ogg, WebM, and AMR, with best accuracy achieved using lossless formats like FLAC.</li>
-<li>The API is available in multiple AWS Regions and is priced at $0.0070 per minute of audio, billed per second.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-12-08</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/" target="_blank" rel="noopener">Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200</a></h3>
-    
-    <div class="summary"><p>Odyssey achieved significant performance gains optimizing their Odyssey-2 Max world model for real-time inference on Amazon EC2 P6-B200 instances.</p>
-<ul>
-<li>Initial lift-and-shift to the P6-B200 (from H100) yielded a 1.6x performance increase, below the hardware’s theoretical 2.3x capability.</li>
-<li>Phase 1 optimizations – including CUDA Graphs to reduce kernel launch overhead, improved kernel fusion, and adoption of FlashAttention-4 – increased performance to 2.1x over H100, achieving 13.3 FPS.</li>
-<li>Profiling revealed 18% GPU idle time initially, reduced to 0.4% after CUDA Graph implementation, and identified missed kernel fusion opportunities.</li>
-<li>Further optimizations using MXFP8 kernels bridged the remaining performance gap to meet the 16 FPS target, demonstrating the importance of lower-precision matrix multiplications for maximizing throughput.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-12-07</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/" target="_blank" rel="noopener">Cross-agent semantic memory with Amazon Bedrock AgentCore</a></h3>
-    
-    <div class="summary"><ul>
-<li>Amazon Bedrock AgentCore provides a fully managed memory capability, AgentCore memory, for cross-agent knowledge sharing using hierarchical namespaces and configurable memory strategies.</li>
-<li>AgentCore memory supports three key mechanisms: hierarchical namespaces for logical grouping of memories, memory strategies to automatically extract structured knowledge from conversations, and semantic retrieval for meaning-based search.</li>
-<li>The example implementation utilizes <code>boto3</code> (version &gt;= 1.43.0) to create a shared memory resource, ingest events from Sales, Support, and Recommendation agents, and retrieve customer context based on a consistent <code>actorId</code>.</li>
-<li>Security is handled via AWS IAM roles with least-privilege access, scoping permissions to specific namespaces and utilizing condition keys like <code>actorId</code> and <code>namespace</code> for fine-grained control.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-12-07</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/" target="_blank" rel="noopener">How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore</a></h3>
-    
-    <div class="summary"><ul>
-<li>Carbon Arc uses <strong>Amazon Bedrock AgentCore</strong> to automate the creation of data pipelines that previously required extensive manual coding, reducing build time from a median of 59 days to approximately 2.5 hours.</li>
-<li>The core of their implementation is <strong>MACARON</strong>, an agent platform built on <strong>AgentCore runtime</strong> utilizing <strong>Anthropic Claude models</strong> accessed through <strong>Amazon Bedrock</strong>.</li>
-<li><strong>AgentCore Gateway</strong> and <strong>AgentCore Identity</strong> manage secure access to tools like GitHub and Linear, while <strong>AgentCore Observability</strong> integrates with <strong>Amazon CloudWatch</strong> for monitoring and cost tracking.</li>
-<li>The automated process generates code with under 2% human modification for two recent data assets, with a median model cost of $23 per pipeline, and reduces overall delivery time to as little as four days, however the review process remains a rate limiting step.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-12-07</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/" target="_blank" rel="noopener">How Telia scales team-owned AI agents on Amazon Bedrock AgentCore</a></h3>
-    
-    <div class="summary"><p>Telia scaled AI agents across its organization using Amazon Bedrock AgentCore to reduce support costs and improve metadata quality.</p>
-<ul>
-<li>The solution uses a federated design with team-owned agents, each with its own trust boundary and access to internal APIs via AWS networking and AgentCore Gateway.</li>
-<li>Agents are built using Amazon Bedrock and the Strands Agents SDK, leveraging models like Anthropic Claude, and can be customized with tools built using AWS Lambda and AgentCore Code Interpreter.</li>
-<li>The architecture enforces identity verification, human approval for all production data changes (using the Model Context Protocol’s Multi Round-Trip Requests), and includes built-in evaluations via AgentCore Evaluations.</li>
-<li>A key component is the orchestrator, built on AWS Agent Registry, which routes requests to the appropriate domain agent and manages security and governance across the federation.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-12-07</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock/" target="_blank" rel="noopener">Scale your existing agent CLI with AWS Batch and Amazon Bedrock</a></h3>
-    
-    <div class="summary"><p>Scale your existing agent CLI by running it in containers on AWS Batch with Amazon Bedrock for scalable, isolated, and cost-attributed processing.</p>
-<ul>
-<li>The solution packages an existing agent CLI into a container image and runs one instance per work item using AWS Batch and AWS Fargate, eliminating the need to rewrite the agent’s core logic.</li>
-<li>Each work item is processed in isolation, with fault tolerance achieved through containerization and the ability to resubmit failed jobs without reprocessing successful ones.</li>
-<li>Per-item cost attribution is enabled by capturing token usage and costs directly from the model invocation output, providing a detailed breakdown of expenses.</li>
-<li>The architecture leverages AWS IAM task roles for secure access to Amazon Bedrock, eliminating the need for API keys and enabling operation within a private subnet without internet access.</li>
 </ul></div>
     
   </div>
