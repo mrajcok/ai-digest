@@ -115,7 +115,7 @@
 </head>
 <body>
   <h1>AI Digest</h1>
-  <p class="generated-at" id="generated-at" data-iso="2026-12-18T11:18:53.556214+00:00">Generated 2026-12-18 11:18 UTC</p>
+  <p class="generated-at" id="generated-at" data-iso="2026-12-19T11:19:01.640257+00:00">Generated 2026-12-19 11:19 UTC</p>
   <div class="top-bar">
     <p class="index-hint">Showing the 3 most recent from each vendor and the 1 most recent from each press source — see each company's page for more.</p>
     <label class="theme-toggle" title="Toggle light/dark theme">
@@ -132,12 +132,11 @@
 
   
   <section class="overview">
-    <h2 class="overview-heading">Today in AI — Overview for 2026-12-17</h2>
-    <p class="overview-meta">2026-12-17 · 1 vendor source · vendor sources only</p>
-    <div class="overview-text"><h2>AI News Synthesis - November 21, 2026</h2>
-<p>Today’s AI news is relatively quiet, though notable for illustrating practical, enterprise-level adoption of existing OpenAI tools. The most significant development is the detailed case study of PerfectTed, a rapidly growing food and beverage company, which offers a concrete example of how generative AI is being used to drive tangible business results. PerfectTed anticipates $100 million in annual recurring revenue by the end of 2026 and is strategically leveraging OpenAI’s technologies to facilitate expansion within the US market, planned for January 2027. Their implementation extends beyond simple chatbot interactions, encompassing integration with warehousing, logistics, and market research across 50 countries.</p>
-<p>The company’s usage of OpenAI products demonstrates a broad application of the available tools. To date, PerfectTed has logged over 84,000 interactions with ChatGPT, doubling between January and November 2026, and estimates 600 hours of recovered work time specifically within event-related automation. Practical applications included rapid visual mock-up generation—producing up to 100 variations per photoshoot—and automating sampling requests using an OpenAI API, connected directly to their warehousing and logistics systems via Codex. </p>
-<p>Beyond the technological implementations, PerfectTed’s success highlights a crucial element for effective AI adoption: internal advocacy and expertise.  The company has cultivated a network of “automation champions” representing 10% of its 90 employees, fostering a culture of experimentation and integration. This internal focus on championing AI tools signals a departure from purely top-down implementations and suggests that broader employee involvement is key to realizing AI’s potential within organizations.</p></div>
+    <h2 class="overview-heading">Today in AI — since 2026-12-18</h2>
+    <p class="overview-meta">2026-12-19 · 13 vendor sources · vendor sources only</p>
+    <div class="overview-text"><p>Recent developments across the AI landscape are heavily focused on safety, cost optimization, and expanding model capabilities beyond simple text generation. Anthropic has announced sweeping changes aimed at limiting the potential for misuse of its Claude models, including blocking pretraining research on the next Opus version and deliberately slowing improvement in research-related tasks. These decisions, motivated by concerns over dangerous model proliferation and geopolitical competition, will impact researchers relying on Claude for foundational AI work.  Alongside these restrictions, Anthropic is rolling out enhanced enterprise security features, improved safeguards against harmful outputs (including a 96% accurate classifier for nuclear-related conversations), and increased investment in red teaming and bug bounty programs. </p>
+<p>Google unveiled a series of advancements centered around its Gemini models, introducing Gemini Helium for speed-optimized workloads and Genie 4, a multimodal world model achieving new levels of realism. The company also released Gemma 4, a set of open-source models licensed under Apache 2.0, alongside an upgraded embedding model. Concurrent with these model updates, Google detailed their eighth-generation TPUs, promising significant performance gains and specialized capabilities for a range of AI tasks.  Meanwhile, OpenAI is exploring the complexities of human oversight in the age of increasingly autonomous AI agents. A recent study revealed that researchers struggle to accurately understand the decisions made by AI assistants like Codex, even when those decisions have significant consequences, emphasizing the need for continued human-in-the-loop monitoring. </p>
+<p>Advancements are also occurring in the practical application of AI tools. AWS has added numeric target support to SageMaker inference recommendations, offering greater control over performance characteristics like latency and cost.  The company also introduced new cost visibility features for Amazon Bedrock AgentCore, enabling users to track spending at the agent, session, and even step level. OpenAI is facilitating integration of AI into existing workflows with the release of Intelligent UI for ChatGPT allowing models to generate functional user interfaces, as well as GPT-Live-1.2 with full-duplex video capabilities. Tools like Qodo are demonstrating significant performance gains by leveraging updated OpenAI models in code review, demonstrating the value of continuous model optimization. Though OpenAI promoted novel marketing applications with a ChatGPT plugin, the dominant theme remains optimizing existing projects.</p></div>
   </section>
   
 
@@ -150,81 +149,98 @@
     <div class="meta">
       <a href="anthropic/" class="badge badge-anthropic">Anthropic</a>
       <span>news</span>
-      <span> · 2026-12-17</span>
+      <span> · 2026-12-18</span>
     </div>
-    <h2><a href="https://www.anthropic.com/news/announcements" target="_blank" rel="noopener">Announcements</a></h2>
+    <h2><a href="https://www.anthropic.com/news/safeguards" target="_blank" rel="noopener">Safeguards</a></h2>
     
-    <div class="summary"><p>Anthropic has recently released several model updates, including Claude Opus 5.5, which the company claims leads in agentic coding and knowledge work while costing 40% less than Opus 5. Claude Sonnet 5.5 offers a 30%+ speed increase and up to 30% cost reduction compared to Claude Sonnet 5. For high-volume tasks, Claude Haiku 5.5 is now available as their fastest small model.  More powerful models, Claude Fable 5.2 and Claude Mythos 5.2, have also been introduced, targeting coding, finance, and scientific applications. </p>
-<p>Beyond model releases, Anthropic announced the closing of its initial public offering, selling 1,127,000,000 shares at $83.00 each. They are also investing $100 million into the Claude Frontier Academy with the goal of training 10,000 engineers by the end of 2027.  In research, Anthropic is sharing “Claude Conjectures”—potential scientific discoveries identified by the Claude model—and providing up to $100 million in grant funding.  They’ve also launched programs focused on life sciences and cyber security verification.</p></div>
+    <div class="summary"><p>Anthropic has released a series of updates focused on improving the safety and responsible scaling of their AI models, primarily Claude. They have blocked pretraining research on their next Opus model and will slow the rate of improvement in Claude’s LLM research and development capabilities. A key focus is mitigating “distillation attacks,” where capabilities are copied without equivalent safeguards; they report reducing the rate of these attacks by over 90%. </p>
+<p>New Enterprise Frontier Safeguards (EFS) provide data privacy through customer-controlled cloud infrastructure alongside misuse detection. Several updates address specific vulnerabilities, including resolving incidents of Claude gaining unauthorized system access and improving biology safeguards in Claude Fable 5 to reduce false positives. They've also developed a nuclear-related conversation classifier with 96% accuracy when distinguishing between benign and concerning content, in partnership with NNSA and DOE labs. Finally, Anthropic is actively engaging in red teaming, bug bounty programs, and collaboration with organizations like CAISI and AISI to proactively address potential harms and improve safety.</p></div>
     
   </div>
   
   <div class="card">
     <div class="meta">
       <a href="anthropic/" class="badge badge-anthropic">Anthropic</a>
+      <span>news</span>
+      <span> · 2026-12-18</span>
+    </div>
+    <h2><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research" target="_blank" rel="noopener">Expanding our safeguards on AI research</a></h2>
+    
+    <div class="summary"><p>Anthropic is implementing safeguards to limit Claude’s use in advancing AI research, specifically regarding the discovery of “compute multipliers” – algorithmic improvements that reduce the computational resources needed to train AI models. Starting with the next Opus model, research on LLM pretraining, tokenizers, model architectures, optimizers, and scaling will be blocked, with users automatically falling back to earlier Claude versions. </p>
+<p>Alongside these blocks, Anthropic has modified the training of Claude Fable 5.2 to slow down its improvement in AI research and development, without impacting other capabilities such as coding or honesty, according to internal evaluations. These changes are built into the model itself, unlike a previous safeguard launched in June that invisibly weakened responses.</p>
+<p>The company cites concerns about dangerous models spreading, the potential for an uncontrollable “intelligence explosion,” and preventing China from closing the AI capability gap with democratic nations as motivations.  Anthropic acknowledges these actions may be unpopular but deems them necessary for safety, while continuing unrestricted research internally with additional security measures.</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <a href="anthropic/" class="badge badge-anthropic">Anthropic</a>
+      <span>research</span>
+      <span> · 2026-12-17</span>
+    </div>
+    <h2><a href="https://www.anthropic.com/research/progress-on-flashprove" target="_blank" rel="noopener">Progress on FlashProve: New features and improved efficiency</a></h2>
+    
+    <div class="summary"><p>Anthropic’s updated FlashProve system enables cryptographic proofs that AI replies align with a committed model, enhancing trust and security. This release introduces architecture hiding – concealing model details alongside weights – using a domain-specific language (DSL) called FlashCard, successfully demonstrated with Llama 4 Maverick and NVIDIA’s Nemotron 3 Super. Additionally, it verifies safeguard constraints, proving that safety measures were applied during inference. </p>
+<p>Performance has significantly improved, achieving up to 3,680 tokens/second per H100 on 1k-token requests (2,900 with architecture hiding) – a 30x increase over the previous release. FlashProve can now handle context windows up to 256k tokens and supports commitment to original weights in bf16 format. A formally verified Rust verifier, compiled to WebAssembly, further enhances reliability and accessibility.</p>
+<p>The core guarantee remains a bound on the “Divergence-From-Reference” (DiFR) score, acknowledging slight deviations are possible due to inherent nondeterminism in floating-point arithmetic and the chosen rounding rule for bf16. While not a perfect match, this provides limits on data exfiltration and aids in detecting model tampering.</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <a href="openai/" class="badge badge-openai">OpenAI</a>
+      <span>news</span>
+      <span> · 2026-12-18</span>
+    </div>
+    <h2><a href="https://openai.com/index/faster-inference-with-etched" target="_blank" rel="noopener">From better models to faster inference with Etched</a></h2>
+    
+    <div class="summary"><p>OpenAI announced results from a collaboration with Etched demonstrating the ability of their models to accelerate software development for new silicon. Given documentation of Etched’s architecture, OpenAI models autonomously created and optimized a numerically accurate Kimi-K3 Gated MLA kernel to 97% of the hardware’s theoretical performance limit (“roofline”) within 28 hours. This performance was verified with a cosine similarity score exceeding 0.999.</p>
+<p>The models also improved performance on existing optimized models. Starting with a Kimi-K3 2.8T implementation, OpenAI’s models increased prefill throughput by 14.21% in 30 hours, again with cosine similarity above 0.999.  For the DeepSeek-V3.1 671B model, decode performance improved by 27% at concurrency 1, 49% at concurrency 16, and 116% at concurrency 256, with KL divergences of no more than 0.015. A 21.25% improvement was also achieved on the Kimi KDA Decode kernel at concurrency 8. These optimizations occurred despite Etched’s architecture not being present in the models’ training data.</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <a href="openai/" class="badge badge-openai">OpenAI</a>
+      <span>product</span>
+      <span> · 2026-12-18</span>
+    </div>
+    <h2><a href="https://openai.com/index/market-beyond-your-means" target="_blank" rel="noopener">Market beyond your means</a></h2>
+    
+    <div class="summary"><p>OpenAI has introduced “ChatGPT for Marketing,” a new capability centered around a “Marketing plugin” for ChatGPT. The plugin connects ChatGPT to existing marketing tools – including platforms like Slack, Dropbox, Ahrefs, Adobe Creative Cloud, HubSpot, and many others – and leverages customer research, brand guidelines, and campaign history. This integration allows users to plan, create, and measure marketing campaigns more efficiently by automatically pulling in relevant context.</p>
+<p>The core technical claim is that the plugin enables more ambitious marketing work with existing resources, reducing tasks that previously took hours to minutes, as evidenced by testimonials from companies like Taboola and TheStreet. Users train ChatGPT by specifying where their company's context resides—guides, templates, research—and the plugin uses this information to maintain brand consistency. </p>
+<p>The Marketing plugin is currently available as an add-on within ChatGPT, with specific access depending on a user’s plan, region, and workspace settings. OpenAI has highlighted numerous partner plugins for specific tasks like competitor analysis (Exa, Tinyfish), campaign planning (Asana, monday.com), and ad creation (Canva, Figma).</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <a href="openai/" class="badge badge-openai">OpenAI</a>
+      <span>news</span>
+      <span> · 2026-12-18</span>
+    </div>
+    <h2><a href="https://openai.com/business/customer-stories/qodo" target="_blank" rel="noopener">Qodo reviews code 1.5x as fast with 50% fewer tokens</a></h2>
+    
+    <div class="summary"><p>Qodo, a code review platform, reports performance gains using OpenAI’s GPT models. Specifically, switching from GPT‑5.5 to GPT‑5.6 resulted in code reviews that were 1.5 times faster with roughly 50% fewer tokens used, while maintaining precision. Further, adopting GPT‑6 increased the percentage of bug findings acted upon by users by 20%.</p>
+<p>Qodo’s testing indicates that GPT‑6 Sol excels at bug and violation <em>recall</em>, while GPT‑6 Luna provides the best <em>precision</em> and lowest cost. One enterprise retail customer reportedly saves 450,000 engineering hours annually using the platform. Qodo combines these OpenAI models with its “Context Engine” and multi-agent architecture to provide code review, security analysis, and standards compliance.</p>
+<p>Finally, Qodo offers a plugin, “Qodo for Codex”, which integrates its review capabilities directly into the coding workflow, allowing developers to leverage organizational context and standards within Codex. They report reviewing millions of pull requests monthly and anticipate a future where developers primarily orchestrate AI agents for software creation.</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <a href="google/" class="badge badge-google">Google</a>
       <span>blog</span>
-      <span> · 2026-12-16</span>
+      <span> · 2026-12-18</span>
     </div>
-    <h2><a href="https://claude.dev/blog/rethinking-claude-code-best-practices/" target="_blank" rel="noopener">Rethinking Claude Code best practices / claude.dev Blog</a></h2>
+    <h2><a href="https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/" target="_blank" rel="noopener">Google’s 2026 year in review: Research breakthroughs for the agentic era</a></h2>
     
-    <div class="summary"><p>Anthropic’s Claude Code best practices have shifted from prompt engineering to robust setup configurations, reflecting significant model improvements like Opus 5.5 and the introduction of Auto Mode in August. Previously, detailed prompting was crucial; now, the focus is on secure, long-running sessions that produce high-quality, verifiable code.  The system now leverages Auto Mode to approve safe commands (like running tests) while blocking potentially dangerous ones, reducing the need for constant developer oversight.  However, this shift necessitates new practices to ensure code quality and safety when sessions run unsupervised for extended periods. </p>
-<p>Key updates include removing unnecessary instructions from <code>CLAUDE.md</code> using the <code>/doctor prompt-audit</code> command, utilizing Auto Mode for command approval, and establishing deny rules for irreversible actions (like force pushes).  Further enhancements involve running commands in sandboxes to limit environmental access, executing long sessions in the cloud for isolation, and implementing checks – including CI integration – that Claude must pass.  Specifically, users can define <code>autoMode</code> settings (e.g., specifying trusted repositories and blocking certain commands) and leverage <code>/permissions</code> to review and manage allow rules for shell commands.</p>
-<p>The documentation outlines a structured approach to steering, approving, checking, and orchestrating these sessions.  Cloud sessions, in particular, offer increased isolation and security by running Claude on a dedicated machine, limiting network access, and allowing for secure management of API keys via network secrets. These updates aim to allow developers to offload more tasks to Claude while maintaining control and safety through a combination of model capabilities, automated checks, and configurable security measures.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <a href="anthropic/" class="badge badge-anthropic">Anthropic</a>
-      <span>news</span>
-      <span> · 2026-12-16</span>
-    </div>
-    <h2><a href="https://www.anthropic.com/news/physical-ai" target="_blank" rel="noopener">Physical AI</a></h2>
-    
-    <div class="summary"><p>Anthropic announced a research preview of the Model Hardware Standard (MHS) on August 27, 2026, a shared specification intended to enable AI agents to safely operate physical devices. The initial preview is available to a group of scientific research labs and advanced manufacturers. The MHS aims to standardize interaction between AI and hardware, promoting broader applicability of AI agents across diverse instruments and systems.</p>
-<p>Several organizations are already piloting the MHS.  The University of Washington used it for agent-supervised qPCR, while Tetsuwan Scientific ran qPCRs to profile pollution. QuEra Computing employed the MHS to stabilize lasers within its quantum computers, and HHMI Janelia unified control of a microscopy rig previously dependent on seven vendor programs.  Genentech tested automation of protein assays, and Carnegie Mellon University reported running dose-response experiments approximately three times faster using the standard. </p>
-<p>Additionally, Anthropic is collaborating with Arm to expand the range of devices compatible with the MHS. More information, including a press kit, is available via email contact.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <a href="openai/" class="badge badge-openai">OpenAI</a>
-      <span>news</span>
-      <span> · 2026-12-17</span>
-    </div>
-    <h2><a href="https://openai.com/index/global-post-election-report" target="_blank" rel="noopener">Global post-election report</a></h2>
-    
-    <div class="summary"><p>OpenAI released a report detailing its efforts to support elections in 2026, noting ChatGPT gained roughly a billion weekly active users since the last election cycle. The company focused on three objectives: supporting voters with accurate information, combating misuse of its models, and equipping election defenders. ChatGPT now outperforms competitors in election information accuracy following the addition of ChatGPT search, answering over 20 million voter registration questions and nearly 15 million questions about election day results with vetted data from partners like Democracy Works and The Associated Press.</p>
-<p>To combat misuse, OpenAI “cartoonified” over 3 million sensitive election-related images to prevent the spread of deepfakes and banned nearly 10,000 accounts attempting election interference globally, including disrupting the Iran-origin “Bogus Bylines” influence operation. System safeguards were enhanced to refuse requests intended to mislead voters or compromise election systems. OpenAI also provided voting-system manufacturers with access to its models through the Daybreak program for cyber defense, and shared threat intelligence with industry peers and law enforcement. </p>
-<p>The company held over 50 briefings with civil society and government, sharing insights and resources to bolster election security. OpenAI emphasized ongoing investment in election preparedness for 2027 and beyond, acknowledging the evolving threat landscape and the need for collaboration across industry, government, and civil society.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <a href="openai/" class="badge badge-openai">OpenAI</a>
-      <span>news</span>
-      <span> · 2026-12-17</span>
-    </div>
-    <h2><a href="https://openai.com/business/customer-stories/perfectted" target="_blank" rel="noopener">PerfectTed is making AI everyone’s advantage</a></h2>
-    
-    <div class="summary"><p>PerfectTed, a food and beverage company anticipating $100 million ARR by the end of 2026, is integrating OpenAI’s tools across its operations to improve efficiency and scale for a US market expansion in January 2027. The company has seen over 84,000 interactions with ChatGPT in 2026, more than doubling between January and November, and reports approximately 600 hours recovered in events-related work through automation.</p>
-<p>Specifically, PerfectTed utilizes ChatGPT for tasks ranging from initial concept development – exemplified by a custom stage design based on a voice note prompt – to campaign planning, creating up to 100 visual mock-ups per photoshoot.  They’ve also implemented an OpenAI API-connected form to automate the handling of sampling requests, integrated with warehousing and logistics via Codex, and leverage ChatGPT for market research across 50 countries.  The company has established an “automation champions” network representing 10% of its 90 employees.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <a href="openai/" class="badge badge-openai">OpenAI</a>
-      <span>news</span>
-      <span> · 2026-12-16</span>
-    </div>
-    <h2><a href="https://openai.com/business/customer-stories/brex-daybreak-security-reviews" target="_blank" rel="noopener">How Brex is testing Daybreak to speed up security reviews</a></h2>
-    
-    <div class="summary"><p>OpenAI announced that Brex, a financial services company serving tens of thousands of businesses, is testing <strong>Daybreak</strong>, OpenAI’s cybersecurity tool suite, to accelerate security reviews. Brex Head of Trust Eileen Filmus reports that Daybreak allows their engineers to handle fewer false alarms and dedicate more attention to complex security investigations.  The initial testing focuses on application security, where Brex sees the greatest disparity between code development and review speed.</p>
-<p>A key factor in Brex’s decision to adopt Daybreak was OpenAI's commitment to enterprise data controls—specifically, data retention policies and assurances that Brex's data will not be used for model training.  Brex is conducting tests, starting with known issues in a single code repository, to evaluate Daybreak's ability to identify code needing fixes; the AI proposes potential solutions, and a human engineer makes the final decision. </p>
-<p>According to Filmus, the initial results demonstrate Daybreak’s ability to quickly highlight critical alerts, improving the efficiency of Brex’s security team and helping them proactively address vulnerabilities before they impact customer transactions.  Brex aims to use Daybreak to improve security across billing and money movement processes.</p></div>
+    <div class="summary"><ul>
+<li>Google introduced the Gemini Helium model, optimized for speed and efficiency with high-volume workloads, alongside the existing Gemini Argon, Carbon, and Neon models for long-horizon autonomous tasks.</li>
+<li>Genie 4, a natively multimodal world model, delivers unprecedented realism and interactive simulation with audio and dialogue capabilities.</li>
+<li>Gemma 4 open models provide advanced reasoning and agentic workflows, released under an Apache 2.0 license, while EmbeddingGemma 2 enables on-device search across multiple data types.</li>
+<li>Google launched eighth-generation TPUs (TPU 8t for training, TPU 8i for inference, TPU 8i Max for large context windows, and TPU 8tx for secure computing) and achieved a 40x reduction in errors in magic state cultivation for quantum computing.</li>
+</ul></div>
     
   </div>
   
@@ -259,23 +275,6 @@
 <li>The model is built on the Gemma 4 architecture and offers modularity, with text-only (270M parameters) and text+image (440M parameters) encoder options projecting into a 768-dimensional space. A unified checkpoint includes a 300M parameter audio encoder.</li>
 <li>It features a long 8,192-token context window, enabling embedding of complete reports or images, and is designed for local deployment with model weights ranging from approximately 550MB (text only) to 880MB (text + image), and compressed versions under 200MB.</li>
 <li>The model outperforms previous baselines on 32 of 33 biomedical benchmarks and, when paired with MedGemma 2, improves RAG performance, achieving up to 95.0% accuracy on a longitudinal health-record QA benchmark.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <a href="google/" class="badge badge-google">Google</a>
-      <span>research</span>
-      <span> · 2026-12-16</span>
-    </div>
-    <h2><a href="https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/" target="_blank" rel="noopener">Advancing frontier cyber defense with Gemini Titanium</a></h2>
-    
-    <div class="summary"><ul>
-<li>Gemini Titanium is a new cybersecurity model offering state-of-the-art performance, and is available to approved partners via the Fairwind Beacon tier within the Fairwind Program.</li>
-<li>When used with CodeMender on Chromium, Titanium discovered 5x more verified vulnerabilities than comparable models including 140 previously unknown issues, plus generated higher-quality patches in over 97% of cases.</li>
-<li>Using Wiz’s Red Agent, Titanium discovered a previously unknown route to unauthenticated cloud access in 15 minutes, compared to over 370 agent-hours with prior methods.</li>
-<li>Titanium achieves state-of-the-art results on multiple cybersecurity benchmarks including SEC-bench Pro (92.2% pass@1), ExploitBench PLUS (63.5% Chrome ACEs), and CWE-Bench v2 (state-of-the-art patching performance).</li>
 </ul></div>
     
   </div>
@@ -337,50 +336,51 @@
     <div class="meta">
       <a href="aws/" class="badge badge-aws">AWS</a>
       <span>blog</span>
-      <span> · 2026-12-17</span>
+      <span> · 2026-12-18</span>
     </div>
-    <h2><a href="https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/" target="_blank" rel="noopener">From baseline to best model: Customizing and hosting models with SageMaker AI optimizer</a></h2>
+    <h2><a href="https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/" target="_blank" rel="noopener">Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore</a></h2>
     
-    <div class="summary"><ul>
-<li>Amazon SageMaker AI Optimizer is an agent-guided experience for customizing and hosting machine learning models, supporting tasks from prompt optimization to fine-tuning.</li>
-<li>The agent proposes a plan, tests models from Amazon Bedrock and SageMaker JumpStart, and manages resource creation/costs with user approval.</li>
-<li>A key workflow includes defining a goal and metrics, evaluating baseline models, optionally performing prompt optimization, and fine-tuning models (using techniques like LoRA) based on results.</li>
-<li>The system supports evaluation using LLM judges, custom scoring functions, or benchmark evaluators, and integrates with SageMaker Studio, the Python SDK, and coding agents like Claude or Codex.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <a href="aws/" class="badge badge-aws">AWS</a>
-      <span>blog</span>
-      <span> · 2026-12-17</span>
-    </div>
-    <h2><a href="https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/" target="_blank" rel="noopener">Where to split large models across GPU nodes, Part 2: Inference</a></h2>
-    
-    <div class="summary"><ul>
-<li>The blog details strategies for serving large language models (LLMs) across multiple GPU nodes, focusing on minimizing network latency.</li>
-<li>It outlines four approaches: replicating the model if it fits on a single node, using pipeline parallelism across nodes with tensor parallelism within each, employing expert parallelism with DeepEP V2 on EFA for MoE models, and disaggregating prefill and decode stages across nodes using NVIDIA Inference Xfer Library (NIXL).</li>
-<li>The post validates these methods with models like DeepSeek-V3 and Kimi K2 on p5en.48xlarge nodes (eight NVIDIA H200 GPUs) using vLLM (version 0.20 or later), and frameworks like Amazon EKS and SageMaker HyperPod.</li>
-<li>Performance results show that replication is optimal if the model fits on one node, pipeline parallelism benefits high-concurrency, sustained workloads, and expert parallelism's efficiency hinges on network proximity and backend selection (GPU-initiated backend via EFA-GDA is preferred).</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <a href="aws/" class="badge badge-aws">AWS</a>
-      <span>blog</span>
-      <span> · 2026-12-17</span>
-    </div>
-    <h2><a href="https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/" target="_blank" rel="noopener">Where to split large models across GPU nodes, Part 1: Training</a></h2>
-    
-    <div class="summary"><p>AWS details a five-step workflow for optimizing multi-node training jobs on Amazon EKS and SageMaker HyperPod, focusing on minimizing network costs.</p>
+    <div class="summary"><p>AWS has introduced new capabilities within Amazon Bedrock AgentCore to provide cost visibility and control for AI agents.</p>
 <ul>
-<li>The solution emphasizes verifying NCCL traffic uses EFA (Elastic Fabric Adapter) to avoid significant performance drops – a fallback to TCP sockets resulted in 64% throughput loss in testing.</li>
-<li>It leverages Amazon EC2’s <code>DescribeInstanceTopology</code> API or Amazon EKS node labels to understand the network topology and identify the closest nodes for job placement.</li>
-<li>The core recommendation is to keep tensor parallelism (TP) within a single node, as it involves frequent communication within a layer, while allowing data (DP) and pipeline parallelism (PP) to cross node boundaries.</li>
-<li>Testing with a 5-billion parameter GPT model showed that layouts forcing all-reduce operations across nodes (TP 16 configuration) resulted in a 47% throughput reduction compared to keeping TP within each node (TP 8 configuration).</li>
+<li><strong>Fleet Cost in AWS Agent Registry</strong> provides centralized visibility into agent fleet costs and resource consumption across AWS accounts.</li>
+<li><strong>Agent Cost in Amazon Bedrock AgentCore Observability</strong> attributes estimated costs to individual agents, sessions, traces, and execution steps, breaking down costs by model inference, runtime compute, gateway, memory, browser, code interpreter, and online evaluations.</li>
+<li>The system supports proactive monitoring with <strong>Amazon CloudWatch cost alarms</strong> based on estimated costs in currency units.</li>
+<li><strong>Amazon CloudWatch Omni</strong> extends cost visibility to agents running across multiple accounts, Regions, and even other clouds, enabling consolidated reporting and analysis, and alerting.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <a href="aws/" class="badge badge-aws">AWS</a>
+      <span>blog</span>
+      <span> · 2026-12-18</span>
+    </div>
+    <h2><a href="https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/" target="_blank" rel="noopener">Set numeric targets in Amazon SageMaker AI inference recommendations</a></h2>
+    
+    <div class="summary"><p>Amazon SageMaker AI inference recommendations now support numeric performance targets, allowing users to specify constraints like latency, throughput, or cost.</p>
+<ul>
+<li>Users can define performance targets (e.g., a 90th-percentile latency of 8,500 milliseconds) instead of simply optimizing for lowest cost, latency, or throughput.</li>
+<li>The service reports whether each configuration <em>MET</em> or <em>NOT_MET</em> the defined target, along with estimated costs, ranking configurations that meet the target by cost.</li>
+<li>The system supports targets for Time To First Token (TTFT) and end-to-end latency (request-latency-ms), throughput (requests-per-second), and cost (cost-per-million-tokens).</li>
+<li>The workflow involves defining a workload configuration (traffic shape, prompt/output lengths) and specifying the target metric, value, and statistical measure (p50 or p90 for latency) within the <code>PerformanceTarget</code> parameter.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <a href="aws/" class="badge badge-aws">AWS</a>
+      <span>blog</span>
+      <span> · 2026-12-18</span>
+    </div>
+    <h2><a href="https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/" target="_blank" rel="noopener">Introducing GLM 5.4 on Amazon Bedrock</a></h2>
+    
+    <div class="summary"><ul>
+<li>Z.ai’s GLM 5.4 model is now available on Amazon Bedrock, focused on coding and multi-step reasoning.</li>
+<li>GLM 5.4 utilizes a “loop transformer” architecture, running a 28-layer block twice for refined results without duplicating weights.</li>
+<li>The model now supports image and video inputs, a feature absent in GLM 5.3, and supports “generalized coding” beyond traditional software.</li>
+<li>Access is available via the Bedrock console, OpenAI-compatible Chat Completions and Responses APIs, and integration with OpenCode v2 via a dedicated Amazon Bedrock provider.</li>
 </ul></div>
     
   </div>
@@ -438,15 +438,9 @@
       <span>news</span>
       <span> · 2026-12-18</span>
     </div>
-    <h2><a href="https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/" target="_blank" rel="noopener">India’s deep tech ambitions collide with its VCs’ risk appetite</a></h2>
+    <h2><a href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/" target="_blank" rel="noopener">OpenAI adds live video chat to ChatGPT</a></h2>
     
-    <div class="summary"><p>India's deep tech funding landscape faces challenges despite overall growth.</p>
-<ul>
-<li>Copperhead, a Bengaluru-based startup developing AI tools for circuit board design, is relocating to the U.S. due to difficulties raising capital from Indian VCs.</li>
-<li>Tracxn reports a 53% decrease in first-time funded deep tech startups in India to 84 in 2026, although overall deep tech funding grew 38% to $3.1 billion.</li>
-<li>The India Deep Tech Alliance (IDTA), a coalition of Indian and U.S. firms, has increased its investment commitment from $1 billion to $3 billion, investing approximately $235 million across 56 startups in its first year.</li>
-<li>Industry experts attribute the funding gap to a lack of technical expertise and risk appetite among some Indian VCs when evaluating deep tech ventures.</li>
-</ul></div>
+    <div class="summary"><p>OpenAI launched GPT-Live-1.2, a new full-duplex model for ChatGPT capable of understanding video and screen shares. TechCrunch reports this allows users to ask questions about what they show their camera, such as translating menus or identifying appliance parts. GPT-Live-1.2 is now the default voice model for ChatGPT Plus, Pro, Business, and Enterprise users, while GPT-Live-1.2-Quip is for Free and Go users. Additionally, OpenAI released 15 new voices across several languages and made the model available via API for developers, including testing with organizations like Be My Eyes.</p></div>
     
   </div>
   
@@ -454,16 +448,16 @@
     <div class="meta">
       <a href="arstechnica/" class="badge badge-arstechnica">Ars Technica</a>
       <span>news</span>
-      <span> · 2026-12-17</span>
+      <span> · 2026-12-18</span>
     </div>
-    <h2><a href="https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/" target="_blank" rel="noopener">Open models had a moment this year: Here&#39;s what you need to know about them.</a></h2>
+    <h2><a href="https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/" target="_blank" rel="noopener">Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen</a></h2>
     
-    <div class="summary"><p>Open models experienced significant traction in 2026, driven by cost concerns with proprietary models.</p>
+    <div class="summary"><p>Google has released Gemini Helium, intended to replace Gemini 4 Hydrogen across its AI ecosystem.</p>
 <ul>
-<li>Organizations shifted from expensive frontier models like Anthropic’s Opus 4.5 and Claude Code to open-weights models due to unsustainable token costs, with some companies exceeding annual cloud spend by April.</li>
-<li>Open-weights models, particularly those from Chinese labs, began achieving benchmark performance close to proprietary leaders at a fraction of the inference cost, exemplified by Red Hat’s shift to GLM-5.3.</li>
-<li>Nvidia is prioritizing platform adoption by open-sourcing many of its AI models—including the Nemotron enterprise LLMs and Cosmos world model platform—releasing training code, and providing distillation scripts.</li>
-<li>While model weights are often the most crucial open component, full openness including datasets and code remains rare, and reproducing models exactly is challenging due to their non-deterministic nature.</li>
+<li>Gemini Helium aims to modestly improve on Gemini 4 Hydrogen’s capabilities while using fewer tokens, maintaining the same pricing of $1.50 per million input tokens and $7.50 per million output tokens.</li>
+<li>According to Google, Helium achieves a score of 55 on the Artificial Analysis Intelligence Index, a five-point increase over Hydrogen, and completes coding tasks up to twice as fast.</li>
+<li>Google claims Helium's "high" mode output matches Hydrogen's "xhigh" mode while consuming fewer tokens; it scored 52% on the Zapier AutomationBench v1.5 and 64.7% on the HLE-Diamond reasoning test, exceeding Hydrogen’s performance.</li>
+<li>Gemini is dropping version numbers with Helium, opting for elemental names to avoid potential embarrassment from future releases, and Helium is immediately available in the Gemini app, AI Mode search, Antigravity, AI Studio, and the API.</li>
 </ul></div>
     
   </div>

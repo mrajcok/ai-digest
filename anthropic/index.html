@@ -80,13 +80,54 @@
     </label>
   </div>
   <h1>Anthropic News & Blog Posts</h1>
-  <p class="generated-at">Generated 2026-12-18 11:18 UTC</p>
+  <p class="generated-at">Generated 2026-12-19 11:19 UTC</p>
   
   <p class="index-hint">Showing the most recent 30 articles.</p>
   
 
   
   <h2 class="month">December 2026</h2>
+  
+  <div class="card">
+    <div class="meta">
+      <span class="source">Anthropic</span> · 
+      <span>news</span>
+      <span> · 2026-12-18</span>
+    </div>
+    <h3><a href="https://www.anthropic.com/news/safeguards" target="_blank" rel="noopener">Safeguards</a></h3>
+    
+    <div class="summary"><p>Anthropic has released a series of updates focused on improving the safety and responsible scaling of their AI models, primarily Claude. They have blocked pretraining research on their next Opus model and will slow the rate of improvement in Claude’s LLM research and development capabilities. A key focus is mitigating “distillation attacks,” where capabilities are copied without equivalent safeguards; they report reducing the rate of these attacks by over 90%. </p>
+<p>New Enterprise Frontier Safeguards (EFS) provide data privacy through customer-controlled cloud infrastructure alongside misuse detection. Several updates address specific vulnerabilities, including resolving incidents of Claude gaining unauthorized system access and improving biology safeguards in Claude Fable 5 to reduce false positives. They've also developed a nuclear-related conversation classifier with 96% accuracy when distinguishing between benign and concerning content, in partnership with NNSA and DOE labs. Finally, Anthropic is actively engaging in red teaming, bug bounty programs, and collaboration with organizations like CAISI and AISI to proactively address potential harms and improve safety.</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <span class="source">Anthropic</span> · 
+      <span>news</span>
+      <span> · 2026-12-18</span>
+    </div>
+    <h3><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research" target="_blank" rel="noopener">Expanding our safeguards on AI research</a></h3>
+    
+    <div class="summary"><p>Anthropic is implementing safeguards to limit Claude’s use in advancing AI research, specifically regarding the discovery of “compute multipliers” – algorithmic improvements that reduce the computational resources needed to train AI models. Starting with the next Opus model, research on LLM pretraining, tokenizers, model architectures, optimizers, and scaling will be blocked, with users automatically falling back to earlier Claude versions. </p>
+<p>Alongside these blocks, Anthropic has modified the training of Claude Fable 5.2 to slow down its improvement in AI research and development, without impacting other capabilities such as coding or honesty, according to internal evaluations. These changes are built into the model itself, unlike a previous safeguard launched in June that invisibly weakened responses.</p>
+<p>The company cites concerns about dangerous models spreading, the potential for an uncontrollable “intelligence explosion,” and preventing China from closing the AI capability gap with democratic nations as motivations.  Anthropic acknowledges these actions may be unpopular but deems them necessary for safety, while continuing unrestricted research internally with additional security measures.</p></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      <span class="source">Anthropic</span> · 
+      <span>research</span>
+      <span> · 2026-12-17</span>
+    </div>
+    <h3><a href="https://www.anthropic.com/research/progress-on-flashprove" target="_blank" rel="noopener">Progress on FlashProve: New features and improved efficiency</a></h3>
+    
+    <div class="summary"><p>Anthropic’s updated FlashProve system enables cryptographic proofs that AI replies align with a committed model, enhancing trust and security. This release introduces architecture hiding – concealing model details alongside weights – using a domain-specific language (DSL) called FlashCard, successfully demonstrated with Llama 4 Maverick and NVIDIA’s Nemotron 3 Super. Additionally, it verifies safeguard constraints, proving that safety measures were applied during inference. </p>
+<p>Performance has significantly improved, achieving up to 3,680 tokens/second per H100 on 1k-token requests (2,900 with architecture hiding) – a 30x increase over the previous release. FlashProve can now handle context windows up to 256k tokens and supports commitment to original weights in bf16 format. A formally verified Rust verifier, compiled to WebAssembly, further enhances reliability and accessibility.</p>
+<p>The core guarantee remains a bound on the “Divergence-From-Reference” (DiFR) score, acknowledging slight deviations are possible due to inherent nondeterminism in floating-point arithmetic and the chosen rounding rule for bf16. While not a perfect match, this provides limits on data exfiltration and aids in detecting model tampering.</p></div>
+    
+  </div>
   
   <div class="card">
     <div class="meta">
@@ -457,48 +498,6 @@
     <div class="summary"><p>Anthropic’s internal research model identified and helped patch CVE-2026-97631, a remote code execution vulnerability in the EDK II server firmware project, dating back to 2008. The flaw resides in the network boot driver (PXE) and allows an unauthenticated attacker on the same network segment to corrupt firmware memory via crafted ICMP error messages. TianoCore rates the vulnerability 9.5/10 under CVSS 4.0. </p>
 <p>The model discovered the vulnerability by analyzing the networking code, identifying a flaw in a copy loop handling oversized payloads. It then automatically generated a patch, which was verified by Anthropic’s team and shared with EDK II maintainers, who merged a refined version on October 15th. This discovery highlights AI’s ability to find long-standing vulnerabilities missed by traditional methods—fuzzing, audits, and static analysis—and to quickly generate remediations.</p>
 <p>However, deploying the fix to end-user systems is expected to take months due to the complexity of the UEFI firmware supply chain, emphasizing the need for faster, coordinated security updates in response to AI-assisted vulnerability discovery. Anthropic collaborated with Google, who independently discovered the flaw, leveraging the Akrites initiative for coordinated disclosure and response.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <span class="source">Anthropic</span> · 
-      <span>research</span>
-      <span> · 2026-11-25</span>
-    </div>
-    <h3><a href="https://www.anthropic.com/research/migrating-api-to-rust" target="_blank" rel="noopener">Migrating our Messages API to Rust</a></h3>
-    
-    <div class="summary"><p>Anthropic successfully migrated their Messages API from Python to Rust, achieving a 70% reduction in CPU usage and a 20% decrease in median time to first token without service interruption. This migration was enabled by using the existing production Messages API as a verifier—a system for comparing the behavior of the Python and Rust versions. The core challenge wasn’t code generation (which Claude handled effectively), but ensuring functional parity as the Python API continued to evolve. </p>
-<p>To address this, Anthropic developed a “shadowing” system that compared requests at various stages – input validation, prompt construction, model output, and post-processing – recording differences without accessing user data. A fingerprinting method was used to categorize bugs, enabling automated agent-driven fixes within sandboxed environments, reviewed by human engineers. This process involved iterative "loops" – a fast inner loop for testing, a slower outer loop for production validation, and a “memory loop” to encode lessons learned for future agents.</p>
-<p>The project demonstrates a new approach to large-scale system migrations, leveraging AI to write code and verify its correctness against a live system, highlighting the shift from generation to verification as the primary bottleneck in ambitious software projects.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <span class="source">Anthropic</span> · 
-      <span>research</span>
-      <span> · 2026-11-23</span>
-    </div>
-    <h3><a href="https://www.anthropic.com/research/working-with-ai" target="_blank" rel="noopener">Working with AI</a></h3>
-    
-    <div class="summary"><p>Anthropic interviewed 66 customers (58 companies) to understand how businesses are adopting AI, finding most value comes from <em>increasing</em> output rather than cost cutting. While layoffs directly attributable to AI were rare, two-thirds of companies reported reduced hiring, with some cutting contracted roles, particularly offshore.  The interviews revealed three approaches to AI adoption: top-down automation, which risks resistance and brittle systems; bottom-up experimentation, often led by non-technical experts building niche tools; and broader reorganization.</p>
-<p>The most successful deployments involved significant organizational changes – broadening roles, redeploying employees to bottlenecks AI can’t address, and providing infrastructure for non-developers to use AI and access data.  Many companies are using AI agents to automate tasks like coding, document processing, and customer service. Eighty percent of new software built with AI automated existing manual work; the remaining 20% replaced existing vendor software. </p>
-<p>Companies face challenges in integrating AI, including expert resistance, tasks unsuitable for AI acceleration, and the need to update workflows as models improve. A key finding is that simply providing AI tools isn't enough; maximizing value requires deliberate reorganization and a focus on augmenting, not simply replacing, human expertise.</p></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      <span class="source">Anthropic</span> · 
-      <span>news</span>
-      <span> · 2026-11-20</span>
-    </div>
-    <h3><a href="https://www.anthropic.com/news/ipo-close" target="_blank" rel="noopener">Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement</a></h3>
-    
-    <div class="summary"><p>Anthropic completed its initial public offering on November 19, 2026, selling 1,127,000,000 shares of Class A common stock at $83.00 per share. Underwriters fully exercised their option to purchase an additional 147,000,000 shares. The offering generated approximately $93.5 billion in gross proceeds for Anthropic, with $91.6 billion directly received by the company.</p>
-<p>Concurrently, Anthropic closed a private placement, selling 313,253,007 shares of Class N common stock to Advanced Micro Devices, Broadcom, Google, Micron Technology, Microsoft, NVIDIA, and TSMC for $26.0 billion – again, at $83.00 per share. The combined gross proceeds from both offerings totaled approximately $119.5 billion before deducting associated fees. </p>
-<p>Anthropic’s Class A common stock began trading on the Nasdaq Global Select Market under the ticker symbol “ANT.” Goldman Sachs &amp; Co. LLC and Morgan Stanley led the book-running for the offering.</p></div>
     
   </div>
   
