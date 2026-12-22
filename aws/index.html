@@ -80,13 +80,135 @@
     </label>
   </div>
   <h1>AWS News & Blog Posts</h1>
-  <p class="generated-at">Generated 2026-12-21 11:16 UTC</p>
+  <p class="generated-at">Generated 2026-12-22 11:21 UTC</p>
   
   <p class="index-hint">Showing the most recent 30 articles.</p>
   
 
   
   <h2 class="month">December 2026</h2>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-21</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/" target="_blank" rel="noopener">Open source local AI for text, speech, and LLMs with memory on macOS</a></h3>
+    
+    <div class="summary"><ul>
+<li>The project, <code>cross-app-local-ai</code>, is an open-source macOS application enabling local AI capabilities—text generation, speech-to-text (STT), and text-to-speech (TTS)—accessible across applications via a hotkey.</li>
+<li>It utilizes a protocol-based provider pattern supporting both local and cloud execution; local models include Gemma 4 (3.1/5.0 GB, Metal), WhisperKit (466 MB, Neural Engine), and Kokoro-82M (~170 MB, Neural Engine), with opt-in Amazon Bedrock integration.</li>
+<li>The system employs a context-aware LLM pipeline, detecting application context (e.g., Gmail, Slack) to adjust output tone and style, and features per-app memory to learn and apply user writing preferences.</li>
+<li>The architecture includes a deterministic state machine and design decisions such as backward waterfall chunking for TTS and secure credential access via XPC, with prerequisites including macOS 15, Apple Silicon (M1+), and Accessibility permissions.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-21</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/" target="_blank" rel="noopener">Cyber security LLM training and long-context inference at TrendAI</a></h3>
+    
+    <div class="summary"><p>TrendAI and AWS collaborated to improve LLM-based cyber security analysis, focusing on reasoning quality and efficient long-context inference.</p>
+<ul>
+<li>TrendAI customized an open-source LLM (over 30B parameters) using Amazon SageMaker AI and Amazon EKS, employing SFT with LLaMA-Factory and GRPO with verl and Ray to improve reasoning and adapt to security telemetry.</li>
+<li>A composite reward function was developed, evaluating label accuracy, risk score consistency, evidence support, and alignment with production routing logic to guide model training.</li>
+<li>Deployment on Amazon EC2 G7e instances (g7e.48xlarge) with NVIDIA RTX PRO 6000 GPUs used vLLM, tensor parallelism (TP=4), NVFP4 weight quantization with FP8 KV cache, prefix caching, and chunked prefill for optimized inference.</li>
+<li>Optimization resulted in significant latency reductions, with up to 79% average latency decrease and 88% P95 latency decrease in the US East (N. Virginia) Region (us-east-1) when processing production traffic.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-21</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/" target="_blank" rel="noopener">Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift</a></h3>
+    
+    <div class="summary"><ul>
+<li>This post details a pattern for automating document linkage for Audit Packets using a hybrid approach combining Amazon Textract and Amazon Bedrock with deterministic SQL in Amazon Redshift.</li>
+<li>The workflow utilizes Claude Opus 5 (for rule discovery) and Claude Sonnet 5.5 (for field extraction) on Amazon Bedrock, alongside Amazon Textract for OCR, with a “hybrid parsing” approach classifying documents before field extraction based on document type.</li>
+<li>Approved linkage rules, validated by audit readiness experts, are encoded as versioned SQL in Amazon Redshift, enabling reproducible and traceable linkage decisions, and incorporating secondary checks for corroboration.</li>
+<li>Evaluation on over 12,000 documents showed high field accuracy (up to 99.4% on digital documents) and join-key accuracy (at or above 97.9%), with the hybrid pipeline outperforming a direct VLM baseline for digital documents.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-21</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/" target="_blank" rel="noopener">Introducing EFAv5: Nearly a decade of engineering on AWS Nitro</a></h3>
+    
+    <div class="summary"><ul>
+<li>EFAv5, the fifth generation of the AWS Elastic Fabric Adapter, is now available on EC2 P7n UltraServers with NVIDIA Vera Rubin NVL72, as well as Trn3SR, Trn4, and C9gn instances.</li>
+<li>EFAv5 delivers up to a 10x message rate improvement and 4x throughput improvement, with a significant latency reduction compared to EFAv4, achieved through hardware and software optimizations on the AWS Nitro System.</li>
+<li>The core networking technology uses the Scalable Reliable Datagram (SRD) protocol for resilience and performance, allowing for multiple paths and out-of-order delivery to bypass congestion and failures.</li>
+<li>EFAv5 supports Libfabric for application compatibility, maintaining interoperability across EFA generations and offering line-rate transfers optimized for disaggregated inference and sparse mixture-of-experts models, and delivers up to 1.6 Tbps of bandwidth per GPU on Vera Rubin instances.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-21</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/" target="_blank" rel="noopener">Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore</a></h3>
+    
+    <div class="summary"><p>SnapLogic Intelligent Modernizer (SLIM) utilizes AI agents built on <strong>Amazon Bedrock</strong> and <strong>Amazon Bedrock AgentCore</strong> to automate the migration of legacy ETL workflows from platforms like Informatica PowerCenter and IBM DataStage to SnapLogic.</p>
+<ul>
+<li>SLIM leverages <strong>Anthropic Claude models</strong> on Amazon Bedrock for code reasoning, analysis, and generation during the migration process.</li>
+<li><strong>Amazon Bedrock AgentCore runtime</strong> provides a managed environment for running agent sessions in isolation, handling lifecycle management, scaling and versioning – eliminating the need for SnapLogic to build its own agent infrastructure.</li>
+<li>The migration process is structured into five phases: Analyze, Plan, Design &amp; Develop, Test &amp; Verify, and Release &amp; Support, and is driven by a pipeline of specialized agents.</li>
+<li>SLIM integrates with AWS services such as <strong>Amazon S3</strong> for storage, <strong>Amazon Aurora PostgreSQL</strong> for metadata management, and <strong>Amazon CloudWatch</strong> (via AWS Distro for OpenTelemetry) for observability and cost monitoring.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-21</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/" target="_blank" rel="noopener">Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS</a></h3>
+    
+    <div class="summary"><ul>
+<li>Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS, offering upgrades in coding, agentic tasks, knowledge work, and complex reasoning.</li>
+<li>Claude Opus 5.6 demonstrates improved vision and spatial awareness, enabling applications in 3D development, simulations, and video creation, and can interact with computer interfaces via screen reading and mouse/keyboard control.</li>
+<li>Claude Sonnet 5.6 excels at code review, automated tasks using screenshots, and building interactive web apps, with expanded safeguards in biology and cryptanalysis.</li>
+<li>Both models support batch inference for asynchronous processing with a 50% cost reduction, and can be used together with Opus/Fable 5.2 handling complex tasks while Sonnet 5.6 manages routine sub-tasks.</li>
+</ul></div>
+    
+  </div>
+  
+  <div class="card">
+    <div class="meta">
+      
+      <span>blog</span>
+      <span> · 2026-12-21</span>
+    </div>
+    <h3><a href="https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/" target="_blank" rel="noopener">Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation</a></h3>
+    
+    <div class="summary"><p>Calibrate LLM judges against human experts by generating datasets from agent sessions using Amazon Bedrock AgentCore evaluation.</p>
+<ul>
+<li>Dataset generation in AgentCore (public preview) converts agent sessions from sources like Amazon CloudWatch Logs, batch evaluations, or online evaluations into scenarios for an AgentCore dataset.</li>
+<li>Generation runs can create FIXED scenarios (replaying the exact user input) or DYNAMIC scenarios (simulating a user with an actor profile and turn limit), with options to copy ground truth and redact personal data.</li>
+<li>The workflow involves building a calibration set, recording SME ground truth and scores on expected outcomes, comparing candidate judges to SMEs, and versioning the judge and dataset for consistent evaluation.</li>
+<li>The solution uses APIs like <code>StartDatasetGeneration</code>, <code>GetDatasetGeneration</code>, and example code provided in the Amazon Bedrock AgentCore samples repository to automate the process of creating calibration datasets.</li>
+</ul></div>
+    
+  </div>
   
   <div class="card">
     <div class="meta">
@@ -492,127 +614,6 @@
 <li>AgentCore Gateway provides two checkpoints: one verifies initial approval, the other checks permissions before tool use, both referencing the agent’s passport.</li>
 <li>Policy in Amazon Bedrock AgentCore (Policy in AgentCore) utilizes Cedar policies to determine if each call is permitted, based on the passport and its terms.</li>
 <li>Status lists (suspension and revocation) control agent access, and changes are logged immutably via Amazon S3 Object Lock, ensuring auditability and preventing unauthorized modifications.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-12-10</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/" target="_blank" rel="noopener">Accelerate data preparation with the Amazon SageMaker AI optimizer</a></h3>
-    
-    <div class="summary"><ul>
-<li>SageMaker AI Optimizer now offers an agent-guided experience for ML workflows, automating data preparation, evaluation, model customization, deployment, and monitoring.</li>
-<li>The agent can generate synthetic labeled data using models like Claude Haiku 5.5 to overcome limitations in existing datasets, exemplified by creating labeled bicycle component listings with extracted and normalized attributes.</li>
-<li>The system incorporates built-in quality metrics (schema integrity, diversity, responsible AI, task alignment) with customizable thresholds and issue diagnosis to refine synthetic data.</li>
-<li>The agent supports automated data splitting, formatting, and fine-tuning workflows using techniques like LoRA on models such as Qwen3.5-4B, with integrated monitoring of training loss and evaluation against a gold standard dataset.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-12-10</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/" target="_blank" rel="noopener">Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context</a></h3>
-    
-    <div class="summary"><ul>
-<li>Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context to provide a unified catalog for data and AI assets.</li>
-<li>The integration automatically catalogs models, feature groups, evaluators, and datasets in the Glue Data Catalog, capturing lineage from source data through deployment, utilizing OpenLineage compatibility.</li>
-<li>AWS Context enables search for assets by business meaning and tracing model lineage to source data via a governed knowledge graph and Model Context Protocol (MCP) endpoint integration with tools like Claude Code and Kiro.</li>
-<li>Access control is managed through existing IAM roles, and the catalog supports consumption of assets directly in data preparation, training, LLM customization, and deployment, with governance features like business glossary terms and custom metadata.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-12-10</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/" target="_blank" rel="noopener">Track agent failures with continuous insights in Amazon Bedrock AgentCore</a></h3>
-    
-    <div class="summary"><ul>
-<li>Amazon Bedrock AgentCore introduces <strong>Continuous Insights</strong>, a new capability for tracking recurring agent failures over time, addressing limitations of batch insights which analyze sessions independently.</li>
-<li>Continuous Insights automatically establishes initial failure insights from evaluated sessions and updates them with new data, assigning failures to existing insights or creating new ones when patterns emerge, using a consistent ID and name for each insight.</li>
-<li>The feature integrates with the built-in <strong>Failure Analysis evaluator</strong> and requires enabling the <strong>Agent Insight Store</strong> (using the <code>UpdateAgentInsightStore</code> API) and adding the Failure Analysis evaluator to an agent’s online evaluation configuration.</li>
-<li>A walkthrough demonstrates using Continuous Insights with a claims processing agent, utilizing models like <strong>Anthropic Claude Sonnet 4.6</strong> and <strong>Claude Haiku 4.5</strong>, and an AI coding assistant, with no additional charge at launch (billed as AgentCore Evaluations usage).</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-12-10</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/" target="_blank" rel="noopener">How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory</a></h3>
-    
-    <div class="summary"><ul>
-<li>Databox integrated Amazon Bedrock AgentCore Memory into their AI analyst, Genie, to provide long-term memory and maintain user context across conversations.</li>
-<li>Genie leverages AgentCore Memory to store two types of user-specific data: “Preferences” (durable facts about metrics and reporting) and “Conversation Summaries” (short recaps of past chats).</li>
-<li>The architecture loads user memory in parallel – up to 20 preferences and 10 conversation summaries – before each agent turn, adding it to model calls while enforcing a 3-second latency budget.</li>
-<li>Security and privacy features include namespaced memory storage (per user/workspace), user-initiated deletion, and restrictions on saving data from incognito conversations or rejected messages, all within Databox’s AWS environment (us-east-1).</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-12-10</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/" target="_blank" rel="noopener">Build conversational voice agents on WebRTC with Amazon IVS</a></h3>
-    
-    <div class="summary"><p>AWS introduces a solution for building real-time conversational voice agents using Amazon IVS Real-Time Streaming and Amazon Nova 2.5 Sonic.</p>
-<ul>
-<li>Amazon IVS manages the WebRTC infrastructure, achieving latency as low as 80 milliseconds for reliable audio transport.</li>
-<li>The solution uses the Amazon IVS Broadcast SDK for Linux to connect a server-side voice agent (built with Nova 2.5 Sonic) to a WebRTC session with users.</li>
-<li>A sample application demonstrates a Go service bridging Amazon IVS and Nova 2.5 Sonic, handling audio streaming and responses via the Amazon Bedrock InvokeModelWithBidirectionalStream API.</li>
-<li>The system addresses real-time challenges by utilizing WebRTC’s UDP-based transport with built-in buffering and adaptation, while leveraging TCP for stable server-to-server connections.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-12-10</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/" target="_blank" rel="noopener">How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore</a></h3>
-    
-    <div class="summary"><ul>
-<li>Jamf built an AI assistant using Amazon Bedrock AgentCore to address challenges managing large Apple device fleets, allowing IT admins to query their environment in natural language.</li>
-<li>The architecture leverages Strands Agents SDK for orchestration, Amazon Bedrock (specifically Anthropic’s Claude) for inference, and Amazon Bedrock AgentCore to host the agents with multi-tenant data isolation.</li>
-<li>The assistant utilizes retrieval augmented generation (RAG) with pgvector on Amazon RDS for PostgreSQL, stores conversation state in Amazon DynamoDB, and employs Amazon Bedrock Guardrails for prompt injection detection.</li>
-<li>Amazon Bedrock Application Inference Profiles separate conversational and tool-execution models for optimized cost and throughput, while observability is provided through OpenTelemetry, AWS X-Ray, and Amazon CloudWatch.</li>
-</ul></div>
-    
-  </div>
-  
-  <div class="card">
-    <div class="meta">
-      
-      <span>blog</span>
-      <span> · 2026-12-09</span>
-    </div>
-    <h3><a href="https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/" target="_blank" rel="noopener">AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay</a></h3>
-    
-    <div class="summary"><p>AgentCore payments now supports agentic commerce, enabling agents to complete purchases within a chat window using Stripe, PayPal, and Amazon Pay.</p>
-<ul>
-<li>The new capabilities allow merchants to build shopping agents that facilitate transactions without redirecting the buyer to a separate payment page, maintaining conversational flow.</li>
-<li>AgentCore payments addresses key commerce challenges for agents, including verifying buyer authorization, securing payment credentials, and controlling spending limits, enforced through a signed record of the transaction.</li>
-<li>Developers can integrate AgentCore payments into their agents using the AgentCore Python SDK, CLI, or console, and leverage a unified API for supported payment providers.</li>
-<li>The system supports various payment timing options: immediate checkout, charging upon shipment (including split shipments), or pre-approval for future purchases, with configurable spending limits and observability features.</li>
 </ul></div>
     
   </div>
